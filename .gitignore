@@ -1,0 +1,11 @@
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.hmod
+*.zip
+*.tmp
+*.bak
+*.log
+_captured_urls.txt
