@@ -1,0 +1,32 @@
+{
+  "id": "sokolovds.workshop-style",
+  "name": "Workshop UI Pack",
+  "version": "0.1.0",
+  "kind": "resource_pack",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "description": "Редизайн HUD («Тактический скос» с анимациями и кастомными иконками), окон авторизации, загрузки, выбора спавна, меню паузы, киосков, телефона, уведомлений, магазинов, аукциона, крафта, обменов, инвентаря, взаимодействий, таймеров, голосового чата, списка игроков и серверных диалогов в стиле Hassle Workshop.",
+  "assets": {
+    "theme_css": "assets/theme.css",
+    "ui_files": {
+      "LoadingScreen/img/bg.7c784006.png": "assets/loading-bg.png",
+      "LoadingScreen/img/background.2fc2a64f.png": "assets/loading-bg.png",
+      "assets/hassle-logo2.png": "assets/hud/emblem-h.png",
+      "assets/hassle-logo.png": "assets/hud/emblem-h.png",
+      "assets/hassle-logo-new-year.png": "assets/hud/emblem-h.png",
+      "assets/hassle-logo-helloween.png": "assets/hud/emblem-h.png",
+      "assets/radmir-logo.png": "assets/hud/emblem-h.png",
+      "assets/radmir-logo-new-year.png": "assets/hud/emblem-h.png",
+      "assets/radmir-logo-helloween.png": "assets/hud/emblem-h.png",
+      "assets/star3.png": "assets/hud/wanted-diamond.png",
+      "assets/star.png": "assets/hud/wanted-diamond.png",
+      "assets/wanted_active.png": "assets/hud/wanted-diamond.png",
+      "assets/new-year-star.png": "assets/hud/wanted-diamond.png",
+      "assets/278.png": "assets/hud/x2-chip.png",
+      "assets/373.png": "assets/hud/x3-chip.png",
+      "images/gps/player_arrow.png": "assets/hud/player-arrow.png"
+    }
+  }
+}
