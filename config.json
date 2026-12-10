@@ -1,0 +1,18 @@
+{
+  "id": "sokolovds.heartbreak",
+  "name": "HEARTBREAK UI Pack",
+  "version": "0.1.0",
+  "kind": "resource_pack",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "description": "Аниме-неон редизайн интерфейса Hassle Online в стиле HEARTBREAK: обсидианово-сливовая палитра, горячий розовый неон, переработанные экраны авторизации, загрузки, паузы, киосков, инвентаря, HUD, радара, чата, телефона, магазинов, аукциона, крафта, обменов и диалогов.",
+  "assets": {
+    "theme_css": "assets/theme.css",
+    "ui_files": {
+      "LoadingScreen/img/bg.7c784006.png": "assets/anime-pink/bg.png",
+      "LoadingScreen/img/background.2fc2a64f.png": "assets/anime-pink/bg.png"
+    }
+  }
+}
