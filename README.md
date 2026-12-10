@@ -15,3 +15,4 @@ git push -u origin workshop-style/v1.0.0
 ## Список паков
 
 - `workshop-style/` (`sokolovds.workshop-style`) — **Workshop UI Pack**
+- `heartbreak/` (`sokolovds.heartbreak`) — **HEARTBREAK UI Pack**
