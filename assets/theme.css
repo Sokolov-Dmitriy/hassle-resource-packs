@@ -2899,6 +2899,14 @@ body .hud-radmir-info .hud-radmir-info__fist-content {
   border-radius: 10px !important;
 }
 
+body .hud-radmir-info .hud-radmir-info__fist-weapon {
+  width: 86% !important;
+  height: 86% !important;
+  background-size: contain !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
 body .hud-radmir-info .hud-radmir-info__server {
   bottom: -3.4vh !important;
   left: 50% !important;
@@ -3036,6 +3044,10 @@ body .hud-hassle-info .hud-hassle-info__fist-content {
   border-radius: 10px !important;
 }
 
+body .hud-hassle-info .hud-hassle-info__fist-weapon {
+  object-fit: contain !important;
+}
+
 /* Radar */
 body .hud-radmir-radar {
   height: 31.2vh !important;
@@ -3060,23 +3072,39 @@ body .hud-hassle-radar .hud-hassle-radar__map {
   border: 2px solid rgba(255, 94, 168, 0.78) !important;
   border-radius: 10px !important;
   overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
   box-shadow: 0 0 2.0vh rgba(255, 46, 136, 0.34) !important;
 }
 
 body .hud-radmir-radar .hud-radmir-radar__map {
+  width: 100% !important;
+  height: 100% !important;
   border-radius: 8px !important;
+  overflow: hidden !important;
+  background: #0D0712 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
 }
 
 body .hud-radmir-radar .hud-hassle-map,
 body .hud-hassle-radar .hud-hassle-map {
-  border-radius: 8px !important;
-  border: 2px solid #FF5EA8 !important;
-  box-shadow: inset 0 0 0 1px rgba(255, 209, 232, 0.2) !important;
+  width: 39.0vh !important;
+  height: 39.0vh !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  flex-shrink: 0 !important;
 }
 
 body .hud-radmir-radar .hud-hassle-map .map-mask,
 body .hud-hassle-radar .hud-hassle-map .map-mask {
-  border-radius: 6px !important;
+  width: 100% !important;
+  height: 100% !important;
+  border-radius: 0 !important;
 }
 
 body .hud-radmir-radar .hud-radmir-radar__safe-zone,
@@ -3156,6 +3184,482 @@ body .radmir-chat .controls-button--text {
 }
 
 body .radmir-chat .controls-button__container-text {
+  color: #FFD1E8 !important;
+}
+
+/* Speedometer (Radmir PC + Hassle Alt) */
+body .hud-radmir-speedometer {
+  font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
+  font-style: normal !important;
+  bottom: 4.4vh !important;
+  padding-right: 4.8vh !important;
+  overflow: visible !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer__after,
+body .hud-radmir-speedometer.hud-radmir-speedometer_helloween .hud-radmir-speedometer__after {
+  display: none !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main {
+  position: relative !important;
+  z-index: 3 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed,
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed_helloween,
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed_new-year {
+  background-image: none !important;
+  position: relative !important;
+  overflow: visible !important;
+  width: 27.59vh !important;
+  height: 27.78vh !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed::before {
+  content: "" !important;
+  position: absolute !important;
+  left: -2.18vh !important;
+  top: -2.97vh !important;
+  width: 36.58vh !important;
+  height: 36.58vh !important;
+  background-image: url("assets/speedometer/itasha-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed-fill {
+  bottom: -0.09vh !important;
+  height: 27.04vh !important;
+  left: 0.93vh !important;
+  width: 25.65vh !important;
+  z-index: 2 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed-fill path:first-child {
+  stroke: rgba(255, 209, 232, 0.24) !important;
+  stroke-opacity: 1 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed-fill path:last-child {
+  stroke: #FF2E88 !important;
+  stroke-width: 4.5 !important;
+  filter: drop-shadow(0 0 0.6vh rgba(255, 46, 136, 0.92)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__snow,
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__data-bg {
+  display: none !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__data {
+  position: relative !important;
+  margin-top: 10.6vh !important;
+  padding-left: 4.5vh !important;
+  z-index: 4 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__data-value {
+  color: #FFF0F7 !important;
+  font-size: 5.8vh !important;
+  line-height: 6.0vh !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 1.8vh rgba(255, 46, 136, 0.72), 0 0.25vh 0.65vh rgba(9, 5, 12, 0.96) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__data-text {
+  margin-top: -0.2vh !important;
+  color: #FF8DC7 !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0.15vh 0.4vh rgba(9, 5, 12, 0.95) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__hidden {
+  opacity: 0.06 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-mileage {
+  bottom: 1.6vh !important;
+  padding-left: 4.5vh !important;
+  height: auto !important;
+  overflow: visible !important;
+  mask-image: none !important;
+  -webkit-mask-image: none !important;
+  z-index: 4 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-mileage__container {
+  background: rgba(13, 7, 18, 0.94) !important;
+  border: 1px solid rgba(255, 94, 168, 0.52) !important;
+  border-radius: 7px !important;
+  padding: 0.3vh 0.85vh !important;
+  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.30) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-mileage__item {
+  height: 2.04vh !important;
+  padding-bottom: 0 !important;
+  overflow: hidden !important;
+  border-bottom: 1px solid rgba(255, 141, 199, 0.36) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-mileage__item-value {
+  height: 2.04vh !important;
+  line-height: 2.04vh !important;
+  font-size: 1.65vh !important;
+  color: #FFD1E8 !important;
+  text-shadow: none !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__turns {
+  top: 17.8vh !important;
+  padding-top: 0 !important;
+  padding-left: 4.5vh !important;
+  width: 21.4vh !important;
+  z-index: 3 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__turn {
+  opacity: 0.22 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__turn path {
+  fill: #FDBA74 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-main__turn_active {
+  opacity: 1 !important;
+  filter: drop-shadow(0 0 0.7vh rgba(253, 186, 116, 0.9)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-hint {
+  background-image: none !important;
+  background: transparent !important;
+  z-index: 6 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-hint__content {
+  margin-left: 4.5vh !important;
+  margin-top: 8.6vh !important;
+  padding: 1.1vh 1.6vh !important;
+  background: rgba(16, 9, 22, 0.94) !important;
+  border: 1.5px solid #FF5EA8 !important;
+  border-top: 2.5px solid #FF2E88 !important;
+  border-radius: 12px !important;
+  box-shadow: 0 0 2.0vh rgba(255, 46, 136, 0.42) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-hint__icon svg path {
+  fill: #FFD1E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-hint .controls-button-content {
+  background: #FF2E88 !important;
+  border: 1px solid #FFD1E8 !important;
+  border-radius: 6px !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-hint .controls-button--text {
+  color: #FFF0F7 !important;
+  font-weight: 700 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-hint .controls-button__container-text {
+  color: #FFD1E8 !important;
+  font-weight: 700 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary,
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary_helloween,
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary_new-year {
+  background-image: none !important;
+  position: relative !important;
+  overflow: visible !important;
+  width: 16.48vh !important;
+  height: 18.7vh !important;
+  margin-right: -0.6vh !important;
+  margin-bottom: 0.6vh !important;
+  z-index: 2 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary::before {
+  content: "" !important;
+  position: absolute !important;
+  left: -0.90vh !important;
+  top: -0.87vh !important;
+  width: 24.35vh !important;
+  height: 24.35vh !important;
+  background-image: url("assets/speedometer/secondary-dial.svg") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel,
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash {
+  z-index: 2 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data__before {
+  background-image: none !important;
+  background: radial-gradient(circle, rgba(255, 59, 107, 0.30) 0%, transparent 66%) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel path:first-child,
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash path:first-child {
+  stroke: rgba(255, 209, 232, 0.32) !important;
+  stroke-opacity: 1 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel .hud-radmir-speedometer-secondary__fill__fill {
+  stroke: #4BF0B8 !important;
+  filter: drop-shadow(0 0 0.45vh rgba(75, 240, 184, 0.75)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel .hud-radmir-speedometer-secondary__data-value path {
+  fill: #4BF0B8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash .hud-radmir-speedometer-secondary__fill__fill {
+  stroke: #C084FC !important;
+  filter: drop-shadow(0 0 0.45vh rgba(192, 132, 252, 0.75)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash .hud-radmir-speedometer-secondary__data-value path {
+  fill: #C084FC !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data-value {
+  color: #FFF0F7 !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data-text {
+  color: #C59EB8 !important;
+  text-shadow: none !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fill_danger .hud-radmir-speedometer-secondary__fill__fill {
+  stroke: #FF3B6B !important;
+  filter: drop-shadow(0 0 0.5vh rgba(255, 59, 107, 0.85)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data_danger .hud-radmir-speedometer-secondary__data-value {
+  color: #FF4D79 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data_danger .hud-radmir-speedometer-secondary__data-value path {
+  fill: #FF3B6B !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data_danger .hud-radmir-speedometer-secondary__data-text {
+  color: rgba(255, 77, 121, 0.78) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer {
+  background-image: none !important;
+  overflow: visible !important;
+  z-index: 2 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer::before {
+  content: "" !important;
+  position: absolute !important;
+  left: -0.88vh !important;
+  top: -0.88vh !important;
+  width: 13.89vh !important;
+  height: 13.89vh !important;
+  background-image: url("assets/speedometer/tachometer-dial.svg") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  pointer-events: none !important;
+  z-index: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__fill {
+  z-index: 2 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__data {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__before {
+  background-image: none !important;
+  background: radial-gradient(circle, rgba(255, 46, 136, 0.34) 0%, transparent 66%) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer path:first-child {
+  stroke: rgba(255, 209, 232, 0.32) !important;
+  stroke-opacity: 1 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer path:last-child {
+  stroke: #C084FC !important;
+  filter: drop-shadow(0 0 0.4vh rgba(192, 132, 252, 0.72)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__data-text {
+  color: #FF8DC7 !important;
+  font-weight: 700 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__data-value {
+  color: #FFF0F7 !important;
+  font-weight: 700 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_glow path:last-child {
+  stroke: #FF2E88 !important;
+  filter: drop-shadow(0 0 0.55vh rgba(255, 46, 136, 0.9)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_glow .hud-radmir-speedometer-tachometer__data-text {
+  color: #FF8DC7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_glow .hud-radmir-speedometer-tachometer__data-value {
+  color: #FF77B7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-end !important;
+  margin-left: 2.2vh !important;
+  margin-top: 3.4vh !important;
+  z-index: 4 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item {
+  width: 3.3vh !important;
+  height: 3.3vh !important;
+  border-radius: 999px !important;
+  background: rgba(16, 9, 22, 0.92) !important;
+  border: 1.5px solid #FF5EA8 !important;
+  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.5) !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item svg {
+  width: 1.7vh !important;
+  height: 1.7vh !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:first-child {
+  border-color: #FF5EA8 !important;
+  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.5) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:first-child svg path {
+  fill: #FF8DC7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(2) {
+  margin-top: 1.9vh !important;
+  border-color: #C084FC !important;
+  box-shadow: 0 0 1.1vh rgba(192, 132, 252, 0.5) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(2) svg path {
+  fill: #E9D5FF !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(3) {
+  margin-top: 1.9vh !important;
+  border-color: #4BF0B8 !important;
+  box-shadow: 0 0 1.1vh rgba(75, 240, 184, 0.48) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(3) svg path {
+  fill: #4BF0B8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(4) {
+  margin-top: 1.7vh !important;
+  border-color: #FF5EA8 !important;
+  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.5) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(4) svg path {
+  fill: #FF5EA8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item.hud-radmir-speedometer-indicators__item_disabled {
+  opacity: 0.34 !important;
+  border-color: rgba(255, 128, 191, 0.24) !important;
+  box-shadow: none !important;
+}
+
+/* Hassle alternative speedometer */
+body .hud-hassle-speedometer {
+  font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__main,
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__fuel,
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__wash {
+  background-image: none !important;
+  background: rgba(16, 9, 22, 0.92) !important;
+  border: 1.5px solid #FF5EA8 !important;
+  box-shadow: 0 0 1.6vh rgba(255, 46, 136, 0.32) !important;
+  box-sizing: border-box !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__main {
+  border-top: 2.5px solid #FF2E88 !important;
+  border-radius: 18px 18px 0 0 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__fuel {
+  border-color: #4BF0B8 !important;
+  border-radius: 14px 0 0 0 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__wash {
+  border-color: #C084FC !important;
+  border-radius: 0 14px 0 0 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__speed__value {
+  color: #FFF0F7 !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.55) !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__speed__text {
+  color: #FF8DC7 !important;
+  opacity: 1 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__mileage__value {
+  color: #FFD1E8 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__mileage__zeros {
+  color: #9D7694 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__fuel-value__value {
+  color: #4BF0B8 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__wash-value__value {
+  color: #C084FC !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer__hint {
   color: #FFD1E8 !important;
 }
 
