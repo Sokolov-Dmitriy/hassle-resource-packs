@@ -1,0 +1,23 @@
+<svg width="266" height="266" viewBox="0 0 266 266" fill="none" xmlns="http://www.w3.org/2000/svg">
+<defs>
+  <radialGradient id="hbSecGlow" cx="133" cy="133" r="133" gradientUnits="userSpaceOnUse">
+    <stop offset="0.88" stop-color="#FF2E88" stop-opacity="0.34"/>
+    <stop offset="0.95" stop-color="#C084FC" stop-opacity="0.16"/>
+    <stop offset="1" stop-color="#09050C" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="hbSecFill" cx="133" cy="133" r="122" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#1A0C26" stop-opacity="0.96"/>
+    <stop offset="0.72" stop-color="#11071A" stop-opacity="0.94"/>
+    <stop offset="1" stop-color="#0C0514" stop-opacity="0.91"/>
+  </radialGradient>
+  <linearGradient id="hbSecStroke" x1="28" y1="28" x2="238" y2="238" gradientUnits="userSpaceOnUse">
+    <stop offset="0" stop-color="#FF5EA8" stop-opacity="0.88"/>
+    <stop offset="0.55" stop-color="#C084FC" stop-opacity="0.72"/>
+    <stop offset="1" stop-color="#8B5CF6" stop-opacity="0.62"/>
+  </linearGradient>
+</defs>
+<circle cx="133" cy="133" r="133" fill="url(#hbSecGlow)"/>
+<circle cx="133" cy="133" r="122.2" fill="url(#hbSecFill)" stroke="url(#hbSecStroke)" stroke-width="1.8"/>
+<circle cx="133" cy="133" r="114" stroke="#FF5EA8" stroke-opacity="0.14" stroke-width="1"/>
+<path d="M15.15 100.5L188.8 144.5" stroke="url(#hbSecStroke)" stroke-width="1.5" stroke-opacity="0.75" stroke-linecap="round"/>
+</svg>
