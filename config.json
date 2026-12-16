@@ -1,0 +1,18 @@
+{
+  "id": "sokolovds.bmw-m",
+  "name": "BMW M Performance UI Pack",
+  "version": "0.1.0",
+  "kind": "resource_pack",
+  "category": "ui",
+  "categories": [
+    "ui"
+  ],
+  "description": "Фирменный редизайн интерфейсов Hassle Online в стиле BMW M Performance: 7 агрессивных BMW M (M5 CS, M4 CSL, M3 G80, M8 Competition, M2 G87, X5 M), тёмно-карбоновые окна, меню, инвентарь и магазины с фирменными акцентами M.",
+  "assets": {
+    "theme_css": "assets/theme.css",
+    "ui_files": {
+      "LoadingScreen/img/bg.7c784006.png": "assets/cars/m5-cs-auth.jpg",
+      "LoadingScreen/img/background.2fc2a64f.png": "assets/cars/m5-cs-auth.jpg"
+    }
+  }
+}
