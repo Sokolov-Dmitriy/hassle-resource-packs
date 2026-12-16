@@ -464,7 +464,7 @@ body .authorization .registration-promocode__button_disabled .registration-promo
 
 body .authorization .registration-form__button_active,
 body .authorization .registration-bonuses__button,
-body .authorization .registration-promocode__button:not(.registration-promocode__button_disabled),
+body .authorization .registration-promocode__button,
 body .authorization .registration-personalization__button {
   background: transparent !important;
   border: none !important;
@@ -483,18 +483,29 @@ body .authorization .registration-personalization__button-background {
 
 body .authorization .registration-form__button_active .registration-form__button-text,
 body .authorization .registration-bonuses__button-text,
-body .authorization .registration-promocode__button:not(.registration-promocode__button_disabled) .registration-promocode__button-text,
+body .authorization .registration-promocode__button .registration-promocode__button-text,
 body .authorization .registration-personalization__button-text {
   color: #FFF0F7 !important;
 }
 
 body .authorization .registration-form__button_active:hover .registration-form__button-background,
 body .authorization .registration-bonuses__button:hover .registration-bonuses__button-background,
-body .authorization .registration-promocode__button:not(.registration-promocode__button_disabled):hover .registration-promocode__button-background,
+body .authorization .registration-promocode__button:hover .registration-promocode__button-background,
 body .authorization .registration-personalization__button:hover .registration-personalization__button-background {
   background: linear-gradient(90deg, #FF4D99 0%, #F472B6 55%, #D8B4FE 100%) !important;
   border-color: #FFF0F7 !important;
   box-shadow: 0 0 2.4vh rgba(255, 94, 168, 0.72) !important;
+}
+
+body .authorization .registration-promocode__button.registration-promocode__button_disabled .registration-promocode__button-background,
+body .authorization .registration-promocode__button.registration-promocode__button_disabled:hover .registration-promocode__button-background {
+  background: #231230 !important;
+  border: 1.5px solid rgba(255, 141, 199, 0.35) !important;
+  box-shadow: none !important;
+}
+
+body .authorization .registration-promocode__button.registration-promocode__button_disabled .registration-promocode__button-text {
+  color: #C59EB8 !important;
 }
 
 body .authorization .registration-form__hint,
@@ -737,7 +748,7 @@ body .pause-menu::before {
 }
 
 body .pause-menu::after {
-  content: "HEARTBREAK EDITION \2022  HASSLE WORKSHOP" !important;
+  content: "HEARTBREAK EDITION | HASSLE WORKSHOP" !important;
   position: absolute !important;
   top: 4.8vh !important;
   left: 50% !important;
@@ -1249,6 +1260,8 @@ body .stall .stall__back {
   border: 1.5px solid rgba(255, 128, 191, 0.42) !important;
   border-radius: 8px !important;
   color: #FFD1E8 !important;
+  font-size: 1.35vh !important;
+  line-height: 1.5vh !important;
   font-weight: 700 !important;
   padding: 0.7vh 1.4vh !important;
 }
@@ -1257,6 +1270,14 @@ body .stall .stall__back:hover {
   background: #FF2E88 !important;
   border-color: #FFD1E8 !important;
   color: #FFF0F7 !important;
+}
+
+body .stall .stall__back img {
+  width: 2.3vh !important;
+  height: 1.35vh !important;
+  margin-right: 0.6vh !important;
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.94 !important;
 }
 
 body .stall .stall__goods-container.good {
@@ -1279,10 +1300,12 @@ body .stall .stall__good-container {
 
 body .stall .stall__good-data .good-image,
 body .stall .stall__good-data .good-image-skin {
-  background: #0D0712 !important;
+  background-color: #0D0712 !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+  background-size: contain !important;
   border: 1.5px solid rgba(255, 128, 191, 0.28) !important;
   border-radius: 10px !important;
-  padding: 1.2vh !important;
   flex-shrink: 0 !important;
   box-sizing: border-box !important;
 }
@@ -1334,7 +1357,15 @@ body .stall .stall__good-data .data .faction-visible__icon {
 }
 
 body .stall .stall__good-data .data .timer::before {
-  background: #FF5EA8 !important;
+  display: none !important;
+}
+
+body .stall .stall__good-data .data .timer * {
+  color: #FFD1E8 !important;
+}
+
+body .stall .stall__good-data .data .timer svg path {
+  fill: #FF5EA8 !important;
 }
 
 body .stall .stall__good-data .data .faction-visible__title {
@@ -1497,7 +1528,11 @@ body .manage .manage-row.stat .stat-level {
   color: #FFF0F7 !important;
   font-size: 1.15vh !important;
   font-weight: 700 !important;
+  display: flex !important;
   align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
 }
 
 body .manage .manage-card {
@@ -1521,6 +1556,12 @@ body .manage .manage-card__stat .selected {
   border-radius: 6px !important;
   color: #FFF0F7 !important;
   font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 2.8vh !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
 }
 
 body .manage .manage-card__stat .card {
@@ -1528,6 +1569,12 @@ body .manage .manage-card__stat .card {
   border: 1px solid rgba(255, 128, 191, 0.35) !important;
   border-radius: 6px !important;
   color: #FFF0F7 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 2.8vh !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
 }
 
 body .manage .manage-item {
@@ -1621,9 +1668,15 @@ body .manage .manage__modal-item .price svg path {
 }
 
 body .manage .manage-row__text-ruble {
-  filter: brightness(0) invert(1) !important;
-  opacity: 0.92 !important;
-  margin-left: 0.35vh !important;
+  width: 1.25vh !important;
+  height: 1.25vh !important;
+  top: 50% !important;
+  right: -1.75vh !important;
+  margin-left: 0 !important;
+  transform: translateY(-50%) !important;
+  object-fit: contain !important;
+  filter: brightness(0) invert(76%) sepia(42%) saturate(580%) hue-rotate(104deg) brightness(95%) contrast(94%) !important;
+  opacity: 0.95 !important;
 }
 
 body .manage .manage__modal-item-ruble {
@@ -3138,8 +3191,12 @@ body .radmir-chat .radmir-chat__messages {
   overflow: hidden !important;
 }
 
-body .radmir-chat:not(.radmir-chat_opened) .scrollable-container__container {
+body .radmir-chat .scrollable-container__container {
   overflow-y: hidden !important;
+}
+
+body .radmir-chat.radmir-chat_opened .scrollable-container__container {
+  overflow-y: auto !important;
 }
 
 body .radmir-chat .scrolling-container_hidden .scrollable-container__rail {
@@ -4131,7 +4188,7 @@ body .full-screen-preloader .full-screen-preloader__pattern_bottom > * {
 }
 
 body .full-screen-preloader .full-screen-preloader__pattern_bottom::before {
-  content: "\0417\0410\0413\0420\0423\0417\041A\0410..." !important;
+  content: "LOADING..." !important;
   display: block !important;
   color: #FFF0F7 !important;
   font-size: 2.0vh !important;
@@ -4802,6 +4859,13 @@ body .accessories .accessories-categories {
   flex: 0 0 auto !important;
   padding: 1.4vh 0 1.8vh !important;
   box-sizing: border-box !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body .accessories .accessories-categories .cards {
+  height: auto !important;
+  overflow: visible !important;
 }
 
 body .accessories .accessories-categories .cards-item {
@@ -5108,16 +5172,23 @@ body .accessories .controls-button-shadow {
   display: none !important;
 }
 
-body .universal-store .controls-button-content img:not(.controls-button-icon_esc-hover),
-body .clothing-store .controls-button-content img:not(.controls-button-icon_esc-hover),
-body .item-store .controls-button-content img:not(.controls-button-icon_esc-hover),
-body .accessories .controls-button-content img:not(.controls-button-icon_esc-hover),
+body .universal-store .controls-button-content img,
+body .clothing-store .controls-button-content img,
+body .item-store .controls-button-content img,
+body .accessories .controls-button-content img,
 body .universal-store .controls-button.button img,
 body .clothing-store .controls-button.button img,
 body .item-store .controls-button.button img,
 body .accessories .controls-button.button img {
   filter: brightness(0) invert(1) !important;
   opacity: 0.96 !important;
+}
+
+body .universal-store .controls-button-content img.controls-button-icon_esc-hover,
+body .clothing-store .controls-button-content img.controls-button-icon_esc-hover,
+body .item-store .controls-button-content img.controls-button-icon_esc-hover,
+body .accessories .controls-button-content img.controls-button-icon_esc-hover {
+  filter: none !important;
 }
 
 body .universal-store .controls-button-icon_esc-hover,
@@ -5214,17 +5285,41 @@ body .item-store .item-store-main {
   box-sizing: border-box !important;
 }
 
+body .item-store .item-store-categories {
+  width: 100% !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  padding: 1.4vh 0 1.8vh !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body .item-store .item-store-categories .cards {
+  height: auto !important;
+  overflow: visible !important;
+}
+
+body .item-store .item-store-categories .cards-item {
+  box-sizing: border-box !important;
+}
+
 body .item-store .item-store-data {
+  flex: 1 1 auto !important;
   min-height: 0 !important;
+  justify-content: flex-start !important;
 }
 
 body .item-store .item-store-data__content {
+  height: auto !important;
   flex: 1 1 auto !important;
   min-height: 0 !important;
   max-height: 46vh !important;
   overflow: hidden !important;
-  padding-top: 1.6vh !important;
+  padding-top: 1.8vh !important;
   margin-bottom: 1.2vh !important;
+  position: relative !important;
+  z-index: 1 !important;
 }
 
 body .item-store .item-store-data__content .scrollable-container,
@@ -5569,6 +5664,18 @@ body .auction .auction-lots__card .card-top__buttons .button:nth-child(2) img {
   opacity: 0.96 !important;
 }
 
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:first-child:hover,
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:nth-child(2):hover {
+  background: #FF2E88 !important;
+  border-color: #FFD1E8 !important;
+  box-shadow: 0 0 1.0vh rgba(255, 46, 136, 0.45) !important;
+}
+
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:first-child:hover svg,
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:nth-child(2):hover svg {
+  fill: #FFF0F7 !important;
+}
+
 body .auction .auction-button:hover,
 body .auction.auction_with-hover .auction-button:hover,
 body .auction.auction_with-hover .auction-paginate .button:hover {
@@ -5583,10 +5690,60 @@ body .auction.auction_with-hover .auction-create-lot .auction-button:hover,
 body .auction .auction-lots__card .card-top__buttons .button:last-child {
   background: linear-gradient(90deg, #FF2E88 0%, #EC4899 100%) !important;
   border: 1.5px solid #FFD1E8 !important;
-  border-radius: 50% !important;
+  border-radius: 8px !important;
   color: #FFF0F7 !important;
   font-weight: 700 !important;
   box-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.42) !important;
+}
+
+body .auction .auction-submit,
+body .auction .auction-create-lot .auction-button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  height: 3.6vh !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:last-child {
+  border-radius: 50% !important;
+}
+
+body .auction .auction-create-lot__row .select .arrow {
+  width: 2.2vh !important;
+  height: 2.2vh !important;
+  padding: 0.45vh !important;
+  box-sizing: border-box !important;
+  object-fit: contain !important;
+  opacity: 0.92 !important;
+  background: #231230 !important;
+  border: 1px solid rgba(255, 128, 191, 0.45) !important;
+  border-radius: 6px !important;
+}
+
+body .auction .auction-create-lot__row .select .arrow:hover,
+body .auction.auction_with-hover .auction-create-lot__row .select .arrow:hover {
+  opacity: 1 !important;
+  background: #FF2E88 !important;
+  border-color: #FFD1E8 !important;
+}
+
+body .auction .auction-create-lot__row .select-value {
+  margin: 0 1.0vh !important;
+  min-width: 3.8vh !important;
+  text-align: center !important;
+}
+
+body .auction .auction-create-lot__row .auction-col .input-placeholder {
+  z-index: 0 !important;
+  pointer-events: none !important;
+  color: #C59EB8 !important;
+  opacity: 0.72 !important;
+}
+
+body .auction .auction-create-lot__row .auction-col input {
+  position: relative !important;
+  z-index: 1 !important;
 }
 
 body .auction .auction-slider--container {
@@ -6037,7 +6194,7 @@ body .trade .trade__button:hover {
   border-color: #FFF0F7 !important;
 }
 
-body .trade .modal {
+body .iface-centered > .modal {
   background: #130A1A !important;
   border: 1.5px solid #FF5EA8 !important;
   border-top: 3px solid #FF2E88 !important;
@@ -6045,60 +6202,98 @@ body .trade .modal {
   box-shadow: 0 0 2.6vh rgba(255, 46, 136, 0.36) !important;
 }
 
-body .trade .modal__title,
-body .trade .modal__card-data .title {
+body .iface-centered > .modal .modal__close img {
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.78 !important;
+}
+
+body .iface-centered > .modal .modal__close:hover img {
+  opacity: 1 !important;
+}
+
+body .iface-centered > .modal .modal__title,
+body .iface-centered > .modal .modal__card-data .title {
   color: #FFF0F7 !important;
 }
 
-body .trade .modal__text,
-body .trade .modal__card-data .text {
+body .iface-centered > .modal .modal__text,
+body .iface-centered > .modal .modal__card-data .text {
   color: #C59EB8 !important;
 }
 
-body .trade .modal__card {
+body .iface-centered > .modal .modal__cards-container::before {
+  background: linear-gradient(180deg, #130A1A 0%, rgba(19, 10, 26, 0) 100%) !important;
+}
+
+body .iface-centered > .modal .modal__card {
   background: #1A0E24 !important;
   border: 1.5px solid rgba(255, 128, 191, 0.30) !important;
   border-radius: 8px !important;
 }
 
-body .trade .modal__card:hover {
+body .iface-centered > .modal .modal__card:hover {
   background: #241333 !important;
   border-color: #FF8DC7 !important;
 }
 
-body .trade .modal__card.selected {
+body .iface-centered > .modal .modal__card.selected {
   background: rgba(255, 46, 136, 0.24) !important;
   border-color: #FF5EA8 !important;
 }
 
-body .trade .modal__input {
+body .iface-centered > .modal .modal__card-image,
+body .iface-centered > .modal .modal__card:hover .modal__card-image,
+body .iface-centered > .modal .modal__card.selected .modal__card-image {
+  background-image: none !important;
+}
+
+body .iface-centered > .modal .modal__input {
   background: #0D0712 !important;
   border: 1.5px solid rgba(255, 128, 191, 0.40) !important;
   border-radius: 8px !important;
 }
 
-body .trade .modal__input input {
+body .iface-centered > .modal .modal__input.error {
+  border-color: #FF2E88 !important;
+}
+
+body .iface-centered > .modal .modal__input input {
   color: #FFF0F7 !important;
 }
 
-body .trade .modal .rubl-icon {
+body .iface-centered > .modal .rubl-icon,
+body .iface-centered > .modal .modal__input svg {
   filter: brightness(0) invert(1) !important;
 }
 
-body .trade .modal__button {
+body .iface-centered > .modal .modal__button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
   background: #1A0E24 !important;
   border: 1.5px solid rgba(255, 128, 191, 0.38) !important;
   border-radius: 8px !important;
   color: #FFF0F7 !important;
 }
 
-body .trade .modal__button.select {
+body .iface-centered > .modal .modal__button:hover {
+  background: #241333 !important;
+  border-color: #FF8DC7 !important;
+}
+
+body .iface-centered > .modal .modal__button.select {
   background: linear-gradient(90deg, #FF2E88 0%, #EC4899 100%) !important;
   border-color: #FFD1E8 !important;
   color: #FFF0F7 !important;
 }
 
-body .trade .modal__cards-container .scrollbar-thumb {
+body .iface-centered > .modal .modal__button.select:hover {
+  background: linear-gradient(90deg, #FF4D99 0%, #F472B6 100%) !important;
+  border-color: #FFF0F7 !important;
+}
+
+body .iface-centered > .modal .modal__cards-container .scrollbar-thumb {
   background: #FF5EA8 !important;
   border-radius: 999px !important;
 }
@@ -6532,8 +6727,12 @@ body .weapon-shop .weapon-shop-cards__container {
   overflow: hidden !important;
 }
 
-body .weapon-shop:not(.weapon-shop_compare) .weapon-shop-cards__container {
+body .weapon-shop .weapon-shop-cards__container {
   width: 41.2vh !important;
+}
+
+body .weapon-shop.weapon-shop_compare .weapon-shop-cards__container {
+  width: auto !important;
 }
 
 body .weapon-shop .weapon-shop-cards__container .scrollable-container__container {
@@ -7028,10 +7227,14 @@ body .bilboard .controls-button-content {
   border-radius: 8px !important;
 }
 
-body .bilboard .controls-button-content img:not(.controls-button-icon_esc-hover),
+body .bilboard .controls-button-content img,
 body .bilboard .controls-button.button img {
   filter: brightness(0) invert(1) !important;
   opacity: 0.96 !important;
+}
+
+body .bilboard .controls-button-content img.controls-button-icon_esc-hover {
+  filter: none !important;
 }
 
 body .bilboard .controls-button-icon_esc-hover {
@@ -8228,9 +8431,11 @@ body .tutorial-hint .tutorial-hint__text-controls .controls-button__container-te
 body .buy-car-number {
   font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
   color: #FFF0F7 !important;
-  background:
-    radial-gradient(circle at 24% 26%, rgba(255, 46, 136, 0.16) 0%, transparent 50%),
-    linear-gradient(135deg, rgba(9, 5, 12, 0.90) 0%, rgba(19, 10, 26, 0.84) 60%, rgba(9, 5, 12, 0.92) 100%) !important;
+  background: linear-gradient(135deg, rgba(9, 5, 12, 0.94) 0%, rgba(19, 10, 26, 0.92) 60%, rgba(9, 5, 12, 0.96) 100%) !important;
+  border: 1.5px solid rgba(255, 128, 191, 0.42) !important;
+  border-top: 3px solid #FF5EA8 !important;
+  box-shadow: 0 0 2.8vh rgba(255, 46, 136, 0.24) !important;
+  box-sizing: border-box !important;
 }
 
 body .buy-car-number .buy-car-number-modal,
@@ -8255,9 +8460,68 @@ body .buy-car-number .column-title {
 }
 
 body .buy-car-number .buy-car-number-modal__description,
-body .buy-car-number .buy-car-number-limit-modal__content__desc,
-body .buy-car-number .available-symbols {
+body .buy-car-number .buy-car-number-limit-modal__content__desc {
   color: #D7AFC8 !important;
+}
+
+body .buy-car-number .number-format,
+body .buy-car-number .available-symbols {
+  animation: none !important;
+  color: #C59EB8 !important;
+}
+
+body .buy-car-number .number-format span,
+body .buy-car-number .available-symbols span {
+  color: #FFF0F7 !important;
+}
+
+body .buy-car-number .number-price {
+  color: #D7AFC8 !important;
+}
+
+body .buy-car-number .number-price span {
+  color: #FFF0F7 !important;
+}
+
+body .buy-car-number .reload-text {
+  color: #FF8DC7 !important;
+}
+
+body .buy-car-number .error-container {
+  color: #FDA4AF !important;
+}
+
+body .buy-car-number .number-types button {
+  background-color: #1A0E24 !important;
+  border: 1.5px solid rgba(255, 128, 191, 0.34) !important;
+  color: #D7AFC8 !important;
+}
+
+body .buy-car-number .number-types button:hover {
+  background-color: #261436 !important;
+  border-color: #FF5EA8 !important;
+  color: #FFF0F7 !important;
+}
+
+body .buy-car-number .number-types button.active {
+  background: linear-gradient(90deg, #FF2E88 0%, #EC4899 100%) !important;
+  border-color: #FFD1E8 !important;
+  color: #FFF0F7 !important;
+  font-weight: 700 !important;
+}
+
+body .buy-car-number .reload-number-button {
+  background: #1A0E24 !important;
+  border: 1.5px solid #FF5EA8 !important;
+}
+
+body .buy-car-number .reload-number-button:hover {
+  background: #FF2E88 !important;
+  border-color: #FFD1E8 !important;
+}
+
+body .buy-car-number .reload-number-icon {
+  filter: brightness(0) invert(1) !important;
 }
 
 body .buy-car-number .buy-car-number-limit-modal__line {
@@ -9030,7 +9294,8 @@ body .tinting-order .tinting-order__transparency .container .knob-tooltip {
 }
 
 body .tinting-order .tinting-order__button_buy img {
-  filter: brightness(0) invert(1) !important;
+  filter: none !important;
+  opacity: 0.94 !important;
 }
 
 /* TruckersCarPark (.truckers) */
@@ -9256,6 +9521,10 @@ body .tuning-player-pneuma {
   color: #FFF0F7 !important;
 }
 
+body .tuning-player-pneuma .tuning-player-pneuma-main-controller {
+  background-image: none !important;
+}
+
 body .tuning-pneuma .tuning-pneuma-main__wrapper,
 body .tuning-pneuma .controller-container,
 body .tuning-player-pneuma .controller__wrapper {
@@ -9267,17 +9536,22 @@ body .tuning-player-pneuma .controller__wrapper {
 }
 
 body .tuning-pneuma .controller__button,
-body .tuning-player-pneuma .controller__button {
+body .tuning-player-pneuma .controller__button,
+body .tuning-player-pneuma .tuning-player-pneuma-main-controller .controller__button {
   background: #1A0E24 !important;
-  border: 1.5px solid rgba(255, 128, 191, 0.36) !important;
+  border: 1.5px solid rgba(255, 128, 191, 0.45) !important;
   border-radius: 8px !important;
   color: #FFF0F7 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
 }
 
 body .tuning-pneuma .controller__button:hover,
 body .tuning-pneuma .controller__button.pressed,
 body .tuning-player-pneuma .controller__button:hover,
-body .tuning-player-pneuma .controller__button.pressed {
+body .tuning-player-pneuma .controller__button.pressed,
+body .tuning-player-pneuma .tuning-player-pneuma-main-controller .controller__button:hover,
+body .tuning-player-pneuma .tuning-player-pneuma-main-controller .controller__button.pressed {
   background: linear-gradient(90deg, #FF2E88 0%, #EC4899 100%) !important;
   border-color: #FFD1E8 !important;
   color: #FFF0F7 !important;
@@ -9289,17 +9563,30 @@ body .tuning-pneuma .tuning-pneuma-controls__button {
   color: #FFF0F7 !important;
 }
 
-body .tuning-pneuma .controls-button-content {
+body .tuning-pneuma .controls-button-content,
+body .tuning-player-pneuma .controls-button-content {
   background: #1A0E24 !important;
   border: 1px solid #FF5EA8 !important;
   border-radius: 6px !important;
 }
 
-body .tuning-pneuma .controls-button--text {
+body .tuning-pneuma .controller__button .controls-button-content,
+body .tuning-player-pneuma .controller__button .controls-button-content {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  box-shadow: none !important;
+}
+
+body .tuning-pneuma .controls-button--text,
+body .tuning-player-pneuma .controls-button--text {
   color: #FFF0F7 !important;
 }
 
-body .tuning-pneuma .controls-button-shadow {
+body .tuning-pneuma .controls-button--text-border,
+body .tuning-player-pneuma .controls-button--text-border,
+body .tuning-pneuma .controls-button-shadow,
+body .tuning-player-pneuma .controls-button-shadow {
   display: none !important;
 }
 
@@ -9339,16 +9626,25 @@ body .tuning-pneuma .tuning-pneuma-main__total-price img {
   filter: hue-rotate(195deg) saturate(1.4) brightness(1.08) !important;
 }
 
-body .tuning-player-pneuma .tuning-player-pneuma-main-controller .controller__button {
-  background: #1A0E24 !important;
-  border: 1.5px solid rgba(255, 128, 191, 0.45) !important;
-  color: #FFF0F7 !important;
+body .tuning-player-pneuma .controller__button-icon,
+body .tuning-player-pneuma .controller__button:hover .controller__button-icon,
+body .tuning-player-pneuma .controller__button.pressed .controller__button-icon {
+  stroke: #FFF0F7 !important;
+  fill: none !important;
 }
 
-body .tuning-player-pneuma .controller__button-icon,
+body .tuning-player-pneuma .controls-button-icon_arrow,
+body .tuning-pneuma .controls-button-icon_arrow {
+  fill: #FFF0F7 !important;
+}
+
 body .tuning-player-pneuma .controls-button-icon_arrow path,
-body .tuning-pneuma .controls-button-icon_arrow path {
+body .tuning-player-pneuma .controller__button:hover .controls-button-icon_arrow path,
+body .tuning-player-pneuma .controller__button.pressed .controls-button-icon_arrow path,
+body .tuning-pneuma .controls-button-icon_arrow path,
+body .tuning-player-pneuma .controller__button.clickable:hover .arrow path {
   stroke: #FFF0F7 !important;
+  fill: #FFF0F7 !important;
 }
 
 /* TuningSprings (.springs) & TuningStage (.tuning-stage__container) */
@@ -9510,6 +9806,48 @@ body .taxi-styling .taxi-styling-bottom-bar__badge_active {
   background: #FF2E88 !important;
   color: #FFF0F7 !important;
   box-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.48) !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__badge_active .taxi-styling-bottom-bar__badge-text {
+  color: #FFF0F7 !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__badge_active .taxi-styling-bottom-bar__badge-icon {
+  filter: brightness(0) invert(1) !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__buttons {
+  align-items: stretch !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__button {
+  width: auto !important;
+  min-width: 24.5vh !important;
+  height: 5.8vh !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__button .main-button__component {
+  height: 100% !important;
+  box-sizing: border-box !important;
+  font-size: 1.85vh !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__button .main-button__content {
+  height: 100% !important;
+  padding: 0 2.0vh !important;
+  box-sizing: border-box !important;
+  white-space: nowrap !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__button .main-button__text,
+body .taxi-styling .taxi-styling-bottom-bar__price {
+  white-space: nowrap !important;
+}
+
+body .taxi-styling .taxi-styling-bottom-bar__price-icon {
+  filter: brightness(0) invert(1) !important;
+  margin: 0 0.45vh !important;
+  flex-shrink: 0 !important;
 }
 
 body .taxi-styling .main-button__shadow {
