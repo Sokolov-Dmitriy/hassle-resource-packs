@@ -462,7 +462,7 @@ body .authorization .registration-form__button:hover .registration-form__button-
 
 body .authorization .registration-form__button_active,
 body .authorization .registration-bonuses__button,
-body .authorization .registration-promocode__button:not(.registration-promocode__button_disabled),
+body .authorization .registration-promocode__button,
 body .authorization .registration-personalization__button {
   border-color: #00D9E8 !important;
 }
@@ -483,6 +483,18 @@ body .authorization .registration-personalization__button {
   opacity: 1 !important;
 }
 
+body .authorization .registration-promocode__button.registration-promocode__button_disabled {
+  border-color: #303B42 !important;
+}
+
+body .authorization .registration-promocode__button.registration-promocode__button_disabled .registration-promocode__button-background {
+  background: #1A2228 !important;
+}
+
+body .authorization .registration-promocode__button.registration-promocode__button_disabled .registration-promocode__button-text {
+  color: #64707C !important;
+}
+
 /* ---------- PERSONALIZATION STAGE ---------- */
 body .authorization .registration-personalization {
   width: 82vh !important;
@@ -493,7 +505,7 @@ body .authorization .registration-personalization-switcher {
   background: #13191E !important;
   border: 1px solid #303B42 !important;
   border-radius: 2px !important;
-  display: inline-flex !important;
+  display: flex !important;
 }
 
 body .authorization .registration-personalization-switcher__button {
@@ -653,7 +665,7 @@ body .loading-screen .loading-screen__text {
 }
 
 body .loading-screen .loading-screen__text::before {
-  content: "HASSLE WORKSHOP  \00B7  LOADING" !important;
+  content: "HASSLE WORKSHOP | LOADING" !important;
   display: block !important;
   color: #00D9E8 !important;
   font-size: 1.25vh !important;
@@ -1047,7 +1059,7 @@ body .full-screen-preloader .full-screen-preloader__pattern_bottom > * {
 }
 
 body .full-screen-preloader .full-screen-preloader__pattern_bottom::before {
-  content: "ЗАГРУЗКА..." !important;
+  content: "LOADING..." !important;
   display: block !important;
   color: #DCE3EA !important;
   font-size: 2.0vh !important;
@@ -1747,6 +1759,48 @@ body .accessories .accessories-preview__main .buy-text {
   color: #DCE3EA !important;
 }
 
+body .item-store .item-store-categories,
+body .accessories .accessories-categories {
+  width: 100% !important;
+  height: auto !important;
+  flex: 0 0 auto !important;
+  padding: 1.4vh 0 1.8vh !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body .item-store .item-store-categories .cards,
+body .accessories .accessories-categories .cards {
+  height: auto !important;
+  overflow: visible !important;
+}
+
+body .item-store .item-store-categories .cards-item,
+body .accessories .accessories-categories .cards-item {
+  box-sizing: border-box !important;
+}
+
+body .item-store .item-store-data,
+body .accessories .accessories-data {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  justify-content: flex-start !important;
+}
+
+body .item-store .item-store-data__content,
+body .accessories .accessories-data__content {
+  height: auto !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  max-height: 46vh !important;
+  overflow: hidden !important;
+  padding-top: 1.8vh !important;
+  margin-bottom: 1.2vh !important;
+  position: relative !important;
+  z-index: 1 !important;
+}
+
 body .clothing-store .clothing-store-preview,
 body .clothing-store .store-preview.store-preview_clothes,
 body .universal-store .store-preview.store-preview_clothes {
@@ -2185,6 +2239,17 @@ body .auction .auction-lots__card .card-top__buttons .button:nth-child(2) {
   color: #DCE3EA !important;
 }
 
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:first-child:hover,
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:nth-child(2):hover {
+  background: rgba(0, 217, 232, 0.22) !important;
+  border-color: #00D9E8 !important;
+}
+
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:first-child:hover svg,
+body .auction.auction_with-hover .auction-lots__card .card-top__buttons .button:nth-child(2):hover svg {
+  fill: #DCE3EA !important;
+}
+
 body .auction .auction-button:hover,
 body .auction.auction_with-hover .auction-button:hover,
 body .auction.auction_with-hover .auction-paginate .button:hover {
@@ -2201,6 +2266,56 @@ body .auction .auction-lots__card .card-top__buttons .button:last-child {
   border: 1px solid #00D9E8 !important;
   border-radius: 2px !important;
   color: #070A0E !important;
+}
+
+body .auction .auction-submit,
+body .auction .auction-create-lot .auction-button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
+  height: 3.6vh !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:last-child {
+  border-radius: 50% !important;
+}
+
+body .auction .auction-create-lot__row .select .arrow {
+  width: 2.2vh !important;
+  height: 2.2vh !important;
+  padding: 0.45vh !important;
+  box-sizing: border-box !important;
+  object-fit: contain !important;
+  opacity: 0.92 !important;
+  background: #1A2228 !important;
+  border: 1px solid #303B42 !important;
+  border-radius: 2px !important;
+}
+
+body .auction .auction-create-lot__row .select .arrow:hover,
+body .auction.auction_with-hover .auction-create-lot__row .select .arrow:hover {
+  opacity: 1 !important;
+  background: rgba(0, 217, 232, 0.20) !important;
+  border-color: #00D9E8 !important;
+}
+
+body .auction .auction-create-lot__row .select-value {
+  margin: 0 1.0vh !important;
+  min-width: 3.8vh !important;
+  text-align: center !important;
+}
+
+body .auction .auction-create-lot__row .auction-col .input-placeholder {
+  z-index: 0 !important;
+  pointer-events: none !important;
+  color: #89949F !important;
+  opacity: 0.72 !important;
+}
+
+body .auction .auction-create-lot__row .auction-col input {
+  position: relative !important;
+  z-index: 1 !important;
 }
 
 body .auction .auction-slider--container {
@@ -2452,63 +2567,105 @@ body .trade .trade__button:hover {
   border-color: #2BE3F0 !important;
 }
 
-body .trade .modal {
+body .iface-centered > .modal {
   background: #0D1216 !important;
   border: 1px solid #303B42 !important;
   border-top: 3px solid #00D9E8 !important;
   border-radius: 3px !important;
 }
 
-body .trade .modal__title,
-body .trade .modal__card-data .title {
+body .iface-centered > .modal .modal__close img {
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.78 !important;
+}
+
+body .iface-centered > .modal .modal__close:hover img {
+  opacity: 1 !important;
+}
+
+body .iface-centered > .modal .modal__title,
+body .iface-centered > .modal .modal__card-data .title {
   color: #DCE3EA !important;
 }
 
-body .trade .modal__text,
-body .trade .modal__card-data .text {
+body .iface-centered > .modal .modal__text,
+body .iface-centered > .modal .modal__card-data .text {
   color: #89949F !important;
 }
 
-body .trade .modal__card {
+body .iface-centered > .modal .modal__cards-container::before {
+  background: linear-gradient(180deg, #0D1216 0%, rgba(13, 18, 22, 0) 100%) !important;
+}
+
+body .iface-centered > .modal .modal__card {
   background: #13191E !important;
   border: 1px solid #303B42 !important;
   border-radius: 2px !important;
 }
 
-body .trade .modal__card:hover {
+body .iface-centered > .modal .modal__card:hover {
   background: #1A2228 !important;
   border-color: rgba(0, 217, 232, 0.55) !important;
 }
 
-body .trade .modal__card.selected {
+body .iface-centered > .modal .modal__card.selected {
   background: rgba(0, 217, 232, 0.18) !important;
   border-color: #00D9E8 !important;
 }
 
-body .trade .modal__input {
+body .iface-centered > .modal .modal__card-image,
+body .iface-centered > .modal .modal__card:hover .modal__card-image,
+body .iface-centered > .modal .modal__card.selected .modal__card-image {
+  background-image: none !important;
+}
+
+body .iface-centered > .modal .modal__input {
   background: #13191E !important;
   border: 1px solid #303B42 !important;
   border-radius: 2px !important;
 }
 
-body .trade .modal__input input {
+body .iface-centered > .modal .modal__input.error {
+  border-color: #EF5350 !important;
+}
+
+body .iface-centered > .modal .modal__input input {
   color: #DCE3EA !important;
 }
 
-body .trade .modal__button {
+body .iface-centered > .modal .rubl-icon,
+body .iface-centered > .modal .modal__input svg {
+  filter: brightness(0) invert(1) !important;
+}
+
+body .iface-centered > .modal .modal__button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  line-height: 1 !important;
   background: #1A2228 !important;
   border: 1px solid #303B42 !important;
   border-radius: 2px !important;
   color: #DCE3EA !important;
 }
 
-body .trade .modal__button.select {
+body .iface-centered > .modal .modal__button:hover {
+  background: #222C34 !important;
+  border-color: rgba(0, 217, 232, 0.55) !important;
+}
+
+body .iface-centered > .modal .modal__button.select {
   background: #00D9E8 !important;
   border-color: #00D9E8 !important;
   color: #070A0E !important;
 }
 
-body .trade .modal__cards-container .scrollbar-thumb {
+body .iface-centered > .modal .modal__button.select:hover {
+  background: #2BE3F0 !important;
+  border-color: #2BE3F0 !important;
+}
+
+body .iface-centered > .modal .modal__cards-container .scrollbar-thumb {
   background: #00D9E8 !important;
 }
 
@@ -3013,7 +3170,6 @@ body .inventory .inventory-capacity__content {
   flex-direction: column !important;
   align-items: flex-start !important;
   justify-content: center !important;
-  gap: 0.14vw !important;
   margin-right: 0.55vw !important;
 }
 
@@ -3046,6 +3202,7 @@ body .inventory .inventory-capacity__label {
 }
 
 body .inventory .inventory-capacity__value {
+  margin-top: 0.14vw !important;
   color: #DCE3EA !important;
   font-size: 0.90vw !important;
   font-style: normal !important;
@@ -4800,7 +4957,6 @@ body .stall .stall__goods-list__row {
   background-image: none !important;
   display: flex !important;
   justify-content: flex-start !important;
-  gap: 1.5vh !important;
   margin-top: 1.5vh !important;
   padding-bottom: 1.4vh !important;
   border-bottom: 1px solid #212A31 !important;
@@ -4819,7 +4975,7 @@ body .stall .stall__goods-list__col {
   background: #13191E !important;
   border: 1px solid #303B42 !important;
   border-radius: 3px !important;
-  margin: 0 !important;
+  margin: 0 0 0 1.5vh !important;
   flex: 1 1 0 !important;
   min-width: 0 !important;
   max-width: 19.6vh !important;
@@ -4827,6 +4983,10 @@ body .stall .stall__goods-list__col {
   align-items: center !important;
   box-sizing: border-box !important;
   transition: background-color 0.14s ease, border-color 0.14s ease, transform 0.14s ease !important;
+}
+
+body .stall .stall__goods-list__col:first-child {
+  margin-left: 0 !important;
 }
 
 body .stall .stall__goods-list__col:hover {
@@ -4891,6 +5051,14 @@ body .stall .stall__back:hover {
   fill: #00D9E8 !important;
 }
 
+body .stall .stall__back img {
+  width: 2.3vh !important;
+  height: 1.35vh !important;
+  margin-right: 0.6vh !important;
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.92 !important;
+}
+
 body .stall .stall__good .stall__goods-list__row {
   background: #13191E !important;
   border: 1px solid #303B42 !important;
@@ -4951,6 +5119,14 @@ body .stall .stall__good-data .data .timer {
 
 body .stall .stall__good-data .data .timer::before {
   display: none !important;
+}
+
+body .stall .stall__good-data .data .timer * {
+  color: #DCE3EA !important;
+}
+
+body .stall .stall__good-data .data .timer svg path {
+  fill: #00D9E8 !important;
 }
 
 body .stall .stall__good-data .data .faction-visible__title {
@@ -5110,12 +5286,24 @@ body .manage .manage-card__stat .selected {
   background: #00D9E8 !important;
   color: #070A0E !important;
   font-weight: 700 !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 2.8vh !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
 }
 
 body .manage .manage-card__stat .card {
   background: #0D1216 !important;
   border: 1px solid #212A31 !important;
   color: #DCE3EA !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  height: 2.8vh !important;
+  line-height: 1 !important;
+  box-sizing: border-box !important;
 }
 
 body .manage .manage-item {
@@ -5191,7 +5379,18 @@ body .manage .manage__modal-item .price svg path {
   fill: #DCE3EA !important;
 }
 
-body .manage .manage-row__text-ruble,
+body .manage .manage-row__text-ruble {
+  width: 1.25vh !important;
+  height: 1.25vh !important;
+  top: 50% !important;
+  right: -1.75vh !important;
+  margin-left: 0 !important;
+  transform: translateY(-50%) !important;
+  object-fit: contain !important;
+  filter: brightness(0) invert(76%) sepia(42%) saturate(580%) hue-rotate(104deg) brightness(95%) contrast(94%) !important;
+  opacity: 0.95 !important;
+}
+
 body .manage .manage__modal-item-ruble {
   filter: brightness(0) invert(1) opacity(0.82) !important;
 }
@@ -5269,717 +5468,259 @@ body .st-card .st-card__item:hover .st-card__item-text {
 }
 
 /* ---------- TACTICAL CHAMFER HUD (Radmir + Hassle Info) ---------- */
-@keyframes rhudSpinCw {
-  0% { transform: rotate(0deg); }
-  100% { transform: rotate(360deg); }
-}
-
-@keyframes rhudSpinCcw {
-  0% { transform: rotate(360deg); }
-  100% { transform: rotate(0deg); }
-}
-
-@keyframes rhudScanSweep {
-  0% { left: -35%; opacity: 0; }
-  68% { left: -35%; opacity: 0; }
-  78% { opacity: 0.72; }
-  94% { left: 115%; opacity: 0.2; }
-  100% { left: 115%; opacity: 0; }
-}
-
-@keyframes rhudShimmer {
-  0% { left: -55%; opacity: 0; }
-  66% { left: -55%; opacity: 0; }
-  76% { opacity: 0.85; }
-  94% { left: 135%; opacity: 0; }
-  100% { left: 135%; opacity: 0; }
-}
-
-@keyframes rhudCritPulse {
-  0% { box-shadow: 0 0 0.4vh rgba(228, 91, 91, 0.35); }
-  50% { box-shadow: 0 0 1.4vh rgba(228, 91, 91, 0.92); }
-  100% { box-shadow: 0 0 0.4vh rgba(228, 91, 91, 0.35); }
-}
-
-@keyframes rhudHeartCalm {
-  0% { transform: scale(1); }
-  14% { transform: scale(1.07); }
-  28% { transform: scale(1); }
-  100% { transform: scale(1); }
-}
-
-@keyframes rhudHeartCrit {
-  0% { transform: scale(1); }
-  16% { transform: scale(1.18); }
-  32% { transform: scale(0.98); }
-  48% { transform: scale(1.14); }
-  66% { transform: scale(1); }
-  100% { transform: scale(1); }
-}
-
-@keyframes rhudAmberBlink {
-  0% { opacity: 1; }
-  50% { opacity: 0.42; }
-  100% { opacity: 1; }
-}
-
-@keyframes rhudOnlinePulse {
-  0% { opacity: 1; transform: scale(1); }
-  50% { opacity: 0.45; transform: scale(0.76); }
-  100% { opacity: 1; transform: scale(1); }
-}
-
-@keyframes rhudWantedStrobeRed {
-  0% { filter: hue-rotate(0deg) saturate(1.25) brightness(1.05); }
-  49% { filter: hue-rotate(0deg) saturate(1.25) brightness(1.05); }
-  50% { filter: hue-rotate(185deg) saturate(1.45) brightness(1.15); }
-  100% { filter: hue-rotate(185deg) saturate(1.45) brightness(1.15); }
-}
-
-@keyframes rhudWantedStrobeCyan {
-  0% { filter: hue-rotate(185deg) saturate(1.45) brightness(1.15); }
-  49% { filter: hue-rotate(185deg) saturate(1.45) brightness(1.15); }
-  50% { filter: hue-rotate(0deg) saturate(1.25) brightness(1.05); }
-  100% { filter: hue-rotate(0deg) saturate(1.25) brightness(1.05); }
-}
-
-/* 1. Radmir HUD (default top-right HUD) */
+/* 1. Top-right Player Info (.hud-radmir-info, HUD 14.12.2026) */
 body .hud-radmir-info {
-  right: 1.8vw !important;
-  top: 2.0vh !important;
-  align-items: flex-start !important;
   font-family: "Hassle Open Sans", "OpenSans", sans-serif !important;
+  font-style: normal !important;
+  color: #DCE3EA !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__bg,
-body .hud-radmir-info .hud-radmir-info__logo,
-body .hud-radmir-info .hud-radmir-info__fist-lamps,
-body .hud-radmir-info .hud-radmir-info__patrons-bg,
-body .hud-radmir-info .hud-radmir-info-data__money-underline,
-body .hud-radmir-info .hud-radmir-info-data__lamps {
+body .hud-radmir-info .hud-radmir-info__logo-bonus {
+  background: linear-gradient(135deg, #008C99 0%, #00D9E8 100%) !important;
+  color: #070A0E !important;
+  border: 1px solid #6CEEF7 !important;
+  box-shadow: 0 0 1.2vh rgba(0, 217, 232, 0.45) !important;
+}
+
+body .hud-radmir-info .hud-radmir-info__logo-bonus_x2 {
+  background: linear-gradient(135deg, #D99B26 0%, #F2B94B 100%) !important;
+  color: #070A0E !important;
+  border-color: #FDE68A !important;
+}
+
+body .hud-radmir-info .hud-notification__bell,
+body .hud-radmir-info .hud-notification__control .controls-button-content {
+  background: rgba(13, 17, 21, 0.92) !important;
+  border: 1px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.30) !important;
+}
+
+body .hud-radmir-info .hud-notification__label {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-info .armour-bar {
+  background-color: rgba(13, 17, 21, 0.92) !important;
+  border: 0.14vh solid #303B42 !important;
+  border-left: 0.25vh solid #6CEEF7 !important;
+  border-radius: 2px !important;
+  box-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.22) !important;
+}
+
+body .hud-radmir-info .armour-bar__track-bg {
+  background-color: rgba(0, 217, 232, 0.14) !important;
+}
+
+body .hud-radmir-info .armour-bar__line {
+  background: linear-gradient(90deg, #009FB0 0%, #6CEEF7 100%) !important;
+}
+
+body .hud-radmir-info .armour-bar__preview {
+  background: #DCE3EA !important;
+}
+
+body .hud-radmir-info .health-bar {
+  --line-color: #00D9E8 !important;
+  --preview-line-color: #6CEEF7 !important;
+  --track-color: rgba(0, 217, 232, 0.16) !important;
+  background-color: rgba(13, 17, 21, 0.94) !important;
+  border: 0.14vh solid #303B42 !important;
+  border-left: 0.28vh solid #00D9E8 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 0 1.2vh rgba(0, 217, 232, 0.26) !important;
+}
+
+body .hud-radmir-info .health-bar_medkit {
+  --line-color: #58C879 !important;
+  --preview-line-color: rgba(88, 200, 121, 0.68) !important;
+  --track-color: rgba(88, 200, 121, 0.18) !important;
+  border-color: #58C879 !important;
+  box-shadow: 0 0 1.2vh rgba(88, 200, 121, 0.30) !important;
+}
+
+body .hud-radmir-info .health-bar_drugs {
+  --line-color: #A78BFA !important;
+  --preview-line-color: rgba(167, 139, 250, 0.68) !important;
+  --track-color: rgba(167, 139, 250, 0.18) !important;
+  border-color: #A78BFA !important;
+  box-shadow: 0 0 1.2vh rgba(167, 139, 250, 0.30) !important;
+}
+
+body .hud-radmir-info .health-bar_danger {
+  --line-color: #E45B5B !important;
+  --track-color: rgba(228, 91, 91, 0.22) !important;
+  border-color: #E45B5B !important;
+  box-shadow: 0 0 1.4vh rgba(228, 91, 91, 0.48) !important;
+}
+
+body .hud-radmir-info .hunger-bar {
+  background-color: rgba(13, 17, 21, 0.92) !important;
+  border: 0.14vh solid #303B42 !important;
+  border-left: 0.25vh solid #F2B94B !important;
+  border-radius: 2px !important;
+  box-shadow: 0 0 1.0vh rgba(242, 185, 75, 0.20) !important;
+}
+
+body .hud-radmir-info .hunger-bar__track-bg {
+  background-color: rgba(242, 185, 75, 0.14) !important;
+}
+
+body .hud-radmir-info .hunger-bar__line {
+  background: linear-gradient(90deg, #B58124 0%, #F2B94B 100%) !important;
+}
+
+body .hud-radmir-info .info-block__value {
+  color: #DCE3EA !important;
+  text-shadow: 0 1px 2px #070A0E !important;
+}
+
+body .hud-radmir-info .info-block__value-prefix {
+  color: #64707C !important;
+  opacity: 1 !important;
+}
+
+body .hud-radmir-info .info-block__fast-use-count {
+  color: #00D9E8 !important;
+}
+
+body .hud-radmir-info .info-block__fast-use-text {
+  color: #89949F !important;
+}
+
+body .hud-radmir-info .status-block__circle {
+  background: rgba(13, 17, 21, 0.94) !important;
+  border: 0.12vh solid #00D9E8 !important;
+  box-shadow: 0 0 0.9vh rgba(0, 217, 232, 0.28) !important;
+}
+
+body .hud-radmir-info .status-block__time,
+body .hud-radmir-info .status-block__text {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-info .stars.stars_visible {
+  height: auto !important;
+  background: rgba(13, 17, 21, 0.92) !important;
+  border: 1px solid #303B42 !important;
+  border-left: 2.5px solid #E45B5B !important;
+  border-radius: 3px !important;
+  padding: 0.28vh 0.72vh !important;
+  box-shadow: 0 0 1.0vh rgba(0, 0, 0, 0.55) !important;
+}
+
+body .hud-radmir-info .stars__text {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-info .money__bg {
   display: none !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__content {
-  margin-right: 1.45vh !important;
+body .hud-radmir-info .money__count {
+  background: rgba(13, 17, 21, 0.94) !important;
+  border: 1px solid rgba(88, 200, 121, 0.45) !important;
+  border-left: 3px solid #58C879 !important;
+  border-radius: 3px !important;
+  padding: 0.35vh 1.1vh !important;
+  box-shadow: 0 0.5vh 1.4vh rgba(0, 0, 0, 0.52) !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data__bars {
-  margin-top: 0 !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-end !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar:first-child {
-  margin-right: 0 !important;
-  margin-top: 0 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar:nth-child(2) {
-  margin-right: 0 !important;
-  margin-top: 0.85vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_two {
-  width: auto !important;
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: flex-end !important;
-}
-
-/* HP chamfered plate */
-body .hud-radmir-info .hud-radmir-info-data__bar_health {
-  width: 22.8vh !important;
-  height: 3.7vh !important;
-  position: relative !important;
-  z-index: 2 !important;
-  background-color: transparent !important;
-  background-image:
-    linear-gradient(135deg, transparent 0.7vh, #00D9E8 0.7vh, #00D9E8 1.0vh, #303B42 1.0vh),
-    linear-gradient(#303B42, #303B42),
-    linear-gradient(#303B42, #303B42),
-    linear-gradient(315deg, transparent 0.6vh, #303B42 0.6vh) !important;
-  background-position: top left, top right, bottom left, bottom right !important;
-  background-size: 52% 52% !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data_with-values .hud-radmir-info-data__bar_health {
-  width: 26.8vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health > .hud-radmir-info-data__bar__before {
-  display: block !important;
-  position: absolute !important;
-  top: 1px !important;
-  right: 1px !important;
-  bottom: 1px !important;
-  left: 1px !important;
-  width: auto !important;
-  height: auto !important;
-  transform: none !important;
-  z-index: 0 !important;
-  pointer-events: none !important;
-  background-color: transparent !important;
-  background-image:
-    linear-gradient(135deg, transparent 0.7vh, rgba(13, 17, 21, 0.92) 0.7vh),
-    linear-gradient(rgba(13, 17, 21, 0.92), rgba(13, 17, 21, 0.92)),
-    linear-gradient(rgba(13, 17, 21, 0.92), rgba(13, 17, 21, 0.92)),
-    linear-gradient(315deg, transparent 0.6vh, rgba(13, 17, 21, 0.92) 0.6vh) !important;
-  background-position: top left, top right, bottom left, bottom right !important;
-  background-size: 52% 52% !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar__bg {
-  clip-path: none !important;
-  left: 1.2vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  width: 17.31vh !important;
-  height: 1.28vh !important;
-  background: rgba(0, 217, 232, 0.12) !important;
-  border: 1px solid #212A31 !important;
-  border-radius: 1px !important;
-  opacity: 1 !important;
-  z-index: 1 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar {
-  clip-path: none !important;
-  left: 1.2vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  height: 1.28vh !important;
-  background-color: transparent !important;
-  background-image:
-    repeating-linear-gradient(90deg, transparent 0, transparent 1.55vh, rgba(7, 10, 14, 0.65) 1.55vh, rgba(7, 10, 14, 0.65) 1.75vh),
-    linear-gradient(90deg, #008C99 0%, #00D9E8 100%) !important;
-  border-radius: 1px !important;
-  z-index: 2 !important;
-  overflow: hidden !important;
-}
-
-/* HP icon & value */
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__bar-icon {
-  left: 19.3vh !important;
-  right: auto !important;
-  top: 50% !important;
-  margin-top: -1.1vh !important;
-  width: 2.2vh !important;
-  height: 2.2vh !important;
-  background: url("assets/hud/heart.svg") center/contain no-repeat !important;
-  animation: rhudHeartCalm 2.8s ease-in-out infinite !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__bar-icon img {
-  opacity: 0 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__bar-value {
-  left: auto !important;
-  right: 1.05vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
+body .hud-radmir-info .money__amount {
   color: #DCE3EA !important;
-  font-size: 1.85vh !important;
-  font-weight: 700 !important;
-  line-height: 2.2vh !important;
-  text-shadow: none !important;
-  z-index: 3 !important;
+  text-shadow: 0 1px 2px #070A0E !important;
 }
 
-/* Critical HP <= 25 (width 0..4.33vh out of 17.31vh) */
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0vh"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0."],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1vh"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1."],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2vh"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2."],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3vh"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3."],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4vh"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.0"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.1"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.2"],
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.3"] {
-  background-color: transparent !important;
-  background-image:
-    repeating-linear-gradient(90deg, transparent 0, transparent 1.55vh, rgba(7, 10, 14, 0.65) 1.55vh, rgba(7, 10, 14, 0.65) 1.75vh),
-    linear-gradient(90deg, #9E2A2A 0%, #E45B5B 100%) !important;
-  animation: rhudCritPulse 0.9s ease-in-out infinite !important;
+body .hud-radmir-info .money__notification-block {
+  background: rgba(13, 28, 24, 0.95) !important;
+  border: 1px solid #58C879 !important;
+  box-shadow: 0 0 1.0vh rgba(88, 200, 121, 0.28) !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0vh"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0."] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1vh"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1."] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2vh"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2."] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3vh"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3."] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4vh"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.0"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.1"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.2"] ~ .hud-radmir-info-data__progress-bar__bg,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.3"] ~ .hud-radmir-info-data__progress-bar__bg {
-  background: rgba(228, 91, 91, 0.22) !important;
+body .hud-radmir-info .money__notification-amount {
+  color: #58C879 !important;
+}
+
+body .hud-radmir-info .money__notification_negative .money__notification-block {
+  background: rgba(34, 13, 17, 0.95) !important;
   border-color: #E45B5B !important;
+  box-shadow: 0 0 1.0vh rgba(228, 91, 91, 0.32) !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0."] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1."] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2."] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3."] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.0"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.1"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.2"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.3"] ~ .hud-radmir-info-data__bar-icon {
-  background-image: url("assets/hud/heart-crit.svg") !important;
-  animation: rhudHeartCrit 0.85s ease-in-out infinite !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 0."] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 1."] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 2."] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 3."] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.0"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.1"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.2"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar[style^="width: 4.3"] ~ .hud-radmir-info-data__bar-value {
+body .hud-radmir-info .money__notification_negative .money__notification-amount {
   color: #E45B5B !important;
 }
 
-/* Armour bar (width stays exact track width because Vue uses %!) */
-body .hud-radmir-info .hud-radmir-info-data__bar_armour {
-  width: 7.4vh !important;
-  height: 3.7vh !important;
-  position: relative !important;
-  margin-right: 4.8vh !important;
-  z-index: 2 !important;
+/* Bottom-right WeaponSelector (.hud-radmir-weapon-selector) */
+body .hud-radmir-weapon-selector {
+  font-family: "Hassle Open Sans", "OpenSans", sans-serif !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data.hud-radmir-info-data_with-values .hud-radmir-info-data__bar_armour {
-  margin-right: 8.4vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour > .hud-radmir-info-data__bar__before {
-  display: block !important;
-  position: absolute !important;
-  top: 0 !important;
-  bottom: 0 !important;
-  left: -1.1vh !important;
-  right: -3.8vh !important;
-  width: auto !important;
-  height: auto !important;
-  background-color: rgba(13, 17, 21, 0.92) !important;
-  background-image: none !important;
-  border: 1px solid #303B42 !important;
-  border-left: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  z-index: 0 !important;
-  pointer-events: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data.hud-radmir-info-data_with-values .hud-radmir-info-data__bar_armour > .hud-radmir-info-data__bar__before {
-  right: -7.4vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour > .hud-radmir-info-data__bar__after {
-  display: block !important;
-  position: absolute !important;
-  left: 0 !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  width: 7.4vh !important;
-  height: 1.28vh !important;
-  background-color: rgba(0, 217, 232, 0.12) !important;
-  background-image: none !important;
-  border: 1px solid #212A31 !important;
-  border-radius: 1px !important;
-  z-index: 1 !important;
-  pointer-events: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar_armour {
-  clip-path: none !important;
-  left: 0 !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  height: 1.28vh !important;
-  background: linear-gradient(90deg, #009FB0 0%, #6CEEF7 100%) !important;
-  border-radius: 1px !important;
-  z-index: 2 !important;
-  overflow: hidden !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour .hud-radmir-info-data__bar-icon {
-  left: 8.1vh !important;
-  right: auto !important;
-  top: 50% !important;
-  margin-top: -1.05vh !important;
-  width: 2.1vh !important;
-  height: 2.1vh !important;
-  background: url("assets/hud/armour.svg") center/contain no-repeat !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour .hud-radmir-info-data__bar-icon img {
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-plate__frame,
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card__shadow {
   opacity: 0 !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data__bar_armour .hud-radmir-info-data__bar-value {
-  left: 10.7vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
-  color: #DCE3EA !important;
-  font-size: 1.75vh !important;
-  font-weight: 700 !important;
-  line-height: 2.1vh !important;
-  text-shadow: none !important;
-  z-index: 3 !important;
-}
-
-/* Hunger chamfered plate */
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger {
-  width: 12.2vh !important;
-  height: 3.15vh !important;
-  margin-top: 0.85vh !important;
-  margin-right: 0 !important;
-  position: relative !important;
-  z-index: 2 !important;
-  background-color: transparent !important;
-  background-image:
-    linear-gradient(135deg, transparent 0.6vh, #00D9E8 0.6vh, #00D9E8 0.9vh, #303B42 0.9vh),
-    linear-gradient(#303B42, #303B42),
-    linear-gradient(#303B42, #303B42),
-    linear-gradient(315deg, transparent 0.55vh, #303B42 0.55vh) !important;
-  background-position: top left, top right, bottom left, bottom right !important;
-  background-size: 52% 52% !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data_with-values .hud-radmir-info-data__bar_hunger {
-  width: 16.0vh !important;
-  margin-right: 0 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger > .hud-radmir-info-data__bar__before {
-  display: block !important;
-  position: absolute !important;
-  top: 1px !important;
-  right: 1px !important;
-  bottom: 1px !important;
-  left: 1px !important;
-  width: auto !important;
-  height: auto !important;
-  transform: none !important;
-  z-index: 0 !important;
-  pointer-events: none !important;
-  background-color: transparent !important;
-  background-image:
-    linear-gradient(135deg, transparent 0.6vh, rgba(13, 17, 21, 0.92) 0.6vh),
-    linear-gradient(rgba(13, 17, 21, 0.92), rgba(13, 17, 21, 0.92)),
-    linear-gradient(rgba(13, 17, 21, 0.92), rgba(13, 17, 21, 0.92)),
-    linear-gradient(315deg, transparent 0.55vh, rgba(13, 17, 21, 0.92) 0.55vh) !important;
-  background-position: top left, top right, bottom left, bottom right !important;
-  background-size: 52% 52% !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar__bg.hud-radmir-info-data__progress-bar_hunger {
-  clip-path: none !important;
-  left: 1.15vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  width: 6.67vh !important;
-  height: 0.95vh !important;
-  background: rgba(242, 185, 75, 0.12) !important;
-  border: 1px solid #212A31 !important;
-  border-radius: 1px !important;
-  opacity: 1 !important;
-  z-index: 1 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger {
-  clip-path: none !important;
-  margin-left: 0 !important;
-  left: 1.15vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  height: 0.95vh !important;
-  background: #89949F !important;
-  border-radius: 1px !important;
-  z-index: 2 !important;
-  overflow: hidden !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger .hud-radmir-info-data__bar-icon {
-  left: 8.55vh !important;
-  right: auto !important;
-  top: 50% !important;
-  margin-top: -0.95vh !important;
-  width: 1.9vh !important;
-  height: 1.9vh !important;
-  background: url("assets/hud/hunger.svg") center/contain no-repeat !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger .hud-radmir-info-data__bar-icon img {
-  opacity: 0 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger .hud-radmir-info-data__bar-value {
-  left: auto !important;
-  right: 1.05vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
-  color: #DCE3EA !important;
-  font-size: 1.65vh !important;
-  font-weight: 700 !important;
-  line-height: 2.0vh !important;
-  text-shadow: none !important;
-  z-index: 3 !important;
-}
-
-/* Low hunger <= 15% (width 0..1.0vh out of 6.67vh) */
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 0vh"],
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 0."],
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 1vh"],
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 1.0"] {
-  background: #F2B94B !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 0vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 0."] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 1vh"] ~ .hud-radmir-info-data__bar-icon,
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 1.0"] ~ .hud-radmir-info-data__bar-icon {
-  background-image: url("assets/hud/hunger-low.svg") !important;
-  animation: rhudAmberBlink 1.5s ease-in-out infinite !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 0vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 0."] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 1vh"] ~ .hud-radmir-info-data__bar-value,
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger[style*="width: 1.0"] ~ .hud-radmir-info-data__bar-value {
-  color: #F2B94B !important;
-}
-
-/* Money plate */
-body .hud-radmir-info .hud-radmir-info-data__money {
-  margin-right: 0 !important;
-  margin-top: 0.85vh !important;
-  justify-content: flex-end !important;
-  text-shadow: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__money-wrapper {
-  background: rgba(13, 17, 21, 0.92) url("assets/hud/ruble-chip.svg") 0.95vh center / 2.1vh 2.1vh no-repeat !important;
-  border: 1px solid rgba(88, 200, 121, 0.42) !important;
-  border-left: 3px solid #58C879 !important;
-  border-radius: 2px !important;
-  padding: 0.42vh 1.15vh 0.42vh 3.7vh !important;
-  color: #DCE3EA !important;
-  font-size: 1.95vh !important;
-  font-weight: 700 !important;
-  line-height: 2.3vh !important;
-  box-shadow: 0 0.5vh 1.6vh rgba(0, 0, 0, 0.5) !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__money-wrapper img {
-  display: none !important;
-}
-
-/* Wanted diamonds + police strobe */
-body .hud-radmir-info .hud-radmir-info-data__wanted {
-  margin-right: 0 !important;
-  margin-top: 0.7vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-wanted__star {
-  width: 1.75vh !important;
-  height: 1.75vh !important;
-  margin-left: 0.45vh !important;
-  opacity: 0.24 !important;
-  filter: grayscale(1) brightness(0.75) !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-wanted__star.hud-radmir-info-wanted__star_active {
-  opacity: 1 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-wanted__star.hud-radmir-info-wanted__star_active:nth-child(odd) {
-  animation: rhudWantedStrobeRed 1.1s steps(1, end) infinite !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-wanted__star.hud-radmir-info-wanted__star_active:nth-child(even) {
-  animation: rhudWantedStrobeCyan 1.1s steps(1, end) infinite !important;
-}
-
-/* Right Emblem / Weapon Chamfered Module */
-body .hud-radmir-info .hud-radmir-info__fist {
-  width: 11.8vh !important;
-  height: 11.8vh !important;
-  padding: 1px !important;
-  box-sizing: border-box !important;
-  position: relative !important;
-  z-index: 2 !important;
-  background-color: transparent !important;
-  background-image:
-    linear-gradient(135deg, transparent 1.0vh, #00D9E8 1.0vh, #00D9E8 1.35vh, #303B42 1.35vh),
-    linear-gradient(#303B42, #303B42),
-    linear-gradient(#303B42, #303B42),
-    linear-gradient(315deg, transparent 0.85vh, #303B42 0.85vh) !important;
-  background-position: top left, top right, bottom left, bottom right !important;
-  background-size: 52% 52% !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__fist-content {
-  width: 100% !important;
-  height: 100% !important;
-  border: none !important;
-  border-radius: 0 !important;
-  position: relative !important;
-  background-color: transparent !important;
-  background-image:
-    url("assets/hud/reticle-outer.svg"),
-    url("assets/hud/reticle-inner.svg"),
-    linear-gradient(135deg, transparent 1.0vh, rgba(13, 17, 21, 0.92) 1.0vh),
-    linear-gradient(rgba(13, 17, 21, 0.92), rgba(13, 17, 21, 0.92)),
-    linear-gradient(rgba(13, 17, 21, 0.92), rgba(13, 17, 21, 0.92)),
-    linear-gradient(315deg, transparent 0.85vh, rgba(13, 17, 21, 0.92) 0.85vh) !important;
-  background-position: center, center, top left, top right, bottom left, bottom right !important;
-  background-size: 88% 88%, 88% 88%, 52% 52%, 52% 52%, 52% 52%, 52% 52% !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__fist-logo {
-  width: 6.4vh !important;
-  height: 6.4vh !important;
-  object-fit: contain !important;
-  position: relative !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__fist-weapon {
-  width: 8.8vh !important;
-  height: 8.8vh !important;
-  background-size: contain !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  position: relative !important;
-  z-index: 2 !important;
-}
-
-/* Server tag below emblem */
-body .hud-radmir-info .hud-radmir-info__server {
-  bottom: -3.4vh !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  width: auto !important;
-  min-width: 8.6vh !important;
-  height: 2.6vh !important;
-  padding: 0 1.0vh 0 5.4vh !important;
-  box-sizing: border-box !important;
-  background: rgba(13, 17, 21, 0.94) url("assets/hud/srv-prefix.svg") 0.85vh center / 4.2vh 1.45vh no-repeat !important;
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card__plate {
+  background: rgba(13, 17, 21, 0.94) !important;
   border: 1px solid #303B42 !important;
-  border-bottom: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: center !important;
-  white-space: nowrap !important;
-  box-shadow: 0 0.4vh 1.2vh rgba(0, 0, 0, 0.55) !important;
+  border-left: 3px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 0.8vh 2.2vh rgba(0, 0, 0, 0.62) !important;
+  box-sizing: border-box !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__server-value {
-  display: block !important;
-  white-space: nowrap !important;
-  color: #DCE3EA !important;
-  font-size: 1.35vh !important;
-  font-weight: 700 !important;
-  line-height: 1.4vh !important;
-  letter-spacing: 0.04em !important;
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card__caliber-text {
+  color: #00D9E8 !important;
 }
 
-/* x2 / x3 Bonus chip */
-body .hud-radmir-info .hud-radmir-info__bonus {
-  right: -0.65vh !important;
-  top: -0.75vh !important;
-  width: 3.9vh !important;
-  height: 2.45vh !important;
-  background-size: contain !important;
-  background-position: center !important;
-  overflow: hidden !important;
-  z-index: 6 !important;
-}
-
-/* Patrons counter */
-body .hud-radmir-info .hud-radmir-info__patrons {
-  right: 0 !important;
-  top: 15.8vh !important;
-  bottom: auto !important;
-  height: auto !important;
-  width: 11.8vh !important;
-  justify-content: center !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons-content {
-  background: rgba(13, 17, 21, 0.94) url("assets/hud/patrons.svg") 0.75vh center / 1.4vh 1.7vh no-repeat !important;
-  border: 1px solid #303B42 !important;
-  border-left: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  padding: 0.35vh 0.9vh 0.35vh 2.55vh !important;
-  box-shadow: 0 0.4vh 1.2vh rgba(0, 0, 0, 0.5) !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons-content img {
-  display: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons-value {
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-faction {
   color: #89949F !important;
-  font-size: 1.45vh !important;
-  font-weight: 700 !important;
-  line-height: 2.0vh !important;
-  text-shadow: none !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__patrons-value__total {
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info__ammo-clip {
   color: #DCE3EA !important;
-  margin-right: 0.3vh !important;
+  text-shadow: 0 0 0.9vh rgba(0, 217, 232, 0.38) !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info__ammo-total {
+  color: #89949F !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info__name {
+  background: rgba(7, 10, 14, 0.94) !important;
+  border: 1px solid #303B42 !important;
+  border-bottom: 1.5px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info_low-ammo .hud-radmir-weapon-selector-card-info__ammo-clip {
+  color: #E45B5B !important;
+  text-shadow: 0 0 1.0vh rgba(228, 91, 91, 0.65) !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-carousel__dot_active circle:last-child {
+  fill: #00D9E8 !important;
+}
+
+/* Bottom-center ProgressIndicators */
+body .progress-indicator__bar {
+  background: rgba(13, 17, 21, 0.94) !important;
+  border: 0.12vh solid #00D9E8 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.28) !important;
 }
 
 /* 2. Hassle HUD (alternate HUD style in settings) */
 body .hud-hassle-info {
-  right: 1.8vw !important;
-  top: 2.0vh !important;
-  align-items: flex-start !important;
   font-family: "Hassle Open Sans", "OpenSans", sans-serif !important;
+  background: rgba(13, 17, 21, 0.92) !important;
+  border: 1px solid #303B42 !important;
+  border-top: 2px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  box-shadow: 0 0.8vh 2.2vh rgba(0, 0, 0, 0.62) !important;
 }
 
 body .hud-hassle-info .hud-hassle-info__fist__before,
@@ -5995,300 +5736,115 @@ body .hud-hassle-info .hud-hassle-info-data__money-underline {
 }
 
 body .hud-hassle-info .hud-hassle-info-data__meta {
-  margin-right: 0 !important;
-  margin-top: 0 !important;
-  margin-bottom: 0.7vh !important;
-  background: rgba(13, 17, 21, 0.92) !important;
-  border: 1px solid #303B42 !important;
-  border-right: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  padding: 0.35vh 1.0vh !important;
+  background: transparent !important;
 }
 
 body .hud-hassle-info .hud-hassle-info-data__meta__item,
 body .hud-hassle-info .hud-hassle-info-data__meta__server {
-  font-style: normal !important;
-  font-size: 1.5vh !important;
-  line-height: 2.0vh !important;
-  height: auto !important;
-  width: auto !important;
+  background: #0D1115 !important;
+  border: 1px solid #303B42 !important;
+  border-radius: 2px !important;
   color: #DCE3EA !important;
-  text-shadow: none !important;
+  font-weight: 700 !important;
 }
 
 body .hud-hassle-info .hud-hassle-info-data__meta__server-value {
-  margin-top: 0 !important;
   color: #00D9E8 !important;
-  font-weight: 700 !important;
 }
 
-body .hud-hassle-info .hud-hassle-info-data__bars {
-  margin-top: 0 !important;
-  margin-right: 0 !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-end !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar:first-child,
-body .hud-hassle-info .hud-hassle-info-data__bar:nth-child(2) {
-  margin-right: 0 !important;
-  margin-top: 0 !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_two {
-  width: auto !important;
-  margin-top: 0.7vh !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: flex-end !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_health {
-  width: 28.4vh !important;
-  height: 3.7vh !important;
-  position: relative !important;
-  background: rgba(13, 17, 21, 0.92) !important;
+body .hud-hassle-info .hud-hassle-info-data__bar_health,
+body .hud-hassle-info .hud-hassle-info-data__bar_hunger,
+body .hud-hassle-info .hud-hassle-info-data__bar_armour {
+  background: #0D1115 !important;
   border: 1px solid #303B42 !important;
   border-left: 2px solid #00D9E8 !important;
   border-radius: 2px !important;
-  padding: 0 1.1vh !important;
-  box-sizing: border-box !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_health .hud-hassle-info-data__progress-bar {
-  clip-path: none !important;
-  margin-left: 0 !important;
-  height: 1.25vh !important;
-  background: linear-gradient(90deg, #008C99 0%, #00D9E8 100%) !important;
-  border-radius: 1px !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_hunger {
-  width: 18.8vh !important;
-  height: 3.2vh !important;
-  position: relative !important;
-  background: rgba(13, 17, 21, 0.92) !important;
-  border: 1px solid #303B42 !important;
-  border-left: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  padding: 0 1.1vh !important;
-  box-sizing: border-box !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_hunger .hud-hassle-info-data__progress-bar {
-  clip-path: none !important;
-  margin-left: 0 !important;
-  height: 0.95vh !important;
-  background: #89949F !important;
-  border-radius: 1px !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_health .hud-hassle-info-data__bar-icon {
-  right: 4.1vh !important;
-  width: 2.1vh !important;
-  height: 2.1vh !important;
-  background: url("assets/hud/heart.svg") center/contain no-repeat !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_hunger .hud-hassle-info-data__bar-icon {
-  right: 3.9vh !important;
-  width: 1.9vh !important;
-  height: 1.9vh !important;
-  background: url("assets/hud/hunger.svg") center/contain no-repeat !important;
 }
 
 body .hud-hassle-info .hud-hassle-info-data__bar_armour {
-  width: 8.0vh !important;
-  height: 3.2vh !important;
-  margin-right: 4.5vh !important;
-  background: rgba(13, 17, 21, 0.92) !important;
-  border: 1px solid #303B42 !important;
-  border-left: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
+  border-left-color: #6CEEF7 !important;
 }
 
-body .hud-hassle-info .hud-hassle-info-data__bar_armour::after {
-  display: none !important;
+body .hud-hassle-info .hud-hassle-info-data__bar_hunger {
+  border-left-color: #F2B94B !important;
+}
+
+body .hud-hassle-info .hud-hassle-info-data__bar_health .hud-hassle-info-data__progress-bar {
+  background: linear-gradient(90deg, #008C99 0%, #00D9E8 100%) !important;
 }
 
 body .hud-hassle-info .hud-hassle-info-data__progress-bar_armour {
-  clip-path: none !important;
-  right: auto !important;
-  left: 0 !important;
-  height: 1.15vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
   background: linear-gradient(90deg, #009FB0 0%, #6CEEF7 100%) !important;
 }
 
-body .hud-hassle-info .hud-hassle-info-data__progress-bar_armour img,
-body .hud-hassle-info .hud-hassle-info-data__bar_health .hud-hassle-info-data__bar-icon img,
-body .hud-hassle-info .hud-hassle-info-data__bar_hunger .hud-hassle-info-data__bar-icon img,
-body .hud-hassle-info .hud-hassle-info-data__bar_armour .hud-hassle-info-data__bar-icon img {
-  opacity: 0 !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__bar_armour .hud-hassle-info-data__bar-icon {
-  right: -3.0vh !important;
-  width: 2.0vh !important;
-  height: 2.0vh !important;
-  background: url("assets/hud/armour.svg") center/contain no-repeat !important;
+body .hud-hassle-info .hud-hassle-info-data__bar_hunger .hud-hassle-info-data__progress-bar {
+  background: linear-gradient(90deg, #B58124 0%, #F2B94B 100%) !important;
 }
 
 body .hud-hassle-info .hud-hassle-info-data__bar-value {
-  left: auto !important;
-  right: 1.0vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
-  font-style: normal !important;
-  font-size: 1.8vh !important;
   color: #DCE3EA !important;
-  text-shadow: none !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__money {
-  margin-right: 0 !important;
-  margin-top: 0.7vh !important;
-  text-shadow: none !important;
+  font-weight: 700 !important;
 }
 
 body .hud-hassle-info .hud-hassle-info-data__money-wrapper {
-  background: rgba(13, 17, 21, 0.92) url("assets/hud/ruble-chip.svg") 0.95vh center / 2.1vh 2.1vh no-repeat !important;
+  background: #0D1115 !important;
   border: 1px solid rgba(88, 200, 121, 0.42) !important;
   border-left: 3px solid #58C879 !important;
   border-radius: 2px !important;
-  padding: 0.4vh 1.15vh 0.4vh 3.7vh !important;
   color: #DCE3EA !important;
-  font-size: 1.95vh !important;
   font-weight: 700 !important;
-  line-height: 2.3vh !important;
-}
-
-body .hud-hassle-info .hud-hassle-info-data__money-wrapper img {
-  display: none !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__fist {
-  background-image: none !important;
-  width: 11.4vh !important;
-  height: 11.4vh !important;
-  margin-left: 1.4vh !important;
-  padding: 0 !important;
-  position: relative !important;
 }
 
 body .hud-hassle-info .hud-hassle-info__fist-content {
-  width: 11.4vh !important;
-  height: 11.4vh !important;
-  border-radius: 3px !important;
-  background: rgba(13, 17, 21, 0.92) !important;
+  background: #0D1115 !important;
   border: 1px solid #303B42 !important;
   border-top: 2px solid #00D9E8 !important;
-  box-shadow: inset 0 0 1.6vh rgba(0, 217, 232, 0.14) !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__fist-logo {
-  width: 6.4vh !important;
-  height: 6.4vh !important;
-  margin-top: 0 !important;
-  object-fit: contain !important;
+  border-radius: 3px !important;
 }
 
 body .hud-hassle-info .hud-hassle-info__fist-weapon {
-  width: 8.8vh !important;
-  height: 8.8vh !important;
-  margin-left: 0 !important;
   object-fit: contain !important;
 }
 
-body .hud-hassle-info .hud-hassle-info__bonus {
-  right: -0.65vh !important;
-  top: -0.75vh !important;
-  width: 3.9vh !important;
-  height: 2.45vh !important;
-  background-size: contain !important;
-  overflow: hidden !important;
-  z-index: 6 !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__bonus::after {
-  content: "" !important;
-  position: absolute !important;
-  top: 0 !important;
-  bottom: 0 !important;
-  width: 1.3vh !important;
-  background: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.65) 50%, transparent 100%) !important;
-  transform: skewX(-24deg) !important;
-  animation: rhudShimmer 4s ease-in-out infinite !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__patrons {
-  bottom: -3.5vh !important;
-  height: auto !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__patrons-content {
-  background: rgba(13, 17, 21, 0.94) url("assets/hud/patrons.svg") 0.75vh center / 1.4vh 1.7vh no-repeat !important;
-  border: 1px solid #303B42 !important;
-  border-left: 2px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  padding: 0.35vh 0.9vh 0.35vh 2.55vh !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__patrons-content img {
-  display: none !important;
-}
-
-body .hud-hassle-info .hud-hassle-info__patrons-value,
-body .hud-hassle-info .hud-hassle-info__patrons-value__total {
-  font-style: normal !important;
-  line-height: 2.0vh !important;
-}
-
-/* ---------- TACTICAL SQUARE RADAR (Radmir + Hassle) ---------- */
+/* ---------- TACTICAL WIDESCREEN RADAR & ZONE WIDGETS ---------- */
 body .hud-radmir-radar {
-  bottom: 2.6vh !important;
-  left: 2.2vh !important;
-  width: 27.4vh !important;
-  height: 30.8vh !important;
+  width: 27.8vh !important;
+  height: 17.2vh !important;
   align-items: flex-end !important;
-  justify-content: center !important;
+  overflow: visible !important;
   font-family: "Hassle Open Sans", "OpenSans", sans-serif !important;
 }
 
 body .hud-radmir-radar .hud-radmir-radar__radar-border,
 body .hud-radmir-radar .hud-radmir-radar__radar-border_new-year,
 body .hud-radmir-radar .hud-radmir-radar__radar-bats,
-body .hud-radmir-radar .hud-radmir-radar__safe-zone__bg,
-body .hud-radmir-radar .hud-radmir-radar__fishing-zone__bg,
 body .hud-hassle-radar .hud-hassle-radar__map-new-year-border {
   display: none !important;
 }
 
 body .hud-radmir-radar .hud-radmir-radar__radar {
-  width: 27.4vh !important;
-  height: 27.4vh !important;
-  border-radius: 3px !important;
-  background: rgba(13, 17, 21, 0.94) !important;
+  width: 100% !important;
+  height: 100% !important;
+  background: #070A0E !important;
   border: 1px solid #303B42 !important;
-  border-top: 2px solid #00D9E8 !important;
-  box-shadow: 0 0.8vh 2.4vh rgba(0, 0, 0, 0.65) !important;
+  border-top: 2.5px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  overflow: hidden !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
   box-sizing: border-box !important;
-  overflow: visible !important;
+  box-shadow: 0 0.8vh 2.4vh rgba(0, 0, 0, 0.65) !important;
 }
 
-body .hud-radmir-radar .hud-radmir-radar__radar::after {
-  content: "" !important;
-  position: absolute !important;
-  top: 0 !important;
-  right: 0 !important;
-  bottom: 0 !important;
-  left: 0 !important;
-  background: url("assets/hud/radar-frame.svg") center/100% 100% no-repeat !important;
-  pointer-events: none !important;
-  z-index: 9 !important;
+body .hud-hassle-radar .hud-hassle-radar__map {
+  background: #070A0E !important;
+  border: 1px solid #303B42 !important;
+  border-top: 2.5px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 0.8vh 2.4vh rgba(0, 0, 0, 0.65) !important;
 }
 
 body .hud-radmir-radar .hud-radmir-radar__map {
@@ -6296,128 +5852,584 @@ body .hud-radmir-radar .hud-radmir-radar__map {
   height: 100% !important;
   border-radius: 2px !important;
   overflow: hidden !important;
-  background: #0D1115 !important;
+  background: #070A0E !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
-}
-
-body .hud-radmir-radar .hud-hassle-map,
-body .hud-hassle-radar .hud-hassle-map {
-  width: 39.0vh !important;
-  height: 39.0vh !important;
-  border-radius: 0 !important;
-  flex-shrink: 0 !important;
-}
-
-body .hud-radmir-radar .hud-hassle-map .map-mask,
-body .hud-hassle-radar .hud-hassle-map .map-mask {
-  width: 100% !important;
-  height: 100% !important;
-  border-radius: 0 !important;
-}
-
-body .hud-hassle-map .player-icon img {
-  width: 4.2vh !important;
-  height: 4.2vh !important;
 }
 
 body .hud-hassle-map .map-overlay svg path {
   stroke: #00D9E8 !important;
 }
 
-/* Immortality / Safe shield indicator */
-body .hud-radmir-radar .immortality-progress-bar {
-  width: 100% !important;
-  height: 100% !important;
-  top: 0 !important;
-  left: 0 !important;
-  pointer-events: none !important;
+body .hud-radmir-radar .hud-hassle-map__footer {
+  background: linear-gradient(0deg, rgba(7, 10, 14, 0.94), rgba(7, 10, 14, 0) 38%) !important;
 }
 
-body .hud-radmir-radar .immortality-progress-bar .circle-progress__svg,
-body .hud-hassle-radar .immortality-progress-bar .circle-progress__svg {
-  display: none !important;
+body .hud-radmir-radar .hud-hassle-map__footer-route-distance {
+  color: #DCE3EA !important;
+  text-shadow: 0 1px 2px #070A0E !important;
 }
 
-body .hud-radmir-radar .immortality-progress-bar_background,
-body .hud-hassle-radar .immortality-progress-bar_background {
+body .hud-radmir-radar .hud-hassle-map-zone-widget {
+  --bg: #0D1115 !important;
+  --decor-bg: #58C879 !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget__outer-border {
+  border-color: #303B42 !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget__center {
+  background: rgba(7, 10, 14, 0.94) !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget_fishing {
+  --decor-bg: #00D9E8 !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget_darkness {
+  --decor-bg: #A78BFA !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget__text {
+  color: #DCE3EA !important;
+}
+
+/* ==========================================================================
+   SPEEDOMETERS (8 Vehicle Types + Shared Widgets + Hassle Alt)
+   ========================================================================== */
+body .hud-radmir-speedometer {
+  font-family: "Hassle Open Sans", "OpenSans", sans-serif !important;
+  font-style: normal !important;
+  overflow: visible !important;
+}
+
+/* Shared Speedometer Widgets */
+body .hud-radmir-speedometer .hud-radmir-speedometer-notice__text {
+  color: #DCE3EA !important;
+  text-shadow: 0 1px 2px #070A0E !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-notice__text_danger {
+  color: #E45B5B !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step__content {
+  background: rgba(13, 17, 21, 0.95) !important;
+  border: 1px solid #303B42 !important;
+  border-left: 3px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  padding: 0.65vh 1.15vh !important;
+  box-shadow: 0 0.8vh 2.2vh rgba(0, 0, 0, 0.65) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step__text {
+  color: #DCE3EA !important;
+  font-weight: 700 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step .controls-button-content {
+  background: #00D9E8 !important;
+  border: 1px solid #6CEEF7 !important;
   border-radius: 2px !important;
-  border: 2px solid #00D9E8 !important;
-  background: transparent !important;
-  box-shadow: inset 0 0 1.8vh rgba(0, 217, 232, 0.42) !important;
-  opacity: 1 !important;
-  box-sizing: border-box !important;
 }
 
-body .hud-radmir-radar .immortality-progress-bar__icon {
-  bottom: -1.45vh !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  width: 3.1vh !important;
-  height: 3.1vh !important;
-  background: #0D1115 url("assets/hud/armour.svg") center/68% 68% no-repeat !important;
-  border: 1px solid #00D9E8 !important;
-  border-radius: 2px !important;
-  box-shadow: 0 0.4vh 1.2vh rgba(0, 0, 0, 0.65) !important;
-  z-index: 12 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step .controls-button--text {
+  color: #070A0E !important;
+  font-weight: 800 !important;
 }
 
-body .hud-radmir-radar .immortality-progress-bar__icon svg {
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__base {
   opacity: 0 !important;
 }
 
-/* Safe zone / fishing zone header bars */
-body .hud-radmir-radar .hud-radmir-radar__safe-zone,
-body .hud-radmir-radar .hud-radmir-radar__fishing-zone {
-  top: 0 !important;
-  left: 0 !important;
-  width: 100% !important;
-  height: 2.7vh !important;
-  padding: 0 0.9vh !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__gauge {
+  border-radius: 50% !important;
+  background: rgba(13, 17, 21, 0.95) !important;
+  border: 1.5px solid #303B42 !important;
+  box-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.25) !important;
   box-sizing: border-box !important;
-  justify-content: flex-start !important;
-  background: rgba(13, 17, 21, 0.92) !important;
-  border: 1px solid #303B42 !important;
-  border-radius: 2px !important;
-  font-size: 1.35vh !important;
-  font-weight: 700 !important;
-  line-height: 1.8vh !important;
-  text-shadow: none !important;
 }
 
-body .hud-radmir-radar .hud-radmir-radar__safe-zone {
-  border-left: 3px solid #58C879 !important;
-  color: #58C879 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_redline .hud-radmir-speedometer-tachometer__gauge {
+  border-color: #E45B5B !important;
+  box-shadow: 0 0 1.4vh rgba(228, 91, 91, 0.55) !important;
 }
 
-body .hud-radmir-radar .hud-radmir-radar__fishing-zone {
-  border-left: 3px solid #00D9E8 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__dot {
+  background-color: #00D9E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__rpm {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__unit {
+  color: #00D9E8 !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-wash__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-wash {
+  border-radius: 50% !important;
+  background: rgba(13, 17, 21, 0.94) !important;
+  border: 1.5px solid #303B42 !important;
+  box-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.24) !important;
+  box-sizing: border-box !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-wash__arc {
+  stroke: #00D9E8 !important;
+}
+
+/* 1. CarEconomy */
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy__body {
+  background-image: url("assets/speedometer/economy-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy__needle-image {
+  filter: hue-rotate(185deg) saturate(1.35) drop-shadow(0 0 0.5vh rgba(0, 217, 232, 0.80)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__unit {
   color: #00D9E8 !important;
 }
 
-/* Alternate Hassle HUD square radar */
-body .hud-hassle-radar {
-  top: 2.4vh !important;
-  left: 2.2vh !important;
-  width: 27.4vh !important;
-  height: 27.4vh !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__counter {
+  background: rgba(7, 10, 14, 0.94) !important;
+  border: 1px solid #303B42 !important;
 }
 
-body .hud-hassle-radar .hud-hassle-radar__map {
-  width: 27.4vh !important;
-  height: 27.4vh !important;
-  padding: 0 !important;
-  border-radius: 3px !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__digit {
+  background: rgba(255, 255, 255, 0.05) !important;
+  color: #64707C !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__digit_active {
+  background: #00D9E8 !important;
+  color: #070A0E !important;
+  font-weight: 800 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel {
+  border-radius: 50% !important;
+  background: rgba(13, 17, 21, 0.95) !important;
+  border: 1.5px solid #58C879 !important;
+  box-shadow: 0 0 1.0vh rgba(88, 200, 121, 0.30) !important;
+  box-sizing: border-box !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__gauge,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__gauge-top {
+  filter: brightness(0.78) contrast(1.18) hue-rotate(150deg) saturate(1.15) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__needle {
+  filter: hue-rotate(185deg) saturate(1.35) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__value {
+  color: #58C879 !important;
+}
+
+/* 2. CarComfort */
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__disc,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__rings {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__body {
+  background-image: url("assets/speedometer/comfort-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-speed-scale__progress {
+  stroke: #00D9E8 !important;
+  filter: drop-shadow(0 0 0.55vh rgba(0, 217, 232, 0.85)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-speed-scale__marker {
+  filter: hue-rotate(185deg) saturate(1.35) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-speed-scale__label {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__gear {
+  background: rgba(0, 217, 232, 0.16) !important;
+  border-color: #00D9E8 !important;
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__speed {
+  color: #DCE3EA !important;
+  text-shadow: 0 0 1.4vh rgba(0, 217, 232, 0.48), 0 0.2vh 0.5vh #070A0E !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__speed-unit {
+  color: #00D9E8 !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__mileage-value {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__mileage-unit {
+  color: #89949F !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__temperature {
+  color: #6CEEF7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-fuel__progress {
+  stroke: #58C879 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-fuel__value {
+  color: #58C879 !important;
+}
+
+/* 3. CarPremium */
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__base-on,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__base-off {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__body {
+  background-image: url("assets/speedometer/premium-panel.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__bracket_on,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-speed-bar__layer,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-speed-bar__marker,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__start-button {
+  filter: hue-rotate(185deg) saturate(1.30) brightness(1.06) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__gear {
+  color: #00D9E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__speed {
+  color: #DCE3EA !important;
+  text-shadow: 0 0 1.4vh rgba(0, 217, 232, 0.48), 0 0.2vh 0.5vh #070A0E !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__speed-unit {
+  color: #89949F !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-mileage {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-mileage__unit {
+  color: #00D9E8 !important;
+  opacity: 0.85 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__temperature {
+  color: #6CEEF7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-fuel__fill {
+  filter: hue-rotate(25deg) saturate(1.15) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-fuel__value {
+  color: #58C879 !important;
+}
+
+/* 4. Truck */
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__body {
+  background-image: url("assets/speedometer/truck-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__speed {
+  color: #00D9E8 !important;
+  text-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.55) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__speed-unit {
+  color: #89949F !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__needle-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__needle-glow-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__needle,
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__needle-glow-image {
+  filter: hue-rotate(185deg) saturate(1.35) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-mileage__digit {
+  color: #64707C !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-mileage__digit_active {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-mileage__unit {
+  color: #F2B94B !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__base {
+  filter: brightness(0.60) contrast(1.20) hue-rotate(175deg) saturate(1.30) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__charge-path {
+  stroke: #58C879 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__bolt {
+  color: #58C879 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__value {
+  color: #DCE3EA !important;
+}
+
+/* 5. Boat */
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__body {
+  background-image: url("assets/speedometer/boat-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__dial,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__numbers {
+  filter: invert(0.92) hue-rotate(175deg) brightness(1.22) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__needle-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__needle-glow-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__needle,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__needle-glow-image {
+  filter: hue-rotate(185deg) saturate(1.35) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-mileage {
+  background: rgba(7, 10, 14, 0.94) !important;
+  border: 1px solid #303B42 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-mileage__digit_active {
+  color: #00D9E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__base {
+  filter: invert(0.88) hue-rotate(175deg) saturate(1.25) brightness(0.72) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__text {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__empty {
+  color: #E45B5B !important;
+}
+
+/* 6. Plane */
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed {
+  background-image: url("assets/speedometer/plane-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__plate,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-compass__plate {
+  background: rgba(13, 17, 21, 0.95) !important;
+  border-color: #00D9E8 !important;
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-compass__heading {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__altitude {
+  color: #6CEEF7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__needle-image {
+  filter: hue-rotate(185deg) saturate(1.35) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-switch__base,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-attitude__base,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-compass__base,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-fuel__base {
+  filter: brightness(0.62) contrast(1.20) hue-rotate(175deg) saturate(1.25) !important;
+}
+
+/* 7. Train */
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-panel__background {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-panel {
+  background-image: url("assets/speedometer/train-panel.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-field__box {
+  background: rgba(7, 10, 14, 0.92) !important;
+  border: 1px solid #303B42 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-field__inner {
+  background: rgba(13, 17, 21, 0.72) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-panel__progress {
+  background: linear-gradient(90deg, #008C99 0%, #00D9E8 100%) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-gauge__background {
+  filter: brightness(0.60) contrast(1.20) hue-rotate(175deg) saturate(1.25) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-gauge__limit {
+  background: #58C879 !important;
+  color: #070A0E !important;
+  font-weight: 800 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-gauge__needle {
+  filter: hue-rotate(185deg) saturate(1.35) !important;
+}
+
+/* 8. Bicycle */
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-gauge {
+  background: url("assets/speedometer/bicycle-dial.png") center/100% 100% no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-gauge__animated {
+  stroke: #00D9E8 !important;
+  filter: drop-shadow(0 0 0.55vh rgba(0, 217, 232, 0.80)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle__value {
+  color: #DCE3EA !important;
+  text-shadow: 0 0 1.4vh rgba(0, 217, 232, 0.48) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle__unit {
+  color: #00D9E8 !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-pulse {
+  background: rgba(0, 217, 232, 0.16) !important;
+  border-color: #00D9E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-heart-rate__value {
+  color: #DCE3EA !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-distance-bar__fill {
+  background: linear-gradient(90deg, rgba(0, 217, 232, 0), rgba(0, 217, 232, 0.52) 50%, rgba(0, 217, 232, 0)) !important;
+}
+
+/* Hassle alternative speedometer */
+body .hud-hassle-speedometer {
+  font-family: "Hassle Open Sans", "OpenSans", sans-serif !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__main,
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__fuel,
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__wash {
+  background-image: none !important;
   background: rgba(13, 17, 21, 0.94) !important;
   border: 1px solid #303B42 !important;
-  border-top: 2px solid #00D9E8 !important;
-  box-shadow: 0 0.8vh 2.4vh rgba(0, 0, 0, 0.65) !important;
+  box-shadow: 0 0.8vh 2.0vh rgba(0, 0, 0, 0.58) !important;
   box-sizing: border-box !important;
-  overflow: hidden !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__main {
+  border-top: 2.5px solid #00D9E8 !important;
+  border-radius: 16px 16px 0 0 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__fuel {
+  border-color: #58C879 !important;
+  border-radius: 12px 0 0 0 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__wash {
+  border-color: #00D9E8 !important;
+  border-radius: 0 12px 0 0 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__speed__value {
+  color: #DCE3EA !important;
+  font-weight: 700 !important;
+  text-shadow: 0 0 1.2vh rgba(0, 217, 232, 0.42) !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__speed__text {
+  color: #00D9E8 !important;
+  opacity: 1 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__mileage__value {
+  color: #DCE3EA !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__mileage__zeros {
+  color: #64707C !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__fuel-value__value {
+  color: #58C879 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer-appliances__wash-value__value {
+  color: #00D9E8 !important;
+}
+
+body .hud-hassle-speedometer .hud-hassle-speedometer__hint {
+  color: #89949F !important;
 }
 
 /* ---------- RESELLER HELPER POPUPS (rh.items: Kiosk & Inventory) ---------- */
@@ -6561,3 +6573,116 @@ body .rh-iv .rh-iv-row_b {
   border-top: 1px solid #212A31 !important;
 }
 
+/* ---------- WEAPON WHEEL (sokolovds.weapon-wheel) ---------- */
+body .ww-root .ww-sector-idle {
+  fill: rgba(13, 17, 21, 0.74) !important;
+}
+
+body .ww-root .ww-sector-empty {
+  fill: rgba(7, 10, 14, 0.42) !important;
+}
+
+body .ww-root .ww-sector-active {
+  fill: rgba(18, 28, 36, 0.84) !important;
+}
+
+body .ww-root .ww-sector-hover {
+  fill: rgba(14, 42, 52, 0.90) !important;
+}
+
+body .ww-root .ww-sector-tint {
+  fill: rgba(0, 217, 232, 0.18) !important;
+}
+
+body .ww-root .ww-divider {
+  stroke: rgba(0, 217, 232, 0.28) !important;
+}
+
+body .ww-root .ww-ring-inner {
+  stroke: rgba(0, 217, 232, 0.62) !important;
+  stroke-width: 2px !important;
+}
+
+body .ww-root .ww-ring-outer {
+  stroke: rgba(48, 59, 66, 0.88) !important;
+}
+
+body .ww-root .ww-arc-active {
+  stroke: #6CEEF7 !important;
+}
+
+body .ww-root .ww-arc-hover {
+  stroke: #00D9E8 !important;
+}
+
+body .ww-root .ww-center {
+  justify-content: flex-end !important;
+  padding: 10px 18px 22px 18px !important;
+  border-radius: 50% !important;
+  background-color: transparent !important;
+  background-image: url("assets/weapon-wheel/center-dial.png") !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 22px rgba(0, 217, 232, 0.28) !important;
+}
+
+body .ww-root .ww-title {
+  color: #DCE3EA !important;
+  font-size: 16px !important;
+  line-height: 19px !important;
+  max-width: 184px !important;
+  margin-bottom: 4px !important;
+}
+
+body .ww-root .ww-counter {
+  color: #6CEEF7 !important;
+  font-size: 14px !important;
+  line-height: 16px !important;
+  margin-bottom: 3px !important;
+}
+
+body .ww-root .ww-chev-path {
+  stroke: #00D9E8 !important;
+}
+
+body .ww-root .ww-category {
+  color: #89949F !important;
+  font-size: 12px !important;
+  line-height: 15px !important;
+  max-width: 156px !important;
+}
+
+body .ww-root .ww-item-ammo-main {
+  color: #DCE3EA !important;
+}
+
+body .ww-root .ww-item-ammo-clip {
+  color: #00D9E8 !important;
+}
+
+body .ww-ammo-hud {
+  box-sizing: border-box !important;
+  height: 46px !important;
+  padding: 4px 14px 6px 14px !important;
+  align-items: flex-end !important;
+  background: linear-gradient(90deg, rgba(7, 10, 14, 0) 0%, rgba(13, 17, 21, 0.84) 38%, rgba(13, 17, 21, 0.94) 100%) !important;
+  border-right: 3px solid #00D9E8 !important;
+  border-radius: 3px !important;
+}
+
+body .ww-ammo-hud .ww-ammo-clip {
+  color: #DCE3EA !important;
+}
+
+body .ww-ammo-hud .ww-ammo-clip.ww-ammo-low {
+  color: #E45B5B !important;
+}
+
+body .ww-ammo-hud .ww-ammo-sep {
+  color: #00D9E8 !important;
+}
+
+body .ww-ammo-hud .ww-ammo-total {
+  color: #89949F !important;
+}
