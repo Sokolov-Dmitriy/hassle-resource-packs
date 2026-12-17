@@ -10,17 +10,19 @@ import sys
 from dataclasses import dataclass
 from pathlib import Path
 
+REPO_ROOT = Path(__file__).resolve().parent.parent
+
 PACKS: dict[str, tuple[Path, str]] = {
     "bmw-m": (
-        Path(r"d:\development\reseller\hassle-resource-packs\bmw-m\assets\theme.css"),
+        REPO_ROOT / "bmw-m" / "assets" / "theme.css",
         "LF",
     ),
     "heartbreak": (
-        Path(r"d:\development\reseller\hassle-resource-packs\heartbreak\assets\theme.css"),
+        REPO_ROOT / "heartbreak" / "assets" / "theme.css",
         "LF",
     ),
     "workshop-style": (
-        Path(r"d:\development\reseller\hassle-resource-packs\workshop-style\assets\theme.css"),
+        REPO_ROOT / "workshop-style" / "assets" / "theme.css",
         "CRLF",
     ),
 }

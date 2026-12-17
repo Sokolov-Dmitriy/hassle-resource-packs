@@ -26,7 +26,7 @@ git push -u origin heartbreak/v0.2.0
 python scripts/lint_theme_css.py --all
 
 # 2. Валидация пака для Hassle Workshop CI (пример для bmw-m)
-python ../reseller-workshop/workshop-ci/scripts/validate_resource_pack.py --repo bmw-m --expected-id sokolovds.bmw-m --expected-version 0.1.0
+python ../../workshop-ci/scripts/validate_resource_pack.py --repo bmw-m --expected-id sokolovds.bmw-m --expected-version 0.1.0
 ```
 
 Пример публикации ветки пака для ревью (`bmw-m`):
