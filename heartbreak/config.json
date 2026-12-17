@@ -1,7 +1,7 @@
 {
   "id": "sokolovds.heartbreak",
   "name": "HEARTBREAK UI Pack",
-  "version": "0.3.0",
+  "version": "0.4.0",
   "kind": "resource_pack",
   "category": "ui",
   "categories": [
@@ -13,9 +13,6 @@
     "ui_files": {
       "LoadingScreen/img/bg.7c784006.png": "assets/anime-pink/bg.png",
       "LoadingScreen/img/background.2fc2a64f.png": "assets/anime-pink/bg.png",
-      "assets/speedometer-main-bg.svg": "assets/speedometer/main-bg.svg",
-      "assets/speedometer-secondary-bg.svg": "assets/speedometer/secondary-bg.svg",
-      "assets/speedometer-tachometer-bg.svg": "assets/speedometer/tachometer-bg.svg",
       "images/hud/0.png": "assets/weapons/0.png",
       "images/hud/1.png": "assets/weapons/1.png",
       "images/hud/2.png": "assets/weapons/2.png",

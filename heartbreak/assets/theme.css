@@ -2606,405 +2606,250 @@ body .dialog-surface.dialog.window .dialog-actions .main-button_transparent_defa
 }
 
 /* ---------- 7. HEARTBREAK HUD, RADAR & CHAT ---------- */
+/* Top-right Player Info (.hud-radmir-info) */
 body .hud-radmir-info {
-  right: 1.8vw !important;
-  top: 2.0vh !important;
-  align-items: flex-start !important;
   font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
   font-style: normal !important;
   color: #FFF0F7 !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__bg,
-body .hud-radmir-info .hud-radmir-info__logo,
-body .hud-radmir-info .hud-radmir-info__fist-lamps,
-body .hud-radmir-info .hud-radmir-info__patrons-bg,
-body .hud-radmir-info .hud-radmir-info-data__money-underline,
-body .hud-radmir-info .hud-radmir-info-data__lamps {
+body .hud-radmir-info .hud-radmir-info__logo-bonus {
+  background: linear-gradient(135deg, #FF2E88 0%, #EC4899 100%) !important;
+  color: #FFF0F7 !important;
+  box-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.55) !important;
+}
+
+body .hud-radmir-info .hud-radmir-info__logo-bonus::after {
+  border-color: rgba(255, 209, 232, 0.72) !important;
+}
+
+body .hud-radmir-info .hud-radmir-info__logo-bonus_x2 {
+  background: linear-gradient(135deg, #FDBA74 0%, #FF5EA8 100%) !important;
+  color: #0D0712 !important;
+}
+
+body .hud-radmir-info .hud-notification__bell,
+body .hud-radmir-info .hud-notification__control .controls-button-content {
+  background: rgba(16, 9, 22, 0.90) !important;
+  border: 1px solid #FF5EA8 !important;
+  border-radius: 999px !important;
+  box-shadow: 0 0 1.0vh rgba(255, 46, 136, 0.35) !important;
+}
+
+body .hud-radmir-info .hud-notification__label {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-info .armour-bar {
+  background-color: rgba(13, 7, 18, 0.90) !important;
+  border: 0.14vh solid #C084FC !important;
+  border-radius: 0.35vh !important;
+  box-shadow: 0 0 1.2vh rgba(192, 132, 252, 0.34) !important;
+}
+
+body .hud-radmir-info .armour-bar__track-bg {
+  background-color: rgba(192, 132, 252, 0.22) !important;
+}
+
+body .hud-radmir-info .armour-bar__line {
+  background: linear-gradient(90deg, #8B5CF6 0%, #C084FC 100%) !important;
+}
+
+body .hud-radmir-info .armour-bar__preview {
+  background: #E9D5FF !important;
+}
+
+body .hud-radmir-info .health-bar {
+  --line-color: #FF2E88 !important;
+  --preview-line-color: #FFD1E8 !important;
+  --track-color: rgba(255, 46, 136, 0.22) !important;
+  background-color: rgba(13, 7, 18, 0.92) !important;
+  border: 0.14vh solid #FF5EA8 !important;
+  border-radius: 0.48vh !important;
+  box-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.36) !important;
+}
+
+body .hud-radmir-info .health-bar_medkit {
+  --line-color: #4BF0B8 !important;
+  --preview-line-color: rgba(75, 240, 184, 0.65) !important;
+  --track-color: rgba(75, 240, 184, 0.20) !important;
+  border-color: #4BF0B8 !important;
+  box-shadow: 0 0 1.4vh rgba(75, 240, 184, 0.36) !important;
+}
+
+body .hud-radmir-info .health-bar_drugs {
+  --line-color: #C084FC !important;
+  --preview-line-color: rgba(192, 132, 252, 0.65) !important;
+  --track-color: rgba(192, 132, 252, 0.20) !important;
+  border-color: #C084FC !important;
+  box-shadow: 0 0 1.4vh rgba(192, 132, 252, 0.36) !important;
+}
+
+body .hud-radmir-info .health-bar_danger {
+  border-color: #FF3B6B !important;
+  box-shadow: 0 0 1.6vh rgba(255, 59, 107, 0.52) !important;
+}
+
+body .hud-radmir-info .hunger-bar {
+  background-color: rgba(13, 7, 18, 0.90) !important;
+  border: 0.14vh solid #FDBA74 !important;
+  border-radius: 0.35vh !important;
+  box-shadow: 0 0 1.1vh rgba(253, 186, 116, 0.26) !important;
+}
+
+body .hud-radmir-info .hunger-bar__track-bg {
+  background-color: rgba(253, 186, 116, 0.18) !important;
+}
+
+body .hud-radmir-info .hunger-bar__line {
+  background: linear-gradient(90deg, #EC4899 0%, #FDBA74 100%) !important;
+}
+
+body .hud-radmir-info .info-block__value {
+  color: #FFF0F7 !important;
+  text-shadow: 0 0 0.8vh rgba(255, 46, 136, 0.42), 0 1px 2px #09050C !important;
+}
+
+body .hud-radmir-info .info-block__value-prefix {
+  color: rgba(255, 209, 232, 0.42) !important;
+  opacity: 1 !important;
+}
+
+body .hud-radmir-info .info-block__fast-use-count {
+  color: #4BF0B8 !important;
+}
+
+body .hud-radmir-info .info-block__fast-use-text {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-info .status-block__circle {
+  background: rgba(16, 9, 22, 0.92) !important;
+  border: 0.12vh solid #FF5EA8 !important;
+  box-shadow: 0 0 1.0vh rgba(255, 46, 136, 0.32) !important;
+}
+
+body .hud-radmir-info .status-block__time,
+body .hud-radmir-info .status-block__text {
+  color: #FFF0F7 !important;
+}
+
+body .hud-radmir-info .stars.stars_visible {
+  height: auto !important;
+  background: rgba(16, 9, 22, 0.88) !important;
+  border: 1px solid rgba(255, 128, 191, 0.42) !important;
+  border-radius: 999px !important;
+  padding: 0.28vh 0.72vh !important;
+  box-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.28) !important;
+}
+
+body .hud-radmir-info .stars__text {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-info .money__bg {
   display: none !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__content {
-  margin-right: 1.8vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__wanted {
-  margin-right: 0 !important;
-  margin-top: 0.55vh !important;
-  background: rgba(16, 9, 22, 0.88) !important;
-  border: 1px solid rgba(255, 128, 191, 0.35) !important;
-  border-radius: 999px !important;
-  padding: 0.3vh 0.7vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-wanted__star {
-  width: 1.75vh !important;
-  height: 1.75vh !important;
-  margin-left: 0.45vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__bonus {
-  right: -0.3vh !important;
-  top: -0.5vh !important;
-  width: 3.9vh !important;
-  height: 2.45vh !important;
-  background-size: contain !important;
-  background-position: center !important;
-  overflow: hidden !important;
-  z-index: 6 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bars {
-  margin-top: 0 !important;
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-end !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar:first-child {
-  margin-right: 0 !important;
-  margin-top: 0 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar:nth-child(2) {
-  margin-right: 0 !important;
-  margin-top: 0.85vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_two {
-  width: auto !important;
-  display: flex !important;
-  flex-direction: row !important;
-  align-items: center !important;
-  justify-content: flex-end !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health {
-  width: 23.0vh !important;
-  height: 3.7vh !important;
-  position: relative !important;
-  z-index: 2 !important;
+body .hud-radmir-info .money__count {
   background: rgba(16, 9, 22, 0.92) !important;
   border: 1.5px solid #FF5EA8 !important;
   border-left: 3.5px solid #FF2E88 !important;
   border-radius: 8px !important;
-  box-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.34) !important;
+  padding: 0.35vh 1.1vh !important;
+  box-shadow: 0 0 1.5vh rgba(255, 46, 136, 0.30) !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data_with-values .hud-radmir-info-data__bar_health {
-  width: 26.8vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health > .hud-radmir-info-data__bar__before,
-body .hud-radmir-info .hud-radmir-info-data__bar_health > .hud-radmir-info-data__bar__after {
-  display: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar__bg {
-  clip-path: none !important;
-  overflow: hidden !important;
-  left: 1.0vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  width: 17.31vh !important;
-  height: 1.25vh !important;
-  background: #0D0712 !important;
-  border: 1px solid rgba(255, 128, 191, 0.36) !important;
-  border-radius: 999px !important;
-  opacity: 1 !important;
-  z-index: 1 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__progress-bar {
-  clip-path: none !important;
-  overflow: hidden !important;
-  left: 1.0vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  height: 1.25vh !important;
-  background: linear-gradient(90deg, #FF2E88 0%, #FF77B7 100%) !important;
-  border-radius: 999px !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__bar-icon {
-  left: 19.2vh !important;
-  right: auto !important;
-  top: 50% !important;
-  margin-top: -1.05vh !important;
-  width: 2.1vh !important;
-  height: 2.1vh !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_health .hud-radmir-info-data__bar-value {
-  left: auto !important;
-  right: 0.95vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
-  color: #FFD1E8 !important;
-  font-size: 1.75vh !important;
-  font-weight: 700 !important;
-  text-shadow: none !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour {
-  width: 7.4vh !important;
-  height: 3.7vh !important;
-  position: relative !important;
-  margin-right: 4.8vh !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data.hud-radmir-info-data_with-values .hud-radmir-info-data__bar_armour {
-  margin-right: 8.4vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour > .hud-radmir-info-data__bar__before {
-  display: block !important;
-  position: absolute !important;
-  top: 0 !important;
-  bottom: 0 !important;
-  left: -1.1vh !important;
-  right: -3.8vh !important;
-  width: auto !important;
-  height: auto !important;
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid #C084FC !important;
-  border-left: 3.5px solid #A855F7 !important;
-  border-radius: 8px !important;
-  box-shadow: 0 0 1.4vh rgba(192, 132, 252, 0.32) !important;
-  z-index: 0 !important;
-  pointer-events: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data.hud-radmir-info-data_with-values .hud-radmir-info-data__bar_armour > .hud-radmir-info-data__bar__before {
-  right: -7.4vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour > .hud-radmir-info-data__bar__after {
-  display: block !important;
-  position: absolute !important;
-  left: 0 !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  width: 7.4vh !important;
-  height: 1.25vh !important;
-  background: #0D0712 !important;
-  border: 1px solid rgba(192, 132, 252, 0.42) !important;
-  border-radius: 999px !important;
-  z-index: 1 !important;
-  pointer-events: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar_armour {
-  clip-path: none !important;
-  overflow: hidden !important;
-  left: 0 !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  height: 1.25vh !important;
-  background: linear-gradient(90deg, #8B5CF6 0%, #C084FC 100%) !important;
-  border-radius: 999px !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour .hud-radmir-info-data__bar-icon {
-  left: 8.1vh !important;
-  right: auto !important;
-  top: 50% !important;
-  margin-top: -1.05vh !important;
-  width: 2.1vh !important;
-  height: 2.1vh !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_armour .hud-radmir-info-data__bar-value {
-  left: 10.7vh !important;
-  right: auto !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
-  color: #E9D5FF !important;
-  font-size: 1.75vh !important;
-  font-weight: 700 !important;
-  text-shadow: none !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger {
-  width: 12.2vh !important;
-  height: 3.15vh !important;
-  margin-top: 0.85vh !important;
-  margin-right: 0 !important;
-  position: relative !important;
-  z-index: 2 !important;
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid #FDBA74 !important;
-  border-left: 3.5px solid #FB923C !important;
-  border-radius: 8px !important;
-  box-shadow: 0 0 1.2vh rgba(253, 186, 116, 0.25) !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data_with-values .hud-radmir-info-data__bar_hunger {
-  width: 16.0vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger > .hud-radmir-info-data__bar__before {
-  display: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar__bg.hud-radmir-info-data__progress-bar_hunger {
-  clip-path: none !important;
-  overflow: hidden !important;
-  left: 1.1vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  width: 6.67vh !important;
-  height: 0.95vh !important;
-  background: #0D0712 !important;
-  border: 1px solid rgba(253, 186, 116, 0.42) !important;
-  border-radius: 999px !important;
-  opacity: 1 !important;
-  z-index: 1 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__progress-bar.hud-radmir-info-data__progress-bar_hunger {
-  clip-path: none !important;
-  overflow: hidden !important;
-  margin-left: 0 !important;
-  left: 1.1vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  height: 0.95vh !important;
-  background: linear-gradient(90deg, #EC4899 0%, #FDBA74 100%) !important;
-  border-radius: 999px !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger .hud-radmir-info-data__bar-icon {
-  left: 8.55vh !important;
-  top: 50% !important;
-  margin-top: -0.95vh !important;
-  width: 1.9vh !important;
-  height: 1.9vh !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__bar_hunger .hud-radmir-info-data__bar-value {
-  left: auto !important;
-  right: 0.95vh !important;
-  top: 50% !important;
-  transform: translateY(-50%) !important;
-  margin-top: 0 !important;
-  color: #FDE68A !important;
-  font-size: 1.65vh !important;
-  font-weight: 700 !important;
-  text-shadow: none !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__money {
-  margin-right: 0 !important;
-  margin-top: 0.85vh !important;
-  justify-content: flex-end !important;
-  text-shadow: none !important;
-}
-
-body .hud-radmir-info .hud-radmir-info-data__money-wrapper {
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid #FF5EA8 !important;
-  border-radius: 8px !important;
-  padding: 0.42vh 1.2vh !important;
+body .hud-radmir-info .money__amount {
   color: #FFF0F7 !important;
-  font-size: 1.95vh !important;
-  font-weight: 700 !important;
-  line-height: 2.3vh !important;
-  text-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.5) !important;
-  box-shadow: 0 0 1.5vh rgba(255, 46, 136, 0.28) !important;
+  text-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.55) !important;
 }
 
-body .hud-radmir-info .hud-radmir-info-data__money-wrapper img {
+body .hud-radmir-info .money__icon,
+body .hud-radmir-info .money__notification-amount-icon {
   filter: hue-rotate(285deg) saturate(1.25) brightness(1.08) !important;
-  opacity: 0.98 !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__fist {
-  width: 11.8vh !important;
-  height: 11.8vh !important;
+body .hud-radmir-info .money__notification-block {
+  background: rgba(14, 41, 34, 0.94) !important;
+  border: 1px solid #4BF0B8 !important;
+  box-shadow: 0 0 1.2vh rgba(75, 240, 184, 0.32) !important;
+}
+
+body .hud-radmir-info .money__notification-amount {
+  color: #4BF0B8 !important;
+}
+
+body .hud-radmir-info .money__notification_negative .money__notification-block {
+  background: rgba(42, 11, 28, 0.94) !important;
+  border-color: #FF3B6B !important;
+  box-shadow: 0 0 1.2vh rgba(255, 59, 107, 0.35) !important;
+}
+
+body .hud-radmir-info .money__notification_negative .money__notification-amount {
+  color: #FF4D79 !important;
+}
+
+/* Bottom-right WeaponSelector (.hud-radmir-weapon-selector) */
+body .hud-radmir-weapon-selector {
+  font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-plate__frame,
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card__shadow {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card__plate {
   background: rgba(16, 9, 22, 0.92) !important;
   border: 1.5px solid #FF5EA8 !important;
-  border-top: 3px solid #FF2E88 !important;
-  border-radius: 12px !important;
-  box-shadow: 0 0 2.0vh rgba(255, 46, 136, 0.36) !important;
+  border-left: 3.5px solid #FF2E88 !important;
+  border-radius: 10px !important;
+  box-shadow: 0 0 1.8vh rgba(255, 46, 136, 0.34) !important;
   box-sizing: border-box !important;
 }
 
-body .hud-radmir-info .hud-radmir-info__fist-content {
-  width: 100% !important;
-  height: 100% !important;
-  background: radial-gradient(circle, rgba(255, 46, 136, 0.20) 0%, #130A1A 74%) !important;
-  border-radius: 10px !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__fist-weapon {
-  width: 86% !important;
-  height: 86% !important;
-  background-size: contain !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__server {
-  bottom: -3.4vh !important;
-  left: 50% !important;
-  transform: translateX(-50%) !important;
-  width: auto !important;
-  min-width: 8.6vh !important;
-  height: 2.6vh !important;
-  padding: 0 1.0vh !important;
-  background: linear-gradient(90deg, #FF2E88 0%, #EC4899 100%) !important;
-  border: 1.5px solid #FFD1E8 !important;
-  border-radius: 999px !important;
-  box-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.45) !important;
-  z-index: 6 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__server-value {
-  color: #FFF0F7 !important;
-  font-size: 1.35vh !important;
-  font-weight: 700 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons {
-  right: 0 !important;
-  top: 15.8vh !important;
-  bottom: auto !important;
-  height: auto !important;
-  width: 11.8vh !important;
-  justify-content: center !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons-content {
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid #FF5EA8 !important;
-  border-left: 3.5px solid #FF2E88 !important;
-  border-radius: 8px !important;
-  padding: 0.25vh 0.7vh !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons-value {
-  color: #FFF0F7 !important;
-  font-weight: 700 !important;
-}
-
-body .hud-radmir-info .hud-radmir-info__patrons-value__total {
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card__caliber-text {
   color: #FF8DC7 !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-faction {
+  color: #E9D5FF !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info__ammo-clip {
+  color: #FFF0F7 !important;
+  text-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.55) !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info__ammo-total {
+  color: #FF8DC7 !important;
+  opacity: 0.85 !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info__name {
+  background: rgba(13, 7, 18, 0.92) !important;
+  border: 1px solid rgba(255, 94, 168, 0.55) !important;
+  border-radius: 7px !important;
+  color: #FFD1E8 !important;
+  box-shadow: 0 0 1.0vh rgba(255, 46, 136, 0.24) !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-card-info_low-ammo .hud-radmir-weapon-selector-card-info__ammo-clip {
+  color: #FF3B6B !important;
+  text-shadow: 0 0 1.4vh rgba(255, 59, 107, 0.72) !important;
+}
+
+body .hud-radmir-weapon-selector .hud-radmir-weapon-selector-carousel__dot_active circle:last-child {
+  fill: #FF2E88 !important;
+}
+
+/* Bottom-center ProgressIndicators (stamina / immortality / oxygen) */
+body .progress-indicator__bar {
+  background: rgba(13, 7, 18, 0.92) !important;
+  border: 0.12vh solid #C084FC !important;
+  border-radius: 999px !important;
+  box-shadow: 0 0 1.2vh rgba(192, 132, 252, 0.34) !important;
 }
 
 /* Hassle mobile / alternative HUD */
@@ -3101,9 +2946,10 @@ body .hud-hassle-info .hud-hassle-info__fist-weapon {
   object-fit: contain !important;
 }
 
-/* Radar */
+/* Radar (Widescreen 27.8vh x 17.2vh + Zone Widgets) */
 body .hud-radmir-radar {
-  height: 31.2vh !important;
+  width: 27.8vh !important;
+  height: 17.2vh !important;
   align-items: flex-end !important;
   overflow: visible !important;
 }
@@ -3111,23 +2957,29 @@ body .hud-radmir-radar {
 body .hud-radmir-radar .hud-radmir-radar__radar-border,
 body .hud-radmir-radar .hud-radmir-radar__radar-border_new-year,
 body .hud-radmir-radar .hud-radmir-radar__radar-bats,
-body .hud-radmir-radar .hud-radmir-radar__safe-zone__bg,
-body .hud-radmir-radar .hud-radmir-radar__fishing-zone__bg,
 body .hud-hassle-radar .hud-hassle-radar__map-new-year-border {
   display: none !important;
 }
 
-body .hud-radmir-radar .hud-radmir-radar__radar,
-body .hud-hassle-radar .hud-hassle-radar__map {
-  width: 27.4vh !important;
-  height: 27.4vh !important;
+body .hud-radmir-radar .hud-radmir-radar__radar {
+  width: 100% !important;
+  height: 100% !important;
   background: #0D0712 !important;
-  border: 2px solid rgba(255, 94, 168, 0.78) !important;
+  border: 2px solid rgba(255, 94, 168, 0.82) !important;
   border-radius: 10px !important;
   overflow: hidden !important;
   display: flex !important;
   align-items: center !important;
   justify-content: center !important;
+  box-sizing: border-box !important;
+  box-shadow: 0 0 2.0vh rgba(255, 46, 136, 0.34) !important;
+}
+
+body .hud-hassle-radar .hud-hassle-radar__map {
+  background: #0D0712 !important;
+  border: 2px solid rgba(255, 94, 168, 0.78) !important;
+  border-radius: 10px !important;
+  overflow: hidden !important;
   box-sizing: border-box !important;
   box-shadow: 0 0 2.0vh rgba(255, 46, 136, 0.34) !important;
 }
@@ -3143,520 +2995,511 @@ body .hud-radmir-radar .hud-radmir-radar__map {
   justify-content: center !important;
 }
 
-body .hud-radmir-radar .hud-hassle-map,
-body .hud-hassle-radar .hud-hassle-map {
-  width: 39.0vh !important;
-  height: 39.0vh !important;
-  border: none !important;
-  border-radius: 0 !important;
-  box-shadow: none !important;
-  flex-shrink: 0 !important;
+body .hud-radmir-radar .hud-hassle-map__footer {
+  background: linear-gradient(0deg, rgba(13, 7, 18, 0.92), rgba(13, 7, 18, 0) 36%) !important;
 }
 
-body .hud-radmir-radar .hud-hassle-map .map-mask,
-body .hud-hassle-radar .hud-hassle-map .map-mask {
-  width: 100% !important;
-  height: 100% !important;
-  border-radius: 0 !important;
-}
-
-body .hud-radmir-radar .hud-radmir-radar__safe-zone,
-body .hud-radmir-radar .hud-radmir-radar__fishing-zone {
-  top: -0.6vh !important;
-  padding: 0.35vh 1.0vh !important;
-  box-sizing: border-box !important;
-  z-index: 12 !important;
-  background: rgba(16, 9, 22, 0.94) !important;
-  border: 1.5px solid #4BF0B8 !important;
-  border-radius: 999px !important;
-  color: #4BF0B8 !important;
-  font-weight: 700 !important;
-  box-shadow: 0 0 1.2vh rgba(75, 240, 184, 0.28) !important;
-}
-
-body .hud-radmir-radar .hud-radmir-radar__fishing-zone {
-  border-color: #FF8DC7 !important;
-  color: #FFD1E8 !important;
-  box-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.28) !important;
-}
-
-/* Chat */
-body .radmir-chat {
-  font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
-}
-
-body .radmir-chat .radmir-chat__messages {
-  width: 42vw !important;
-  max-width: 74vh !important;
-  overflow: hidden !important;
-}
-
-body .radmir-chat .scrollable-container__container {
-  overflow-y: hidden !important;
-}
-
-body .radmir-chat.radmir-chat_opened .scrollable-container__container {
-  overflow-y: auto !important;
-}
-
-body .radmir-chat .scrolling-container_hidden .scrollable-container__rail {
-  display: none !important;
-}
-
-body .radmir-chat .chat-message {
-  background: rgba(13, 7, 18, 0.80) !important;
-  border: 1px solid rgba(255, 128, 191, 0.24) !important;
-  border-left: 2.5px solid #FF5EA8 !important;
-  border-radius: 6px !important;
-  padding: 0.25vh 0.75vh !important;
-  margin-bottom: 0.28vh !important;
+body .hud-radmir-radar .hud-hassle-map__footer-route-distance {
   color: #FFF0F7 !important;
-  text-shadow: 0 1px 2px #09050C !important;
-  white-space: normal !important;
+  text-shadow: 0 0 0.8vh rgba(255, 46, 136, 0.55), 0 1px 2px #09050C !important;
 }
 
-body .radmir-chat .chat-message p {
-  flex: 1 1 auto !important;
-  min-width: 0 !important;
+body .hud-radmir-radar .hud-hassle-map-zone-widget {
+  --bg: #100916 !important;
+  --decor-bg: #4BF0B8 !important;
 }
 
-body .radmir-chat .radmir-chat__controls {
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid rgba(255, 128, 191, 0.42) !important;
-  border-radius: 8px !important;
-  box-sizing: border-box !important;
-  padding: 0.55vh 1.0vh !important;
-  box-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.24) !important;
+body .hud-radmir-radar .hud-hassle-map-zone-widget__outer-border {
+  border-color: rgba(255, 94, 168, 0.58) !important;
 }
 
-body .radmir-chat .controls-button-content {
-  background: #FF2E88 !important;
-  border: 1px solid #FFD1E8 !important;
-  border-radius: 6px !important;
+body .hud-radmir-radar .hud-hassle-map-zone-widget__center {
+  background: rgba(13, 7, 18, 0.92) !important;
 }
 
-body .radmir-chat .controls-button--text {
+body .hud-radmir-radar .hud-hassle-map-zone-widget_fishing {
+  --decor-bg: #FF8DC7 !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget_darkness {
+  --decor-bg: #C084FC !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget__text {
   color: #FFF0F7 !important;
-  font-weight: 700 !important;
 }
 
-body .radmir-chat .controls-button__container-text {
-  color: #FFD1E8 !important;
-}
-
-/* Speedometer (Radmir PC + Hassle Alt) */
+/* ==========================================================================
+   SPEEDOMETERS (8 Vehicle Types + Shared Widgets + Hassle Alt)
+   ========================================================================== */
 body .hud-radmir-speedometer {
   font-family: "Hassle Open Sans", "Open Sans", "Roboto", sans-serif !important;
   font-style: normal !important;
-  bottom: 4.4vh !important;
-  padding-right: 4.8vh !important;
   overflow: visible !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer__after,
-body .hud-radmir-speedometer.hud-radmir-speedometer_helloween .hud-radmir-speedometer__after {
-  display: none !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main {
-  position: relative !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed,
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed_helloween,
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed_new-year {
-  background-image: none !important;
-  position: relative !important;
-  overflow: visible !important;
-  width: 27.59vh !important;
-  height: 27.78vh !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed::before {
-  content: "" !important;
-  position: absolute !important;
-  left: -2.18vh !important;
-  top: -2.97vh !important;
-  width: 36.58vh !important;
-  height: 36.58vh !important;
-  background-image: url("assets/speedometer/itasha-dial.png") !important;
-  background-size: 100% 100% !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  pointer-events: none !important;
-  z-index: 0 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed-fill {
-  bottom: -0.09vh !important;
-  height: 27.04vh !important;
-  left: 0.93vh !important;
-  width: 25.65vh !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed-fill path:first-child {
-  stroke: rgba(255, 209, 232, 0.24) !important;
-  stroke-opacity: 1 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__speed-fill path:last-child {
-  stroke: #FF2E88 !important;
-  stroke-width: 4.5 !important;
-  filter: drop-shadow(0 0 0.6vh rgba(255, 46, 136, 0.92)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__snow,
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__data-bg {
-  display: none !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__data {
-  position: relative !important;
-  margin-top: 10.6vh !important;
-  padding-left: 4.5vh !important;
-  z-index: 4 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__data-value {
+/* Shared Speedometer Widgets */
+body .hud-radmir-speedometer .hud-radmir-speedometer-notice__text {
   color: #FFF0F7 !important;
-  font-size: 5.8vh !important;
-  line-height: 6.0vh !important;
-  font-weight: 700 !important;
-  text-shadow: 0 0 1.8vh rgba(255, 46, 136, 0.72), 0 0.25vh 0.65vh rgba(9, 5, 12, 0.96) !important;
+  text-shadow: 0 0 1.0vh rgba(255, 46, 136, 0.45), 0 1px 2px #09050C !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__data-text {
-  margin-top: -0.2vh !important;
-  color: #FF8DC7 !important;
-  font-weight: 700 !important;
-  text-shadow: 0 0.15vh 0.4vh rgba(9, 5, 12, 0.95) !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-notice__text_danger {
+  color: #FF4D79 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__hidden {
-  opacity: 0.06 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-mileage {
-  bottom: 1.6vh !important;
-  padding-left: 4.5vh !important;
-  height: auto !important;
-  overflow: visible !important;
-  mask-image: none !important;
-  -webkit-mask-image: none !important;
-  z-index: 4 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-mileage__container {
-  background: rgba(13, 7, 18, 0.94) !important;
-  border: 1px solid rgba(255, 94, 168, 0.52) !important;
-  border-radius: 7px !important;
-  padding: 0.3vh 0.85vh !important;
-  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.30) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-mileage__item {
-  height: 2.04vh !important;
-  padding-bottom: 0 !important;
-  overflow: hidden !important;
-  border-bottom: 1px solid rgba(255, 141, 199, 0.36) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-mileage__item-value {
-  height: 2.04vh !important;
-  line-height: 2.04vh !important;
-  font-size: 1.65vh !important;
-  color: #FFD1E8 !important;
-  text-shadow: none !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__turns {
-  top: 17.8vh !important;
-  padding-top: 0 !important;
-  padding-left: 4.5vh !important;
-  width: 21.4vh !important;
-  z-index: 3 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__turn {
-  opacity: 0.22 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__turn path {
-  fill: #FDBA74 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-main__turn_active {
-  opacity: 1 !important;
-  filter: drop-shadow(0 0 0.7vh rgba(253, 186, 116, 0.9)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-hint {
-  background-image: none !important;
-  background: transparent !important;
-  z-index: 6 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-hint__content {
-  margin-left: 4.5vh !important;
-  margin-top: 8.6vh !important;
-  padding: 1.1vh 1.6vh !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step__content {
   background: rgba(16, 9, 22, 0.94) !important;
   border: 1.5px solid #FF5EA8 !important;
-  border-top: 2.5px solid #FF2E88 !important;
-  border-radius: 12px !important;
-  box-shadow: 0 0 2.0vh rgba(255, 46, 136, 0.42) !important;
+  border-radius: 10px !important;
+  padding: 0.65vh 1.15vh !important;
+  box-shadow: 0 0 1.6vh rgba(255, 46, 136, 0.40) !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-hint__icon svg path {
-  fill: #FFD1E8 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step__text {
+  color: #FFF0F7 !important;
+  font-weight: 700 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-hint .controls-button-content {
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step .controls-button-content {
   background: #FF2E88 !important;
   border: 1px solid #FFD1E8 !important;
   border-radius: 6px !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-hint .controls-button--text {
+body .hud-radmir-speedometer .hud-radmir-speedometer-start-step .controls-button--text {
   color: #FFF0F7 !important;
   font-weight: 700 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-hint .controls-button__container-text {
-  color: #FFD1E8 !important;
-  font-weight: 700 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__base {
+  opacity: 0 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary,
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary_helloween,
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary_new-year {
-  background-image: none !important;
-  position: relative !important;
-  overflow: visible !important;
-  width: 16.48vh !important;
-  height: 18.7vh !important;
-  margin-right: -0.6vh !important;
-  margin-bottom: 0.6vh !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary::before {
-  content: "" !important;
-  position: absolute !important;
-  left: -0.90vh !important;
-  top: -0.87vh !important;
-  width: 24.35vh !important;
-  height: 24.35vh !important;
-  background-image: url("assets/speedometer/secondary-dial.svg") !important;
-  background-size: 100% 100% !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  pointer-events: none !important;
-  z-index: 0 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel,
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash {
-  z-index: 2 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data__before {
-  background-image: none !important;
-  background: radial-gradient(circle, rgba(255, 59, 107, 0.30) 0%, transparent 66%) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel path:first-child,
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash path:first-child {
-  stroke: rgba(255, 209, 232, 0.32) !important;
-  stroke-opacity: 1 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel .hud-radmir-speedometer-secondary__fill__fill {
-  stroke: #4BF0B8 !important;
-  filter: drop-shadow(0 0 0.45vh rgba(75, 240, 184, 0.75)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fuel .hud-radmir-speedometer-secondary__data-value path {
-  fill: #4BF0B8 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash .hud-radmir-speedometer-secondary__fill__fill {
-  stroke: #C084FC !important;
-  filter: drop-shadow(0 0 0.45vh rgba(192, 132, 252, 0.75)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__wash .hud-radmir-speedometer-secondary__data-value path {
-  fill: #C084FC !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data-value {
-  color: #FFF0F7 !important;
-  font-weight: 700 !important;
-  text-shadow: none !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data-text {
-  color: #C59EB8 !important;
-  text-shadow: none !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__fill_danger .hud-radmir-speedometer-secondary__fill__fill {
-  stroke: #FF3B6B !important;
-  filter: drop-shadow(0 0 0.5vh rgba(255, 59, 107, 0.85)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data_danger .hud-radmir-speedometer-secondary__data-value {
-  color: #FF4D79 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data_danger .hud-radmir-speedometer-secondary__data-value path {
-  fill: #FF3B6B !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-secondary__data_danger .hud-radmir-speedometer-secondary__data-text {
-  color: rgba(255, 77, 121, 0.78) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer {
-  background-image: none !important;
-  overflow: visible !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer::before {
-  content: "" !important;
-  position: absolute !important;
-  left: -0.88vh !important;
-  top: -0.88vh !important;
-  width: 13.89vh !important;
-  height: 13.89vh !important;
-  background-image: url("assets/speedometer/tachometer-dial.svg") !important;
-  background-size: 100% 100% !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-  pointer-events: none !important;
-  z-index: 0 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__fill {
-  z-index: 2 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__data {
-  position: relative !important;
-  z-index: 2 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__before {
-  background-image: none !important;
-  background: radial-gradient(circle, rgba(255, 46, 136, 0.34) 0%, transparent 66%) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer path:first-child {
-  stroke: rgba(255, 209, 232, 0.32) !important;
-  stroke-opacity: 1 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer path:last-child {
-  stroke: #C084FC !important;
-  filter: drop-shadow(0 0 0.4vh rgba(192, 132, 252, 0.72)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__data-text {
-  color: #FF8DC7 !important;
-  font-weight: 700 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__data-value {
-  color: #FFF0F7 !important;
-  font-weight: 700 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_glow path:last-child {
-  stroke: #FF2E88 !important;
-  filter: drop-shadow(0 0 0.55vh rgba(255, 46, 136, 0.9)) !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_glow .hud-radmir-speedometer-tachometer__data-text {
-  color: #FF8DC7 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_glow .hud-radmir-speedometer-tachometer__data-value {
-  color: #FF77B7 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators {
-  display: flex !important;
-  flex-direction: column !important;
-  align-items: flex-end !important;
-  margin-left: 2.2vh !important;
-  margin-top: 3.4vh !important;
-  z-index: 4 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item {
-  width: 3.3vh !important;
-  height: 3.3vh !important;
-  border-radius: 999px !important;
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid #FF5EA8 !important;
-  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.5) !important;
-  display: flex !important;
-  align-items: center !important;
-  justify-content: center !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__gauge {
+  border-radius: 50% !important;
+  background: rgba(16, 9, 22, 0.94) !important;
+  border: 1.5px solid #C084FC !important;
+  box-shadow: 0 0 1.2vh rgba(192, 132, 252, 0.42) !important;
   box-sizing: border-box !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item svg {
-  width: 1.7vh !important;
-  height: 1.7vh !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer_redline .hud-radmir-speedometer-tachometer__gauge {
+  border-color: #FF2E88 !important;
+  box-shadow: 0 0 1.4vh rgba(255, 46, 136, 0.65) !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:first-child {
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__dot {
+  background-color: #FF5EA8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__rpm {
+  color: #FFF0F7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__unit {
+  color: #FF8DC7 !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-wash__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-wash {
+  border-radius: 50% !important;
+  background: rgba(16, 9, 22, 0.92) !important;
+  border: 1.5px solid #C084FC !important;
+  box-shadow: 0 0 1.0vh rgba(192, 132, 252, 0.36) !important;
+  box-sizing: border-box !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-wash__arc {
+  stroke: #C084FC !important;
+}
+
+/* 1. CarEconomy */
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy__body {
+  background-image: url("assets/speedometer/economy-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy__needle-image {
+  filter: hue-rotate(300deg) saturate(1.4) drop-shadow(0 0 0.5vh rgba(255, 46, 136, 0.88)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__unit {
+  color: #FF8DC7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__counter {
+  background: rgba(13, 7, 18, 0.94) !important;
+  border: 1px solid rgba(255, 94, 168, 0.62) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__digit {
+  background: rgba(255, 255, 255, 0.06) !important;
+  color: rgba(255, 209, 232, 0.45) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-mileage__digit_active {
+  background: #FF2E88 !important;
+  color: #FFF0F7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel {
+  border-radius: 50% !important;
+  background: rgba(16, 9, 22, 0.94) !important;
+  border: 1.5px solid #4BF0B8 !important;
+  box-shadow: 0 0 1.2vh rgba(75, 240, 184, 0.36) !important;
+  box-sizing: border-box !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__gauge,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__gauge-top {
+  filter: hue-rotate(285deg) saturate(1.3) brightness(0.85) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__needle {
+  filter: hue-rotate(300deg) saturate(1.4) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-economy-fuel__value {
+  color: #4BF0B8 !important;
+}
+
+/* 2. CarComfort */
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__disc,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__rings {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__body {
+  background-image: url("assets/speedometer/comfort-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-speed-scale__progress {
+  stroke: #FF2E88 !important;
+  filter: drop-shadow(0 0 0.55vh rgba(255, 46, 136, 0.90)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-speed-scale__marker {
+  filter: hue-rotate(300deg) saturate(1.45) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-speed-scale__label {
+  color: #FFF0F7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__gear {
+  background: rgba(255, 46, 136, 0.24) !important;
   border-color: #FF5EA8 !important;
-  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.5) !important;
+  color: #FFF0F7 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:first-child svg path {
-  fill: #FF8DC7 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__speed {
+  color: #FFF0F7 !important;
+  text-shadow: 0 0 1.8vh rgba(255, 46, 136, 0.72), 0 0.25vh 0.6vh rgba(9, 5, 12, 0.96) !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(2) {
-  margin-top: 1.9vh !important;
-  border-color: #C084FC !important;
-  box-shadow: 0 0 1.1vh rgba(192, 132, 252, 0.5) !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__speed-unit {
+  color: #FF8DC7 !important;
+  opacity: 0.9 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(2) svg path {
-  fill: #E9D5FF !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__mileage-value {
+  color: #FFD1E8 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(3) {
-  margin-top: 1.9vh !important;
-  border-color: #4BF0B8 !important;
-  box-shadow: 0 0 1.1vh rgba(75, 240, 184, 0.48) !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__mileage-unit {
+  color: #FF8DC7 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(3) svg path {
-  fill: #4BF0B8 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort__temperature {
+  color: #C084FC !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(4) {
-  margin-top: 1.7vh !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-fuel__progress {
+  stroke: #4BF0B8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-fuel__value {
+  color: #4BF0B8 !important;
+}
+
+/* 3. CarPremium */
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__base-on,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__base-off {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__body {
+  background-image: url("assets/speedometer/premium-panel.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__bracket_on,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-speed-bar__layer,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-speed-bar__marker,
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__start-button {
+  filter: hue-rotate(295deg) saturate(1.45) brightness(1.06) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__gear {
+  color: #FF8DC7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__speed {
+  color: #FFF0F7 !important;
+  text-shadow: 0 0 1.8vh rgba(255, 46, 136, 0.72), 0 0.25vh 0.6vh rgba(9, 5, 12, 0.96) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__speed-unit {
+  color: #FFD1E8 !important;
+  opacity: 0.85 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-mileage {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-mileage__unit {
+  color: #FF8DC7 !important;
+  opacity: 0.85 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__temperature {
+  color: #C084FC !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-fuel__fill {
+  filter: hue-rotate(115deg) saturate(1.25) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-fuel__value {
+  color: #4BF0B8 !important;
+}
+
+/* 4. Truck */
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__body {
+  background-image: url("assets/speedometer/truck-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__speed {
+  color: #FF8DC7 !important;
+  text-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.7) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__speed-unit {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__needle-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck__needle-glow-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__needle,
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__needle-glow-image {
+  filter: hue-rotate(295deg) saturate(1.4) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-mileage__digit {
+  color: rgba(255, 141, 199, 0.42) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-mileage__digit_active {
+  color: #FFF0F7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-mileage__unit {
+  color: #FF8DC7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__base {
+  filter: brightness(0.55) contrast(1.2) hue-rotate(265deg) saturate(1.6) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__charge-path {
+  stroke: #4BF0B8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__bolt {
+  color: #4BF0B8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-truck-fuel__value {
+  color: #FFF0F7 !important;
+}
+
+/* 5. Boat */
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__body {
+  background-image: url("assets/speedometer/boat-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__dial,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__numbers {
+  filter: invert(0.92) sepia(0.2) hue-rotate(285deg) brightness(1.25) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__needle-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat__needle-glow-image,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__needle,
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__needle-glow-image {
+  filter: hue-rotate(295deg) saturate(1.4) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-mileage {
+  background: rgba(13, 7, 18, 0.94) !important;
+  border: 1px solid rgba(255, 94, 168, 0.55) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-mileage__digit_active {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__base {
+  filter: invert(0.88) hue-rotate(255deg) saturate(1.5) brightness(0.72) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__text {
+  color: #FFF0F7 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-boat-fuel__empty {
+  color: #FF8DC7 !important;
+}
+
+/* 6. Plane */
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__base {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed {
+  background-image: url("assets/speedometer/plane-dial.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__plate,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-compass__plate {
+  background: rgba(16, 9, 22, 0.94) !important;
   border-color: #FF5EA8 !important;
-  box-shadow: 0 0 1.1vh rgba(255, 46, 136, 0.5) !important;
+  color: #FFF0F7 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item:nth-child(4) svg path {
-  fill: #FF5EA8 !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-compass__heading {
+  color: #FFF0F7 !important;
 }
 
-body .hud-radmir-speedometer .hud-radmir-speedometer-indicators__item.hud-radmir-speedometer-indicators__item_disabled {
-  opacity: 0.34 !important;
-  border-color: rgba(255, 128, 191, 0.24) !important;
-  box-shadow: none !important;
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__altitude {
+  color: #C084FC !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-speed__needle-image {
+  filter: hue-rotate(295deg) saturate(1.4) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-switch__base,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-attitude__base,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-compass__base,
+body .hud-radmir-speedometer .hud-radmir-speedometer-plane-fuel__base {
+  filter: brightness(0.6) contrast(1.2) hue-rotate(270deg) saturate(1.5) !important;
+}
+
+/* 7. Train */
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-panel__background {
+  opacity: 0 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-panel {
+  background-image: url("assets/speedometer/train-panel.png") !important;
+  background-size: 100% 100% !important;
+  background-position: center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-field__box {
+  background: rgba(13, 7, 18, 0.90) !important;
+  border: 1px solid rgba(255, 94, 168, 0.45) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-field__inner {
+  background: rgba(26, 14, 36, 0.55) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-panel__progress {
+  background: linear-gradient(90deg, #FF2E88 0%, #C084FC 100%) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-gauge__background {
+  filter: brightness(0.55) contrast(1.2) hue-rotate(270deg) saturate(1.5) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-gauge__limit {
+  background: #4BF0B8 !important;
+  color: #0D0712 !important;
+  font-weight: 800 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-train-gauge__needle {
+  filter: hue-rotate(295deg) saturate(1.4) !important;
+}
+
+/* 8. Bicycle */
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-gauge {
+  background: url("assets/speedometer/bicycle-dial.png") center/100% 100% no-repeat !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-gauge__animated {
+  stroke: #FF2E88 !important;
+  filter: drop-shadow(0 0 0.55vh rgba(255, 46, 136, 0.88)) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle__value {
+  color: #FFF0F7 !important;
+  text-shadow: 0 0 1.6vh rgba(255, 46, 136, 0.7) !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle__unit {
+  color: #FF8DC7 !important;
+  opacity: 0.9 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-pulse {
+  background: rgba(255, 46, 136, 0.24) !important;
+  border-color: #FF2E88 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-heart-rate__value {
+  color: #FFD1E8 !important;
+}
+
+body .hud-radmir-speedometer .hud-radmir-speedometer-bicycle-distance-bar__fill {
+  background: linear-gradient(90deg, rgba(255, 46, 136, 0), rgba(255, 46, 136, 0.55) 50%, rgba(255, 46, 136, 0)) !important;
 }
 
 /* Hassle alternative speedometer */
@@ -12081,4 +11924,117 @@ body .ticket-bg .buy-button-container .buy-button {
 body .ticket-bg .buy-button-container .buy-button img,
 body .ticket-bg .ticket-close-button img {
   filter: brightness(0) invert(1) !important;
+}
+/* ---------- WEAPON WHEEL (sokolovds.weapon-wheel) ---------- */
+body .ww-root .ww-sector-idle {
+  fill: rgba(13, 7, 18, 0.72) !important;
+}
+
+body .ww-root .ww-sector-empty {
+  fill: rgba(13, 7, 18, 0.38) !important;
+}
+
+body .ww-root .ww-sector-active {
+  fill: rgba(28, 12, 34, 0.80) !important;
+}
+
+body .ww-root .ww-sector-hover {
+  fill: rgba(54, 16, 44, 0.88) !important;
+}
+
+body .ww-root .ww-sector-tint {
+  fill: rgba(255, 46, 136, 0.22) !important;
+}
+
+body .ww-root .ww-divider {
+  stroke: rgba(255, 94, 168, 0.32) !important;
+}
+
+body .ww-root .ww-ring-inner {
+  stroke: rgba(255, 94, 168, 0.62) !important;
+  stroke-width: 2px !important;
+}
+
+body .ww-root .ww-ring-outer {
+  stroke: rgba(255, 94, 168, 0.42) !important;
+}
+
+body .ww-root .ww-arc-active {
+  stroke: #C084FC !important;
+}
+
+body .ww-root .ww-arc-hover {
+  stroke: #FF2E88 !important;
+}
+
+body .ww-root .ww-center {
+  justify-content: flex-end !important;
+  padding: 10px 18px 22px 18px !important;
+  border-radius: 50% !important;
+  background-color: transparent !important;
+  background-image: url("assets/weapon-wheel/center-dial.png") !important;
+  background-position: center center !important;
+  background-size: 100% 100% !important;
+  background-repeat: no-repeat !important;
+  box-shadow: 0 0 24px rgba(255, 46, 136, 0.36) !important;
+}
+
+body .ww-root .ww-title {
+  color: #FFF0F7 !important;
+  font-size: 16px !important;
+  line-height: 19px !important;
+  max-width: 184px !important;
+  margin-bottom: 4px !important;
+}
+
+body .ww-root .ww-counter {
+  color: #FFD1E8 !important;
+  font-size: 14px !important;
+  line-height: 16px !important;
+  margin-bottom: 3px !important;
+}
+
+body .ww-root .ww-chev-path {
+  stroke: #FF5EA8 !important;
+}
+
+body .ww-root .ww-category {
+  color: #FF8DC7 !important;
+  font-size: 12px !important;
+  line-height: 15px !important;
+  max-width: 156px !important;
+}
+
+body .ww-root .ww-item-ammo-main {
+  color: #FFF0F7 !important;
+}
+
+body .ww-root .ww-item-ammo-clip {
+  color: #FF8DC7 !important;
+}
+
+body .ww-ammo-hud {
+  box-sizing: border-box !important;
+  height: 46px !important;
+  padding: 4px 14px 6px 14px !important;
+  align-items: flex-end !important;
+  background: linear-gradient(90deg, rgba(13, 7, 18, 0) 0%, rgba(13, 7, 18, 0.78) 38%, rgba(28, 12, 34, 0.90) 100%) !important;
+  border-right: 3px solid #FF2E88 !important;
+  border-radius: 6px !important;
+}
+
+body .ww-ammo-hud .ww-ammo-clip {
+  color: #FFF0F7 !important;
+}
+
+body .ww-ammo-hud .ww-ammo-clip.ww-ammo-low {
+  color: #FF2E88 !important;
+}
+
+body .ww-ammo-hud .ww-ammo-sep {
+  color: #FF5EA8 !important;
+}
+
+body .ww-ammo-hud .ww-ammo-total {
+  color: #C084FC !important;
 }
