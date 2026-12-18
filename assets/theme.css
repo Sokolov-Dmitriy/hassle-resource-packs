@@ -2389,6 +2389,8 @@ body .inventory .inventory-action__modal {
   border-top: 3px solid #E22718 !important;
   border-radius: 12px !important;
   box-shadow: 0 0 2.6vh rgba(226, 39, 24, 0.42) !important;
+  padding: 2.2vh 2.4vh !important;
+  box-sizing: border-box !important;
 }
 
 body .inventory .inventory-wear,
@@ -2431,6 +2433,8 @@ body .inventory .inventory-input input {
   border: 1.5px solid rgba(0, 168, 255, 0.38) !important;
   border-radius: 8px !important;
   color: #F4F7FC !important;
+  padding: 0 1.2vh !important;
+  box-sizing: border-box !important;
   outline: none !important;
 }
 
