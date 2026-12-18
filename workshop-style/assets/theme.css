@@ -5971,19 +5971,21 @@ body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__unit {
 }
 
 body .hud-radmir-speedometer .hud-radmir-speedometer-wash__base {
-  opacity: 0 !important;
+  opacity: 1 !important;
+  filter: brightness(1.18) contrast(1.12) !important;
 }
 
 body .hud-radmir-speedometer .hud-radmir-speedometer-wash {
   border-radius: 50% !important;
   background: rgba(13, 17, 21, 0.94) !important;
-  border: 1.5px solid #303B42 !important;
-  box-shadow: 0 0 1.0vh rgba(0, 217, 232, 0.24) !important;
+  border: 1.5px solid rgba(0, 217, 232, 0.55) !important;
+  box-shadow: 0 0 1.2vh rgba(0, 217, 232, 0.35), 0 0.2vh 0.6vh rgba(0, 0, 0, 0.75) !important;
   box-sizing: border-box !important;
 }
 
 body .hud-radmir-speedometer .hud-radmir-speedometer-wash__arc {
   stroke: #00D9E8 !important;
+  filter: drop-shadow(0 0 0.4vh rgba(0, 217, 232, 0.85)) !important;
 }
 
 /* 1. CarEconomy */
@@ -6107,17 +6109,6 @@ body .hud-radmir-speedometer .hud-radmir-speedometer-car-comfort-fuel__value {
 
 /* 3. CarPremium */
 body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__base-on,
-body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__base-off {
-  opacity: 0 !important;
-}
-
-body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__body {
-  background-image: url("assets/speedometer/premium-panel.png") !important;
-  background-size: 100% 100% !important;
-  background-position: center !important;
-  background-repeat: no-repeat !important;
-}
-
 body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium__bracket_on,
 body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-speed-bar__layer,
 body .hud-radmir-speedometer .hud-radmir-speedometer-car-premium-speed-bar__marker,

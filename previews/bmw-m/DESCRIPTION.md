@@ -1,5 +1,7 @@
 Автомобильная сборка в стиле BMW M: переработанный интерфейс, 7 фонов BMW на экранах игры и сразу 5 модов в комплекте.
 
+![Окно входа](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/bmw-m/01-authorization.png)
+
 ## Что входит в сборку
 
 - **Тема BMW M** — тёмный интерфейс и 7 фонов: M5 CS (вход и загрузка), M4 CSL (пауза), M3 G80 (спавн и гонки), M8 Competition (автосалон и киоски), M2 G87 (тюнинг), X5 M Competition (рынки, магазины и недвижимость) и M4 (обои телефона).
@@ -8,6 +10,12 @@
 - **Реальные марки авто** — настоящие названия машин, значки в автосалонах и шильдики на кузовах.
 - **Авторемень / двери / АЗС** — сам пристёгивает ремень, закрывает двери и заправляет авто на АЗС.
 - **Reseller Helper Core** — базовый мод для работы модулей Reseller Helper.
+
+![Меню паузы](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/bmw-m/02-pause-menu.png)
+![Киоск](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/bmw-m/03-stall.png)
+![Инвентарь](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/bmw-m/04-inventory.png)
+![Обмен предметами](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/bmw-m/05-trade.png)
+![Диалог](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/bmw-m/06-dialog.png)
 
 ## Какие окна перерисованы
 

@@ -4,17 +4,17 @@
 
 ## Что изменено
 
-- **HUD, чат и карта** — новые полосы здоровья, брони и сытости, баланс, квадратная карта с розовой рамкой, чат, таймеры, уведомления и экран смерти.
+- **HUD, радар и спидометры** — новые полосы здоровья, брони и сытости, баланс, широкоформатная карта с розовой рамкой, 8 перерисованных спидометров, колесо оружия, таймеры, уведомления и экран смерти.
 - **Вход, загрузка и пауза** — фирменные арты на экранах входа, загрузки и паузы, обновлённые окна регистрации и выбора спавна.
 - **Рынок и инвентарь** — переделаны инвентарь, киоски, магазины, аукцион, крафт, обмены, окна недвижимости и бизнесов.
 - **Остальные окна** — диалоги, телефон, окна авто, тюнинга, гонок, работ, фракций, мини-игры и гардероб.
 
-![HUD и карта](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/03-hud.png)
+![HUD и радар](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/03-hud.png)
+![Все 8 типов спидометров](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/07-speedometers.png)
 ![Меню паузы](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/02-pause-menu.png)
 ![Киоск](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/04-stall.png)
 ![Инвентарь](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/05-inventory.png)
 ![Диалог](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/06-dialog.png)
-![Цвета и элементы](https://raw.githubusercontent.com/Sokolov-Dmitriy/hassle-resource-packs/master/previews/heartbreak/07-ui-kit.png)
 
 ## Как включить
 
