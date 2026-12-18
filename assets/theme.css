@@ -3103,19 +3103,21 @@ body .hud-radmir-speedometer .hud-radmir-speedometer-tachometer__unit {
 }
 
 body .hud-radmir-speedometer .hud-radmir-speedometer-wash__base {
-  opacity: 0 !important;
+  opacity: 1 !important;
+  filter: brightness(1.18) contrast(1.12) !important;
 }
 
 body .hud-radmir-speedometer .hud-radmir-speedometer-wash {
   border-radius: 50% !important;
-  background: rgba(16, 9, 22, 0.92) !important;
-  border: 1.5px solid #C084FC !important;
-  box-shadow: 0 0 1.0vh rgba(192, 132, 252, 0.36) !important;
+  background: rgba(16, 9, 22, 0.94) !important;
+  border: 1.5px solid rgba(255, 94, 168, 0.65) !important;
+  box-shadow: 0 0 1.2vh rgba(255, 46, 136, 0.38), 0 0.2vh 0.6vh rgba(0, 0, 0, 0.75) !important;
   box-sizing: border-box !important;
 }
 
 body .hud-radmir-speedometer .hud-radmir-speedometer-wash__arc {
-  stroke: #C084FC !important;
+  stroke: #FF5EA8 !important;
+  filter: drop-shadow(0 0 0.4vh rgba(255, 46, 136, 0.85)) !important;
 }
 
 /* 1. CarEconomy */
