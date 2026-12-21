@@ -1,0 +1,2801 @@
+/* ==========================================================================
+   YELLOW BLACK — Saturated OLED Black & Warm Gold Glow Architecture
+   Signature: true obsidian pitch-black surfaces (#040404), razor-thin
+   hairline borders, sunlit #FED42B stadium CTAs, layered luminous hover
+   sheens, full-width bottom horizontal PauseMenu dock with elevated session
+   strip, 55/45 split Authorization, top-header 6x5 Stall catalog shelf.
+   Compatible with Coherent Gameface (no gap, grid, order, clamp, margin:auto)
+   ========================================================================== */
+
+/* ---------- 1. AUTHORIZATION & REGISTRATION (55/45 Dark Poster Split) ---------- */
+body .authorization.iface-container {
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  background-color: #020202 !important;
+  background-image:
+    linear-gradient(90deg, rgba(2, 2, 2, 0.04) 0%, rgba(2, 2, 2, 0.22) 48%, rgba(4, 4, 4, 0.96) 60%, #030303 100%),
+    url("assets/bg/auth-poster.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, left center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .authorization .authorization__gradient {
+  background-image: none !important;
+}
+
+body .authorization .login,
+body .authorization .registration {
+  align-items: flex-end !important;
+  justify-content: center !important;
+  padding: 0 !important;
+  height: 100vh !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .login-auth,
+body .authorization .login-code,
+body .authorization .registration .registration__container {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  justify-content: center !important;
+  width: 42vw !important;
+  min-width: 52vh !important;
+  max-width: 66vh !important;
+  height: 100vh !important;
+  margin: 0 !important;
+  padding: 4.4vh 5.2vh 5.2vh !important;
+  background-color: rgba(4, 4, 4, 0.97) !important;
+  background-image: radial-gradient(75% 28% at 50% 0%, rgba(254, 212, 43, 0.06) 0%, rgba(4, 4, 4, 0) 100%) !important;
+  border: none !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 0 !important;
+  box-shadow: -2.4vh 0 6.4vh rgba(0, 0, 0, 0.88) !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .login-auth::before,
+body .authorization .login-code::before,
+body .authorization .registration .registration__container::before {
+  content: "YELLOW BLACK" !important;
+  display: flex !important;
+  align-self: flex-start !important;
+  width: auto !important;
+  background: #FED42B !important;
+  color: #0A0A0A !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 999px !important;
+  padding: 0.45vh 1.4vh !important;
+  font-size: 1.1vh !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.14em !important;
+  line-height: 1.4vh !important;
+  margin-bottom: 2.2vh !important;
+  box-shadow: 0 0 1.6vh rgba(254, 212, 43, 0.24) !important;
+}
+
+body .authorization .login-head {
+  border: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+  padding: 0 0 1.8vh 0 !important;
+  margin-bottom: 2.8vh !important;
+  background: transparent !important;
+}
+
+body .authorization .login-head__title,
+body .authorization .login-head__username,
+body .authorization .registration .registration__title {
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  text-shadow: none !important;
+}
+
+body .authorization .registration .registration__wrapper {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .registration-form,
+body .authorization .registration-bonuses,
+body .authorization .registration-promocode {
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .registration .registration-pagination {
+  position: static !important;
+  left: auto !important;
+  bottom: auto !important;
+  margin-top: 2.2vh !important;
+  margin-bottom: 1.6vh !important;
+}
+
+body .authorization .authorization-field .authorization-field__box {
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+  transition: border-color 0.18s ease, box-shadow 0.22s ease, background 0.18s ease !important;
+}
+
+body .authorization .authorization-field .authorization-field__box:hover {
+  background: #0F0F0F !important;
+  border-color: rgba(255, 255, 255, 0.22) !important;
+}
+
+body .authorization .authorization-field .authorization-field__box:focus-within {
+  background: #100F09 !important;
+  border-color: rgba(254, 212, 43, 0.65) !important;
+  box-shadow: 0 0 1.8vh rgba(254, 212, 43, 0.16), inset 0 1px 0 rgba(254, 212, 43, 0.20) !important;
+}
+
+body .authorization .login-form__button {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  background: #0A0A0A !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 999px !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  height: 5.4vh !important;
+  min-height: 5.4vh !important;
+  max-height: 5.4vh !important;
+  line-height: 1 !important;
+  padding: 0 2.8vh !important;
+  color: #D4D4D4 !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, color 0.18s ease !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .login-form__button:hover {
+  background: #1A170B !important;
+  border-color: rgba(254, 212, 43, 0.56) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 2.0vh rgba(254, 212, 43, 0.24), inset 0 0 1.2vh rgba(254, 212, 43, 0.16) !important;
+}
+
+body .authorization .login-form__button_active,
+body .authorization .registration-form__button_active .registration-form__button-background,
+body .authorization .registration-bonuses__button-background,
+body .authorization .registration-promocode__button-background {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 999px !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  box-shadow: 0 0.5vh 2.0vh rgba(254, 212, 43, 0.26) !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .authorization .login-form__button_active:hover,
+body .authorization .registration-form__button_active:hover .registration-form__button-background,
+body .authorization .registration-bonuses__button:hover .registration-bonuses__button-background,
+body .authorization .registration-promocode__button:hover .registration-promocode__button-background {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 2.8vh rgba(254, 212, 43, 0.54) !important;
+}
+
+body .authorization .registration-form__button,
+body .authorization .registration-bonuses__button,
+body .authorization .registration-promocode__button {
+  border-radius: 999px !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .authorization .registration-form__button .registration-form__button-background {
+  border-radius: 999px !important;
+}
+
+body .authorization .registration-form__confirm,
+body .authorization .registration-form__term {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* ---------- 2. SELECTSPAWN (Full-Width Catalog Over Dark Poster, 2-Col WASD) ---------- */
+body .select-spawn {
+  background-color: #020202 !important;
+  background-image:
+    linear-gradient(180deg, rgba(2, 2, 2, 0.30) 0%, rgba(2, 2, 2, 0.88) 42%, #020202 100%),
+    url("assets/bg/auth-poster.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, center top !important;
+  background-repeat: no-repeat !important;
+}
+
+body .select-spawn .select-spawn__inner {
+  width: 82vw !important;
+  max-width: 82vw !important;
+  margin-left: 9vw !important;
+  margin-top: 12vh !important;
+  padding: 3.0vh 3.4vh 2.4vh !important;
+  background: rgba(4, 4, 4, 0.96) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__esc {
+  left: 9vw !important;
+  top: 4.2vh !important;
+}
+
+body .select-spawn .select-spawn__controls {
+  left: 9vw !important;
+  bottom: 3.8vh !important;
+}
+
+body .select-spawn .select-spawn__info {
+  margin-top: 0 !important;
+}
+
+body .select-spawn .select-spawn__title {
+  border: none !important;
+  margin-top: 0 !important;
+  padding: 0 0 0.8vh 0 !important;
+  font-size: 3.8vh !important;
+  line-height: 4.4vh !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+  color: #FFFFFF !important;
+}
+
+body .select-spawn .select-spawn__description {
+  color: #8C8C8C !important;
+  font-style: normal !important;
+  line-height: 2.6vh !important;
+  margin-bottom: 0.7vh !important;
+}
+
+body .select-spawn .select-spawn__items {
+  max-height: 56vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-right: 0.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__group {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  margin-right: 0 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+  padding-bottom: 1.2vh !important;
+  margin-bottom: 1.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item {
+  flex: 0 0 48.6% !important;
+  width: 48.6% !important;
+  min-width: 0 !important;
+  max-width: 48.6% !important;
+  height: auto !important;
+  min-height: 8.2vh !important;
+  margin: 0 2.2% 0.9vh 0 !important;
+  padding: 1.2vh 1.8vh !important;
+  border-radius: 4px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-left: 2px solid transparent !important;
+  background-clip: padding-box !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item:nth-child(2n) {
+  margin-right: 0 !important;
+}
+
+body .select-spawn .select-spawn__item:hover,
+body .select-spawn .select-spawn__item_active {
+  background: linear-gradient(110deg, rgba(254, 212, 43, 0.16) 0%, rgba(254, 212, 43, 0.04) 48%, #0E0E0E 100%) !important;
+  border-color: rgba(254, 212, 43, 0.38) !important;
+  border-left: 2px solid #FED42B !important;
+  box-shadow: 0 0.8vh 2.2vh rgba(254, 212, 43, 0.12), inset 0 1px 0 rgba(254, 212, 43, 0.28) !important;
+}
+
+body .select-spawn .select-spawn__item:hover .select-spawn__item-label,
+body .select-spawn .select-spawn__item_active .select-spawn__item-label {
+  color: #FED42B !important;
+  font-weight: 800 !important;
+}
+
+body .select-spawn .select-spawn__item-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  padding-right: 1.2vh !important;
+}
+
+body .select-spawn .select-spawn__item-type {
+  font-size: 1.18vh !important;
+  line-height: 1.5vh !important;
+  margin: 0 0 0.25vh 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+  font-style: normal !important;
+}
+
+body .select-spawn .select-spawn__item-label {
+  font-size: 1.85vh !important;
+  line-height: 2.25vh !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-spawn {
+  margin-top: 0.55vh !important;
+  height: auto !important;
+  width: auto !important;
+  flex-shrink: 0 !important;
+}
+
+body .select-spawn .select-spawn__item-icon {
+  flex-shrink: 0 !important;
+}
+
+/* ---------- 3. PAUSEMENU (FULL-WIDTH BOTTOM HORIZONTAL DOCK + ELEVATED SESSION STRIP) ---------- */
+body .pause-menu {
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  padding: 3.7vh 5.2vh 3.4vh !important;
+  background-color: #020202 !important;
+  background-image:
+    linear-gradient(180deg, rgba(2, 2, 2, 0.26) 0%, rgba(2, 2, 2, 0.14) 48%, rgba(2, 2, 2, 0.92) 85%, #020202 100%),
+    url("assets/bg/pause-stage.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, center center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .pause-menu::after {
+  display: none !important;
+  content: none !important;
+}
+
+body .pause-menu .pause-menu-play__img,
+body .pause-menu .pause-menu-play__skin,
+body .pause-menu .pause-menu-play__bg,
+body .pause-menu .pause-menu-button-top-line {
+  display: none !important;
+}
+
+body .pause-menu .pause-menu__body {
+  position: relative !important;
+  height: 83.7vh !important;
+  padding: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: flex-end !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body .pause-menu .pause-menu__version {
+  bottom: 0.4vh !important;
+  left: 0 !important;
+  color: #8C8C8C !important;
+  font-size: 1.4vh !important;
+}
+
+body .pause-menu .pause-menu__main {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  height: 11.4vh !important;
+  margin: 0 0 4.2vh 0 !important;
+  padding: 0 2.4vh !important;
+  background: rgba(4, 4, 4, 0.96) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 2.0vh 5.4vh rgba(0, 0, 0, 0.88) !important;
+  box-sizing: border-box !important;
+}
+
+body .pause-menu .pause-menu-play,
+body .pause-menu .pause-menu-play_start-menu {
+  flex: 0 0 auto !important;
+  width: 26vh !important;
+  height: 6.6vh !important;
+  padding: 0 2.8vh !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 999px !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 0.6vh 2.2vh rgba(254, 212, 43, 0.26) !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, transform 0.16s ease !important;
+}
+
+body .pause-menu .pause-menu-play:hover,
+body .pause-menu .pause-menu-play_start-menu:hover {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  box-shadow: 0 0 2.8vh rgba(254, 212, 43, 0.56), 0 0.6vh 1.8vh rgba(0, 0, 0, 0.60) !important;
+  transform: translateY(-0.15vh) !important;
+}
+
+body .pause-menu .pause-menu-play_pause {
+  width: 30vh !important;
+  height: 6.6vh !important;
+  padding: 0 2.8vh !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: center !important;
+  border-radius: 999px !important;
+  overflow: visible !important;
+  box-shadow: 0 0.6vh 2.2vh rgba(254, 212, 43, 0.26) !important;
+}
+
+body .pause-menu .pause-menu-play__header {
+  display: none !important;
+}
+
+body .pause-menu .pause-menu-play_pause .pause-menu-play__header {
+  display: flex !important;
+  position: absolute !important;
+  left: -2.4vh !important;
+  bottom: 100% !important;
+  margin: 0 0 3.8vh 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: 4.6vh !important;
+  padding: 0 1.8vh !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  background: rgba(5, 5, 5, 0.94) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 1.2vh 2.8vh rgba(0, 0, 0, 0.78) !important;
+  white-space: nowrap !important;
+  pointer-events: none !important;
+  box-sizing: border-box !important;
+}
+
+body .pause-menu .pause-menu-play__play,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play,
+body .pause-menu .pause-menu-play_pause:hover .pause-menu-play__play {
+  color: #0A0A0A !important;
+  text-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play__played,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__played {
+  color: #FFFFFF !important;
+  font-size: 1.65vh !important;
+  font-weight: 800 !important;
+  font-style: normal !important;
+  align-items: baseline !important;
+  margin-right: 1.8vh !important;
+  padding-right: 1.8vh !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.10) !important;
+  text-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play__played span,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__played span {
+  color: #9A9A9A !important;
+  font-size: 1.3vh !important;
+  font-weight: 600 !important;
+  margin-left: 0.55vh !important;
+}
+
+body .pause-menu .pause-menu-play__server,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__server {
+  color: #9A9A9A !important;
+  font-size: 1.3vh !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  letter-spacing: 0.06em !important;
+  align-items: center !important;
+}
+
+body .pause-menu .pause-menu-play__footer {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  width: 100% !important;
+}
+
+body .pause-menu .pause-menu-play__pause {
+  display: none !important;
+}
+
+body .pause-menu .pause-menu-play__play {
+  font-size: 2.3vh !important;
+  font-weight: 800 !important;
+  white-space: nowrap !important;
+}
+
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play,
+body .pause-menu .pause-menu-play_pause:hover .pause-menu-play__play {
+  font-size: 2.3vh !important;
+}
+
+body .pause-menu .pause-menu-play__play svg,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play svg {
+  height: 2.2vh !important;
+  width: 2.2vh !important;
+  margin-right: 0.7vh !important;
+}
+
+body .pause-menu .pause-menu-play__play svg path,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play svg path {
+  fill: #0A0A0A !important;
+}
+
+body .pause-menu .pause-menu-play__server-num svg {
+  display: none !important;
+}
+
+body .pause-menu .pause-menu-play__server-num,
+body .pause-menu .pause-menu-play:hover .pause-menu-play__server-num {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  min-width: 3.2vh !important;
+  width: auto !important;
+  height: 2.8vh !important;
+  padding: 0 0.9vh !important;
+  margin-left: 0.9vh !important;
+  background: #FED42B !important;
+  color: #0A0A0A !important;
+  border-radius: 4px !important;
+  font-size: 1.55vh !important;
+  font-weight: 800 !important;
+  font-style: normal !important;
+  line-height: 1 !important;
+  box-shadow: 0 0 1.2vh rgba(254, 212, 43, 0.28) !important;
+  box-sizing: border-box !important;
+}
+
+body .pause-menu .pause-menu-button {
+  flex: 0 0 auto !important;
+  height: 6.0vh !important;
+  margin: 0 0 0 1.4vh !important;
+  padding: 0 2.6vh !important;
+  border-radius: 999px !important;
+  background-color: #090909 !important;
+  background-image: none !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  white-space: nowrap !important;
+  font-size: 1.75vh !important;
+  color: #F0F0F0 !important;
+  box-shadow: none !important;
+  transition: background-color 0.18s ease, background-image 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, color 0.18s ease, transform 0.16s ease !important;
+}
+
+body .pause-menu .pause-menu-button:hover {
+  background: #1A170B !important;
+  border-color: rgba(254, 212, 43, 0.56) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 2.0vh rgba(254, 212, 43, 0.24), inset 0 0 1.2vh rgba(254, 212, 43, 0.16) !important;
+  transform: translateY(-0.15vh) !important;
+}
+
+body .pause-menu .pause-menu-button:hover svg {
+  opacity: 1 !important;
+}
+
+body .pause-menu .pause-menu-button:hover svg path {
+  fill: #FED42B !important;
+}
+
+body .pause-menu .pause-menu-button_danger {
+  background: #090909 !important;
+  border: 1px solid rgba(229, 72, 77, 0.30) !important;
+  color: #FF8A8E !important;
+}
+
+body .pause-menu .pause-menu-button_danger:hover {
+  background: #D4373D !important;
+  border-color: #FF6B70 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 2.2vh rgba(229, 72, 77, 0.48) !important;
+  transform: translateY(-0.15vh) !important;
+}
+
+body .pause-menu .pause-menu-button_danger:hover svg path {
+  fill: #FFFFFF !important;
+}
+
+body .pause-menu .pause-menu__news {
+  top: 2.0vh !important;
+  right: 0 !important;
+  bottom: auto !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-start !important;
+  width: auto !important;
+}
+
+body .pause-menu .pause-menu__news > div {
+  margin: 0 0 0 1.6vh !important;
+}
+
+body .pause-menu .pause-menu-news {
+  width: 23vh !important;
+  height: 23vh !important;
+  margin-top: 0 !important;
+  border-radius: 6px !important;
+  background: #080808 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  background-clip: padding-box !important;
+  overflow: hidden !important;
+  transition: border-color 0.2s ease, box-shadow 0.24s ease, transform 0.2s ease !important;
+}
+
+body .pause-menu .pause-menu-news:hover {
+  border-color: rgba(254, 212, 43, 0.46) !important;
+  box-shadow: 0 1.4vh 3.2vh rgba(0, 0, 0, 0.82), 0 0 2.0vh rgba(254, 212, 43, 0.18) !important;
+  transform: translateY(-0.35vh) !important;
+}
+
+body .pause-menu .pause-menu-news__footer {
+  flex: 0 0 4.4vh !important;
+  font-size: 1.4vh !important;
+  padding: 0 1.4vh !important;
+  background: #050505 !important;
+}
+
+/* ---------- 4. STALL (Top Header + Full-Width 6x5 Dark Catalog Shelf) ---------- */
+body .stall .stall__container {
+  position: relative !important;
+  flex-direction: column !important;
+  width: 128vh !important;
+  max-width: 94vw !important;
+  height: 86vh !important;
+  max-height: none !important;
+  border-radius: 6px !important;
+  background-color: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  background-clip: padding-box !important;
+  overflow: hidden !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head {
+  position: relative !important;
+  width: 100% !important;
+  height: 8.6vh !important;
+  min-height: 8.6vh !important;
+  flex: 0 0 8.6vh !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  padding: 0 6.8vh 0 2.4vh !important;
+  background: #020202 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-left: none !important;
+  border-right: none !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head-owner {
+  flex-direction: row !important;
+  align-items: center !important;
+  width: auto !important;
+  padding-right: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head-owner img {
+  width: 4.8vh !important;
+  margin: 0 1.6vh 0 0 !important;
+}
+
+body .stall .stall__head-owner .name {
+  font-size: 2.2vh !important;
+  line-height: 2.5vh !important;
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+}
+
+body .stall .stall__head-owner .text {
+  font-size: 1.3vh !important;
+  margin-top: 0.2vh !important;
+  color: #8C8C8C !important;
+}
+
+body .stall .stall__head-info {
+  width: auto !important;
+  border-radius: 999px !important;
+  background: #0D0D0D !important;
+  border: 1px solid rgba(254, 212, 43, 0.32) !important;
+  color: #FED42B !important;
+  font-weight: 800 !important;
+  text-align: center !important;
+  font-size: 1.32vh !important;
+  padding: 0.7vh 1.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__close {
+  position: absolute !important;
+  top: 50% !important;
+  right: 2.0vh !important;
+  transform: translateY(-50%) !important;
+  z-index: 20 !important;
+  border-radius: 999px !important;
+  background: #0E0E0E !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  opacity: 1 !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .stall .stall__close svg {
+  stroke: #E5E5E5 !important;
+  opacity: 1 !important;
+}
+
+body .stall .stall__close:hover {
+  border-color: rgba(254, 212, 43, 0.54) !important;
+  background: #1A170B !important;
+  box-shadow: 0 0 1.8vh rgba(254, 212, 43, 0.22) !important;
+}
+
+body .stall .stall__close:hover svg {
+  stroke: #FED42B !important;
+}
+
+body .stall .stall__content {
+  flex: 1 1 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 1.6vh 2.0vh !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods {
+  flex: 1 1 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+body .stall .stall__goods-container,
+body .stall .stall__goods-container.good {
+  height: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+body .stall .stall__goods-list.stall__goods-list_hidden {
+  display: none !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__row,
+body .stall .stall__goods-list .stall__goods-list__row:first-child,
+body .stall .stall__goods-list .stall__goods-list__row:last-child {
+  flex: 0 0 11.4vh !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: 11.4vh !important;
+  min-height: 11.4vh !important;
+  max-height: 11.4vh !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  margin: 0 0 0.8vh 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-bottom: none !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__row:last-child {
+  margin-bottom: 0 !important;
+}
+
+body .stall .stall__good {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+body .stall .stall__good .stall__back {
+  align-self: flex-start !important;
+  margin-bottom: 1.6vh !important;
+  background: #0B0B0B !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 999px !important;
+  padding: 0.7vh 1.6vh !important;
+  color: #F0F0F0 !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, color 0.18s ease !important;
+}
+
+body .stall .stall__good .stall__back:hover {
+  background: #1A170B !important;
+  border-color: rgba(254, 212, 43, 0.54) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 1.8vh rgba(254, 212, 43, 0.22) !important;
+}
+
+body .stall .stall__good .stall__goods-list__row,
+body .stall .stall__good .stall__goods-list__row:first-child,
+body .stall .stall__good .stall__goods-list__row:last-child {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  margin: 0 !important;
+  padding: 3.0vh !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col {
+  flex: 0 0 19.0% !important;
+  width: 19.0% !important;
+  min-width: 0 !important;
+  max-width: 19.0% !important;
+  height: 11.4vh !important;
+  margin: 0 1.2% 0 0 !important;
+  padding: 0.75vh 0.8vh 0.75vh !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  border-radius: 4px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:first-child {
+  margin-left: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:last-child {
+  margin-right: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:hover {
+  background: radial-gradient(100% 90% at 50% 0%, rgba(254, 212, 43, 0.16) 0%, #0D0D0D 75%) !important;
+  border-color: rgba(254, 212, 43, 0.48) !important;
+  box-shadow: 0 0.8vh 2.2vh rgba(254, 212, 43, 0.16), inset 0 1px 0 rgba(254, 212, 43, 0.36) !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .image {
+  height: 6.4vh !important;
+  width: 100% !important;
+  flex-shrink: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .image .good-image,
+body .stall .stall__goods-list .stall__goods-list__col .image .good-image-skin {
+  height: 6.2vh !important;
+  width: 6.2vh !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .price {
+  margin-top: 0.35vh !important;
+  height: 2.5vh !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  padding: 0 1.0vh !important;
+  font-size: 1.25vh !important;
+  white-space: nowrap !important;
+  border-radius: 999px !important;
+  background: #040404 !important;
+  border: 1px solid rgba(254, 212, 43, 0.28) !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .price .text {
+  color: #FED42B !important;
+  font-weight: 800 !important;
+  font-size: 1.25vh !important;
+  margin-top: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .price img {
+  height: 1.05vh !important;
+  margin-left: 0.45vh !important;
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.80 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:hover .price {
+  background: #FED42B !important;
+  border-color: #FED42B !important;
+  box-shadow: 0 0 1.4vh rgba(254, 212, 43, 0.38) !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:hover .price .text {
+  color: #0A0A0A !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:hover .price img {
+  filter: brightness(0) !important;
+  opacity: 0.90 !important;
+}
+
+body .stall .stall__good-data .data .price img {
+  height: 1.05vh !important;
+  margin-left: 0.45vh !important;
+  filter: brightness(0) !important;
+  opacity: 0.88 !important;
+}
+
+body .stall .stall__good-data .data .price {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 999px !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  padding: 0.35vh 1.3vh !important;
+  box-shadow: 0 0 1.4vh rgba(254, 212, 43, 0.24) !important;
+}
+
+body .stall .stall__good-data .data .price .text {
+  color: #0A0A0A !important;
+}
+
+body .stall .stall__good-container .stall__button {
+  border-radius: 999px !important;
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  box-shadow: 0 0.5vh 2.0vh rgba(254, 212, 43, 0.26) !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .stall .stall__good-container .stall__button:hover {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 2.8vh rgba(254, 212, 43, 0.54) !important;
+}
+
+body .stall .stall__good .stall__back img {
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.88 !important;
+  margin-right: 0.6vh !important;
+}
+
+body .stall .stall__good-data .data .faction-visible {
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  transform: none !important;
+  display: flex !important;
+  width: auto !important;
+  align-items: center !important;
+  align-self: flex-start !important;
+  margin-top: 0 !important;
+  margin-bottom: 1.0vh !important;
+  padding: 0.45vh 1.1vh !important;
+  border-radius: 4px !important;
+}
+
+/* ---------- 5. STALLMANAGE & STALLCARD (Obsidian 4-6px Studio Dashboard) ---------- */
+body .manage .manage__container {
+  width: 114vh !important;
+  max-width: 94vw !important;
+  height: 76vh !important;
+  min-height: 76vh !important;
+  max-height: 76vh !important;
+  border-radius: 6px !important;
+  background-color: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  overflow: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage__banner {
+  border-radius: 4px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-left: 2px solid #FED42B !important;
+  box-shadow: none !important;
+}
+
+body .manage .manage-row {
+  border-radius: 4px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  box-shadow: none !important;
+}
+
+body .manage .manage-cards .manage-card {
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-cards .manage-card:first-child {
+  margin-right: 1.2vh !important;
+}
+
+body .manage .manage-card.reverse {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-item {
+  border-radius: 4px !important;
+  background: #0B0B0B !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-shadow: none !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, color 0.18s ease !important;
+}
+
+body .manage .manage-item__text {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+body .manage .manage-item:hover {
+  background: linear-gradient(120deg, rgba(254, 212, 43, 0.16) 0%, rgba(16, 16, 16, 0.98) 100%) !important;
+  border-color: rgba(254, 212, 43, 0.45) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0.6vh 2.0vh rgba(254, 212, 43, 0.14), inset 0 1px 0 rgba(254, 212, 43, 0.30) !important;
+  transform: none !important;
+}
+
+body .manage .manage__modal {
+  border-radius: 6px !important;
+  background-color: #050505 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  background-clip: padding-box !important;
+}
+
+body .manage .manage__modal-item {
+  border-radius: 4px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+body .manage .manage__modal button {
+  border-radius: 999px !important;
+}
+
+body .st-card .st-card__container {
+  width: 58vh !important;
+  min-height: 22vh !important;
+  border-radius: 6px !important;
+  background-color: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .st-card .st-card__item {
+  border-radius: 4px !important;
+  background: #0A0A0A !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .st-card .st-card__item:hover {
+  background: linear-gradient(135deg, rgba(254, 212, 43, 0.22) 0%, #0E0E0E 100%) !important;
+  border-color: rgba(254, 212, 43, 0.55) !important;
+  box-shadow: 0 0.8vh 2.4vh rgba(254, 212, 43, 0.18), inset 0 1px 0 rgba(254, 212, 43, 0.36) !important;
+}
+
+body .st-card .st-card__item:hover .st-card__item-text {
+  color: #FFFFFF !important;
+}
+
+body .st-card .st-card__item:hover .st-card__item-image img {
+  opacity: 1 !important;
+}
+
+body .st-card .st-card__item-text {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* ---------- 6. TRADE (Split Obsidian 6px Exchange Deck) ---------- */
+body .trade {
+  width: 84vh !important;
+  max-width: 92vw !important;
+  border-radius: 6px !important;
+  background-color: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  padding: 2.8vh 3.0vh !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .trade::before {
+  content: "YELLOW BLACK | EXCHANGE" !important;
+  display: block !important;
+  color: #FED42B !important;
+  font-size: 1.1vh !important;
+  font-weight: 800 !important;
+  letter-spacing: 0.16em !important;
+  line-height: 1.5vh !important;
+  margin-bottom: 1.0vh !important;
+  border: none !important;
+}
+
+body .trade .trade__title {
+  border: none !important;
+  padding: 0 !important;
+  color: #FFFFFF !important;
+  font-size: 2.7vh !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+}
+
+body .trade .trade__card {
+  border-radius: 4px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  min-height: 30vh !important;
+  background-clip: padding-box !important;
+}
+
+body .trade .trade__card.you {
+  background: #0B0A05 !important;
+  border: 1px solid rgba(254, 212, 43, 0.36) !important;
+}
+
+body .trade .trade__card.you .trade__card-values .trade__card-text {
+  background: #0B0B0B !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  padding: 0.65vh 1.0vh !important;
+  color: #F0F0F0 !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease !important;
+}
+
+body .trade .trade__card.you .trade__card-values .trade__card-text:hover {
+  background: #181409 !important;
+  border-color: rgba(254, 212, 43, 0.50) !important;
+  color: #FFFFFF !important;
+}
+
+body .trade .trade__card.you .trade__card-button::after {
+  display: none !important;
+}
+
+body .trade .trade__card.you .trade__card-button {
+  background: #161308 !important;
+  border: 1px solid rgba(254, 212, 43, 0.55) !important;
+  border-radius: 999px !important;
+  color: #FED42B !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.2s ease !important;
+}
+
+body .trade .trade__card.you .trade__card-button:hover {
+  background: #FED42B !important;
+  border-color: #FED42B !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 1.8vh rgba(254, 212, 43, 0.36) !important;
+}
+
+body .trade .trade__card .trade__card-button.ready {
+  background: #165E3D !important;
+  border: 1px solid #289E68 !important;
+  color: #FFFFFF !important;
+}
+
+body .trade .trade__card .trade__card-button.no-ready {
+  background: #0C0C0C !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #9A9A9A !important;
+}
+
+body .trade .trade__card .trade__card-button.wait {
+  background: #161308 !important;
+  border: 1px solid rgba(254, 212, 43, 0.42) !important;
+  color: #FED42B !important;
+}
+
+body .trade .trade__attention {
+  border-radius: 6px !important;
+  background: #080808 !important;
+  border: 1px solid rgba(255, 255, 255, 0.07) !important;
+  border-left: 2px solid #FED42B !important;
+  color: #A0A0A0 !important;
+  background-clip: padding-box !important;
+}
+
+body .trade .trade__card-button,
+body .trade .trade__button,
+body .iface-centered > .modal .modal__button {
+  border-radius: 999px !important;
+}
+
+body .trade .trade__button {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  box-shadow: 0 0.4vh 1.8vh rgba(254, 212, 43, 0.26) !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.2s ease !important;
+}
+
+body .trade .trade__button:hover {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 2.4vh rgba(254, 212, 43, 0.52) !important;
+}
+
+body .iface-centered > .modal {
+  border-radius: 6px !important;
+  background-color: #050505 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  background-clip: padding-box !important;
+}
+
+body .iface-centered > .modal .modal__cards-container {
+  width: 42vh !important;
+  height: 31vh !important;
+  padding-top: 0.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .iface-centered > .modal .modal__cards-container::before {
+  display: none !important;
+}
+
+body .iface-centered > .modal .modal__card {
+  width: 48% !important;
+  height: 14.0vh !important;
+  margin: 0 4% 1.2vh 0 !important;
+  padding: 1.4vh 1.2vh !important;
+  border-radius: 6px !important;
+  background: #0A0A0A !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  box-sizing: border-box !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease !important;
+}
+
+body .iface-centered > .modal .modal__card:nth-child(3n) {
+  margin-right: 4% !important;
+}
+
+body .iface-centered > .modal .modal__card:nth-child(2n) {
+  margin-right: 0 !important;
+}
+
+body .iface-centered > .modal .modal__card:hover {
+  background: #14120B !important;
+  border-color: rgba(254, 212, 43, 0.50) !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+body .iface-centered > .modal .modal__card.selected {
+  background: #181409 !important;
+  border-color: #FED42B !important;
+}
+
+body .iface-centered > .modal .modal__card.selected .modal__card-data .title {
+  color: #FED42B !important;
+}
+
+/* ---------- 7. TRADEITEMS (6px Obsidian Decks + 4px Square Slots) ---------- */
+body .trade-items {
+  background: rgba(3, 3, 3, 0.84) !important;
+}
+
+body .trade-items .trade-items-main__content,
+body .trade-items .trade-items-action__modal {
+  border-radius: 6px !important;
+  background-color: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  background-clip: padding-box !important;
+}
+
+body .trade-items .trade-items__title {
+  border: none !important;
+  padding-left: 0 !important;
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+}
+
+body .trade-items .trade-items__subtitle {
+  font-style: normal !important;
+  color: #8C8C8C !important;
+}
+
+body .trade-items .trade-items-exchange__container {
+  border-radius: 6px !important;
+  background: #080808 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: 1.25vh !important;
+}
+
+body .trade-items .trade-items-exchange__subtitle {
+  color: #FFFFFF !important;
+  font-weight: 700 !important;
+}
+
+body .trade-items .trade-items-input {
+  border-radius: 6px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 2.2vw !important;
+  padding: 0 0.85vw !important;
+  box-sizing: border-box !important;
+  transition: border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .trade-items .trade-items-input_unfocused {
+  border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+body .trade-items .trade-items-input:focus-within {
+  border-color: rgba(254, 212, 43, 0.65) !important;
+  box-shadow: 0 0 1.4vh rgba(254, 212, 43, 0.16) !important;
+}
+
+body .trade-items .trade-items-exchange__input_target {
+  background: #050505 !important;
+  border-color: rgba(255, 255, 255, 0.06) !important;
+}
+
+body .trade-items .inventory-container__box {
+  border-radius: 4px !important;
+  background-color: #060606 !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+body .trade-items .inventory-container__slot {
+  border-radius: 4px !important;
+  background-color: #0E0E0E !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+body .trade-items .inventory-container__slot::before {
+  display: none !important;
+}
+
+body .trade-items .inventory-container__slot:hover {
+  background-color: #181409 !important;
+  border-color: rgba(254, 212, 43, 0.55) !important;
+  box-shadow: 0 0 1.2vh rgba(254, 212, 43, 0.16) !important;
+}
+
+body .trade-items .trade-items-status {
+  border-radius: 999px !important;
+  background: #0A0A0A !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  color: #A8A8A8 !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease !important;
+}
+
+body .trade-items .trade-items-status:hover {
+  background: #14120B !important;
+  border-color: rgba(254, 212, 43, 0.45) !important;
+  color: #FFFFFF !important;
+}
+
+body .trade-items .trade-items-status_active,
+body .trade-items .trade-items-status_active:hover {
+  background: #165E3D !important;
+  border-color: #289E68 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 1.4vh rgba(40, 158, 104, 0.24) !important;
+}
+
+body .trade-items .trade-items-main__stop {
+  border-radius: 999px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(229, 72, 77, 0.34) !important;
+  color: #FF8A8E !important;
+  filter: none !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, box-shadow 0.2s ease, color 0.16s ease !important;
+}
+
+body .trade-items .trade-items-main__stop:hover {
+  background: #D4373D !important;
+  border-color: #FF6B70 !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 2.0vh rgba(229, 72, 77, 0.42) !important;
+  filter: none !important;
+}
+
+body .trade-items .trade-items-main__action {
+  border-radius: 999px !important;
+  background: #0B0B0B !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #787878 !important;
+  filter: none !important;
+}
+
+body .trade-items .trade-items-main__action_active {
+  background: #FED42B !important;
+  border-color: #FED42B !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  box-shadow: 0 0.4vh 1.8vh rgba(254, 212, 43, 0.28) !important;
+  filter: none !important;
+}
+
+body .trade-items .trade-items-main__action_active:hover {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 2.6vh rgba(254, 212, 43, 0.54) !important;
+  filter: none !important;
+}
+
+body .trade-items .trade-items-main__action_green,
+body .trade-items .trade-items-main__stop_green {
+  background: #165E3D !important;
+  border-color: #289E68 !important;
+  color: #FFFFFF !important;
+  filter: none !important;
+}
+
+body .trade-items .inventory-item-value,
+body .trade-items .inventory-wear,
+body .inventory .inventory-item-value,
+body .inventory .inventory-wear {
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+}
+
+body .trade-items .inventory-item-value__label,
+body .trade-items .inventory-item-value__value,
+body .trade-items .inventory-wear__text,
+body .trade-items .inventory-wear__value {
+  font-style: normal !important;
+  text-shadow: none !important;
+}
+
+body .trade-items .inventory-item-value__label {
+  color: #8C8C8C !important;
+}
+
+body .trade-items .inventory-item-value__value {
+  color: #FFFFFF !important;
+}
+
+body .trade-items .inventory-input__label,
+body .inventory .inventory-input__label {
+  font-style: normal !important;
+  color: #9A9A9A !important;
+  text-shadow: none !important;
+  margin-bottom: 0.6vh !important;
+}
+
+body .trade-items .inventory-input input,
+body .inventory .inventory-input input {
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+  border-radius: 6px !important;
+  height: 4.2vh !important;
+  padding: 0 1.2vh !important;
+  color: #FFFFFF !important;
+  text-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body .trade-items .inventory-input input:focus,
+body .inventory .inventory-input input:focus {
+  border-color: rgba(254, 212, 43, 0.65) !important;
+  box-shadow: 0 0 1.4vh rgba(254, 212, 43, 0.16) !important;
+}
+
+body .trade-items .inventory-press-button,
+body .inventory .inventory-press-button {
+  background: #141108 !important;
+  border: 1px solid rgba(254, 212, 43, 0.55) !important;
+  border-radius: 999px !important;
+  height: 5.0vh !important;
+  color: #FED42B !important;
+  font-weight: 800 !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  transition: background-color 0.16s ease, border-color 0.16s ease, color 0.16s ease, box-shadow 0.2s ease !important;
+}
+
+body .trade-items .inventory-press-button::before,
+body .inventory .inventory-press-button::before {
+  display: none !important;
+}
+
+body .trade-items .inventory-press-button:hover,
+body .inventory .inventory-press-button:hover {
+  background: #1F1A0B !important;
+  border-color: #FED42B !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 1.8vh rgba(254, 212, 43, 0.24) !important;
+}
+
+body .trade-items .inventory-press-button__fill,
+body .inventory .inventory-press-button__fill {
+  background: rgba(254, 212, 43, 0.30) !important;
+}
+
+/* ---------- 8. AUCTION (Saturated Black Catalog Table) ---------- */
+body .auction .auction--container {
+  border-radius: 6px !important;
+  background-color: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  width: 128vh !important;
+  max-width: 94vw !important;
+  height: 66vh !important;
+  min-height: 66vh !important;
+  padding: 2.4vh 2.8vh 1.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-title {
+  border: none !important;
+  padding-left: 0 !important;
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+  letter-spacing: -0.02em !important;
+}
+
+body .auction .auction-panel {
+  flex-direction: column !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sidebar {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0.8vh 1.9vh !important;
+  margin: 0 0 1.4vh 0 !important;
+  border-radius: 999px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  align-self: flex-start !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sidebar__item {
+  margin-top: 0 !important;
+  margin-left: 2.2vh !important;
+}
+
+body .auction .auction-sidebar__item:first-child {
+  margin-left: 0 !important;
+}
+
+body .auction .auction-content {
+  flex: 1 1 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sort .tab-button {
+  border-radius: 999px !important;
+  background: #0A0A0A !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  padding: 0.6vh 1.5vh !important;
+  font-size: 1.24vh !important;
+  color: #D4D4D4 !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease, color 0.18s ease !important;
+}
+
+body .auction .auction-sort .tab-button:hover {
+  background: #1A170B !important;
+  border-color: rgba(254, 212, 43, 0.54) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 1.6vh rgba(254, 212, 43, 0.22) !important;
+}
+
+body .auction .auction-sort .tab-button.active {
+  background: #FED42B !important;
+  border-color: #FED42B !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 1.6vh rgba(254, 212, 43, 0.28) !important;
+}
+
+body .auction .auction-lots {
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  height: 46.5vh !important;
+  min-height: 46.5vh !important;
+  max-height: 46.5vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  margin-top: 1.4vh !important;
+  padding-right: 0.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card,
+body .auction .auction-lots__card:nth-child(2n) {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  height: auto !important;
+  margin: 0 0 0.9vh 0 !important;
+  padding: 1.05vh 2.0vh !important;
+  border-radius: 4px !important;
+  background: #070707 !important;
+  border: none !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-left: 2px solid transparent !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card:nth-child(2n) {
+  background: #0B0B0B !important;
+}
+
+body .auction .auction-lots__card:hover {
+  background: linear-gradient(90deg, rgba(254, 212, 43, 0.14) 0%, rgba(254, 212, 43, 0.03) 45%, #0F0F0F 100%) !important;
+  border-left: 2px solid #FED42B !important;
+  box-shadow: inset 0 1px 0 rgba(254, 212, 43, 0.22) !important;
+}
+
+body .auction .auction-lots__card--overlay {
+  border-radius: 4px !important;
+}
+
+body .auction .auction-lots__card .card-data--container {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-top {
+  flex: 0 0 50% !important;
+  width: 50% !important;
+  min-height: 6.0vh !important;
+  display: flex !important;
+  align-items: center !important;
+  padding-right: 2.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons,
+body .auction .auction-lots__card .card-top__timer {
+  right: 2.2vh !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:first-child,
+body .auction .auction-lots__card .card-top__buttons .button:nth-child(2) {
+  background: #141414 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  border-radius: 50% !important;
+  opacity: 1 !important;
+  transition: background 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:first-child:hover,
+body .auction .auction-lots__card .card-top__buttons .button:nth-child(2):hover {
+  background: #202020 !important;
+  border-color: rgba(254, 212, 43, 0.45) !important;
+  box-shadow: 0 0 1.4vh rgba(254, 212, 43, 0.18) !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:first-child svg,
+body .auction .auction-lots__card .card-top__buttons .button:first-child svg path,
+body .auction .auction-lots__card .card-top__buttons .button:nth-child(2) svg,
+body .auction .auction-lots__card .card-top__buttons .button:nth-child(2) svg path {
+  fill: #F5F5F5 !important;
+  stroke: #F5F5F5 !important;
+  opacity: 1 !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:first-child img,
+body .auction .auction-lots__card .card-top__buttons .button:nth-child(2) img {
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.92 !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:last-child {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 50% !important;
+  opacity: 1 !important;
+  box-shadow: 0 0 1.4vh rgba(254, 212, 43, 0.26) !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:last-child:hover {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  box-shadow: 0 0 2.4vh rgba(254, 212, 43, 0.56) !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:last-child svg,
+body .auction .auction-lots__card .card-top__buttons .button:last-child svg path {
+  fill: #0A0A0A !important;
+  stroke: #0A0A0A !important;
+  opacity: 1 !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons .button:last-child img {
+  filter: brightness(0) !important;
+  opacity: 0.92 !important;
+}
+
+body .auction .auction-lots__card .card-data {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin-top: 0 !important;
+  border-left: 1px solid rgba(255, 255, 255, 0.07) !important;
+  padding-left: 2.2vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-data__row {
+  border-top: none !important;
+}
+
+body .auction .auction-lots__card .card-data__row .auction-row {
+  margin-top: 0.55vh !important;
+  margin-bottom: 0 !important;
+  line-height: 2.05vh !important;
+}
+
+body .auction .auction-lots__card .card-data__row .auction-row:last-child {
+  margin-bottom: 0.45vh !important;
+}
+
+body .auction .auction-lot-timer,
+body .auction .auction-submit,
+body .auction .auction-create-lot .auction-button,
+body .auction.auction_with-hover .auction-create-lot .auction-button:hover {
+  border-radius: 999px !important;
+}
+
+body .auction .auction-modal,
+body .auction .auction-info,
+body .auction .auction-bet,
+body .auction .auction-create-lot {
+  border-radius: 6px !important;
+  background-color: #050505 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+  background-clip: padding-box !important;
+}
+
+body .auction .auction-create-lot .input-placeholder {
+  color: #9A9A9A !important;
+  opacity: 1 !important;
+}
+
+/* ---------- 9. EVERYDAY POLISH: INVENTORY, FUEL, TUNING, HUD, PHONE, SEARCH ---------- */
+body .inventory .inventory-main,
+body .inventory .inventory-extra__container {
+  position: relative !important;
+  z-index: 0 !important;
+  background: rgba(4, 4, 4, 0.94) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  padding: 1.35vw 1.45vw !important;
+  box-shadow: 0 2.0vh 5.4vh rgba(0, 0, 0, 0.86) !important;
+  box-sizing: border-box !important;
+}
+
+body .inventory .inventory__extra {
+  margin-bottom: 0 !important;
+}
+
+body .inventory .inventory-extra__content {
+  border-bottom: none !important;
+}
+
+body .inventory .inventory-main__before,
+body .inventory .inventory-main__after {
+  display: none !important;
+}
+
+body .inventory .inventory__title {
+  position: relative !important;
+  z-index: 2 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #FFFFFF !important;
+  font-weight: 800 !important;
+}
+
+body .inventory .inventory-player__skin {
+  z-index: 0 !important;
+  pointer-events: none !important;
+}
+
+body .inventory .inventory-player__subscription,
+body .inventory .inventory-player__data {
+  position: relative !important;
+  z-index: 2 !important;
+}
+
+body .inventory .inventory__subtitle {
+  color: #8C8C8C !important;
+  font-style: normal !important;
+}
+
+body .inventory .inventory-player {
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+body .inventory .inventory-player__id {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 4px !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+}
+
+body .inventory .inventory-container__box {
+  border-radius: 4px !important;
+  background-color: #070707 !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+}
+
+body .inventory .inventory-container__slot {
+  border-radius: 4px !important;
+  background-color: #0E0E0E !important;
+  border: 1px solid rgba(255, 255, 255, 0.12) !important;
+}
+
+body .inventory .inventory-container__slot::before {
+  display: none !important;
+}
+
+body .inventory .inventory-container__slot:hover {
+  background-color: #181409 !important;
+  border-color: rgba(254, 212, 43, 0.55) !important;
+  box-shadow: 0 0 1.2vh rgba(254, 212, 43, 0.16) !important;
+}
+
+body .inventory .inventory-capacity {
+  border-top: 1px solid rgba(255, 255, 255, 0.07) !important;
+}
+
+body .inventory .inventory-capacity__container {
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+}
+
+body .inventory .inventory-capacity__bar {
+  border-left: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+body .inventory .inventory-capacity__bar__fill {
+  border-radius: 999px !important;
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+}
+
+body .inventory .inventory-capacity__bar__fill::after {
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+}
+
+body .inventory .inventory-action__modal {
+  background: #040404 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+}
+
+body .inventory-container__info .inventory-container__info__container {
+  border-radius: 6px !important;
+  background-color: #050505 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: 0 2.0vh 5.4vh rgba(0, 0, 0, 0.88) !important;
+  background-clip: padding-box !important;
+}
+
+body .fuel .fuel__container {
+  border-radius: 6px !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .fuel .fuel-classification__column {
+  border-radius: 4px !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .fuel .fuel-classification__column.fuel-classification__column_active .fuel-classification__title,
+body .fuel .fuel-classification__column.fuel-classification__column_active .fuel-classification__number,
+body .fuel .fuel-classification__column.fuel-classification__column_active .fuel-classification__text {
+  color: #0A0A0A !important;
+}
+
+body .fuel .fuel-tank__fill--before,
+body .fuel .fuel-tank__fill--after {
+  display: none !important;
+}
+
+body .fuel .fuel-button {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  color: #0A0A0A !important;
+  border-radius: 999px !important;
+  font-weight: 800 !important;
+  margin-top: 3.4vh !important;
+  box-shadow: 0 0.5vh 2.0vh rgba(254, 212, 43, 0.26) !important;
+  transition: background-color 0.18s ease, border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .fuel .fuel-button:hover {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  color: #0A0A0A !important;
+  box-shadow: 0 0 2.8vh rgba(254, 212, 43, 0.54) !important;
+}
+
+body .tuning-menu .tuning-menu-categories-item,
+body .tuning-menu .classes-list-item,
+body .tuning-menu .tuning-menu-buy__item {
+  border-radius: 6px !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+}
+
+body .tuning-menu .tuning-menu-buy__button {
+  border-radius: 999px !important;
+}
+
+body .tuning-menu .controls-button--text,
+body .tuning-menu .controls-button .controls-button--text {
+  color: #F5F5F5 !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map {
+  border-radius: 6px !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .hud-radmir-info .info-block__value {
+  border-radius: 4px !important;
+  padding: 0.15vh 0.7vh !important;
+}
+
+body .hud-player-info-muted {
+  background: rgba(5, 5, 5, 0.94) !important;
+  color: #FF7B80 !important;
+  border: 1px solid rgba(229, 72, 77, 0.55) !important;
+  border-radius: 999px !important;
+  padding: 0.15vh 0.75vh !important;
+}
+
+body .phone-main-screen__app {
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .clothing-shop .search__box-input,
+body .shop .search__box-input,
+body .main-menu .input-field.left-icon input,
+body .realtor .realtor-filters-header__search input {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+/* ---------- 10. SERVER DIALOGS (WINDOWLIST ACTIVE TRACK STYLE) ---------- */
+body .dialog-surface.dialog.window {
+  background: rgba(4, 4, 4, 0.97) !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.90) !important;
+}
+
+body .dialog-surface.dialog.window .input-field {
+  border-radius: 6px !important;
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  box-shadow: none !important;
+  transition: border-color 0.18s ease, box-shadow 0.22s ease !important;
+}
+
+body .dialog-surface.dialog.window .input-field.focused,
+body .dialog-surface.dialog.window .input-field.hoverable:hover.focused {
+  border-color: rgba(254, 212, 43, 0.65) !important;
+  box-shadow: 0 0 1.6vh rgba(254, 212, 43, 0.16) !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item {
+  background: #080808 !important;
+  border: 1px solid rgba(255, 255, 255, 0.06) !important;
+  border-left: 3px solid transparent !important;
+  border-radius: 6px !important;
+  margin-bottom: 0.65vh !important;
+  padding: 0 2.6vh 0 1.2vh !important;
+  background-clip: padding-box !important;
+  overflow: hidden !important;
+  color: #D8D8D8 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+  transition: background-color 0.16s ease, background-image 0.16s ease, border-color 0.16s ease, box-shadow 0.2s ease, color 0.16s ease !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item:hover {
+  background-color: #101010 !important;
+  background-image: linear-gradient(90deg, rgba(254, 212, 43, 0.10) 0%, rgba(255, 255, 255, 0.03) 60%, #101010 100%) !important;
+  border-color: rgba(254, 212, 43, 0.30) !important;
+  border-left: 3px solid rgba(254, 212, 43, 0.55) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0.3vh 1.4vh rgba(254, 212, 43, 0.10) !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item_selected,
+body .dialog-surface.dialog.window .window-table__item_selected:hover {
+  background-color: #121008 !important;
+  background-image: linear-gradient(90deg, rgba(254, 212, 43, 0.22) 0%, rgba(254, 212, 43, 0.07) 48%, rgba(16, 15, 10, 0.96) 100%) !important;
+  border: 1px solid rgba(254, 212, 43, 0.44) !important;
+  border-left: 3px solid #FED42B !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  overflow: hidden !important;
+  box-shadow: 0 0.5vh 2.0vh rgba(254, 212, 43, 0.16), inset 0 1px 0 rgba(254, 212, 43, 0.32) !important;
+  color: #FED42B !important;
+  font-weight: 700 !important;
+  text-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item_selected::after {
+  display: block !important;
+  content: "" !important;
+  position: absolute !important;
+  right: 1.15vh !important;
+  left: auto !important;
+  top: 50% !important;
+  bottom: auto !important;
+  transform: translateY(-50%) !important;
+  width: 0.68vh !important;
+  height: 0.68vh !important;
+  border-radius: 999px !important;
+  background-color: #FED42B !important;
+  background-image: none !important;
+  box-shadow: 0 0 1.0vh rgba(254, 212, 43, 0.85) !important;
+  pointer-events: none !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item_selected .window-table__col,
+body .dialog-surface.dialog.window .window-table__item_selected .window-table__col p {
+  color: #FFFFFF !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item_selected .window-table__col:first-child,
+body .dialog-surface.dialog.window .window-table__item_selected .window-table__col:first-child p {
+  color: #FED42B !important;
+  font-weight: 700 !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions {
+  margin-top: 1.6vh !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_yellow .main-button__component {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 999px !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  box-shadow: 0 0.4vh 1.8vh rgba(254, 212, 43, 0.26) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_yellow:hover .main-button__component {
+  background: #FFE36E !important;
+  border-color: #FFE36E !important;
+  box-shadow: 0 0 2.4vh rgba(254, 212, 43, 0.52) !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent .main-button__component,
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent_default .main-button__component {
+  background: #090909 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 999px !important;
+  color: #F0F0F0 !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent:hover .main-button__component,
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent_default:hover .main-button__component {
+  background: #1A170B !important;
+  border-color: rgba(254, 212, 43, 0.56) !important;
+  color: #FFFFFF !important;
+  box-shadow: 0 0 1.8vh rgba(254, 212, 43, 0.22), inset 0 0 1.0vh rgba(254, 212, 43, 0.14) !important;
+}
+
+/* ---------- 11. REALTOR (Full OLED-Black Studio Redesign) ---------- */
+body .realtor-container .realtor {
+  background: #060606 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  overflow: hidden !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.88) !important;
+  color: #F5F5F5 !important;
+}
+
+body .realtor-container .realtor__modal-overlay {
+  background: rgba(0, 0, 0, 0.72) !important;
+}
+
+body .realtor-container .realtor-header {
+  background: #0B0B0B !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  padding: 0 1.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .realtor-container .realtor-header__dot {
+  background: rgba(255, 255, 255, 0.24) !important;
+}
+
+body .realtor-container .realtor-header__logo {
+  color: #FFFFFF !important;
+  padding: 0.2vh 1.0vh !important;
+}
+
+body .realtor-container .realtor-sidebar {
+  background: #090909 !important;
+  border-right: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-sidebar__logo svg path[fill="#0C0A06"],
+body .realtor-container .realtor-sidebar__logo svg path[fill="#0c0a06"] {
+  fill: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-sidebar__logo svg path[fill="#FF6D00"],
+body .realtor-container .realtor-sidebar__logo svg path[fill="#ff6d00"] {
+  fill: #FED42B !important;
+}
+
+body .realtor-container .realtor-sidebar__bottom-buttons {
+  box-sizing: border-box !important;
+}
+
+body .realtor-container .progress-timer-view__time {
+  color: #FED42B !important;
+}
+
+body .realtor-container .realtor-sidebar__logo,
+body .realtor-container .realtor-sidebar__logo-text,
+body .realtor-container .realtor-sidebar__title {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-sidebar__buttons-separator-line {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+body .realtor-container .realtor-sidebar__bottom-buttons .rl-button__icon path {
+  fill: #FED42B !important;
+}
+
+body .realtor-container .rl-button {
+  background: #101010 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  color: #E5E5E5 !important;
+  background-clip: padding-box !important;
+}
+
+body .realtor-container .rl-button:hover {
+  background: #181818 !important;
+  border-color: rgba(255, 255, 255, 0.18) !important;
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .rl-button_selected,
+body .realtor-container .rl-button_selected:hover {
+  background: rgba(254, 212, 43, 0.14) !important;
+  border-color: #FED42B !important;
+  color: #FED42B !important;
+}
+
+body .realtor-container .rl-button__icon {
+  color: inherit !important;
+}
+
+body .realtor-container .realtor-analytics-chart__pie-container,
+body .realtor-container .realtor-analytics-chart__pie-decor-circle {
+  border-color: rgba(255, 255, 255, 0.10) !important;
+}
+
+body .realtor-container .realtor-analytics-chart__percents-item,
+body .realtor-container .realtor-analytics-chart__percents-item-icon {
+  color: #F5F5F5 !important;
+}
+
+body .realtor-container .realtor-analytics-chart__percents-item-icon {
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.9 !important;
+}
+
+body .realtor-container .realtor-analytics-chart__percents-item-text {
+  color: #F5F5F5 !important;
+}
+
+body .realtor-container .realtor-analytics-chart__percents-item-subtitle {
+  color: #A8A8A8 !important;
+}
+
+body .realtor-container .realtor-analytics-card {
+  background: #0C0C0C !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+}
+
+body .realtor-container .realtor-analytics-card__head {
+  border-bottom-color: rgba(255, 255, 255, 0.08) !important;
+}
+
+body .realtor-container .realtor-analytics-card__title,
+body .realtor-container .realtor-analytics-card__hint {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-analytics-card__count span {
+  color: #9A9A9A !important;
+}
+
+body .realtor-container .realtor-analytics-card__bar-line {
+  background: #1C1C1C !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-entrances .realtor-analytics-card__count,
+body .realtor-container .realtor-analytics-card_category-houses .realtor-analytics-card__count {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-entrances .realtor-analytics-card__bar-line_active,
+body .realtor-container .realtor-analytics-card_category-houses .realtor-analytics-card__bar-line_active {
+  background-color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-garages .realtor-analytics-card__count,
+body .realtor-container .realtor-analytics-card_category-garages .realtor-analytics-card__hint {
+  color: #D4D4D4 !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-garages .realtor-analytics-card__bar-line_active {
+  background-color: #D4D4D4 !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-business .realtor-analytics-card__count,
+body .realtor-container .realtor-analytics-card_category-business .realtor-analytics-card__hint {
+  color: #FED42B !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-business .realtor-analytics-card__bar-line_active {
+  background-color: #FED42B !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-stalls .realtor-analytics-card__count,
+body .realtor-container .realtor-analytics-card_category-stalls .realtor-analytics-card__hint {
+  color: #F59E0B !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-stalls .realtor-analytics-card__bar-line_active {
+  background-color: #F59E0B !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-gardens .realtor-analytics-card__count,
+body .realtor-container .realtor-analytics-card_category-gardens .realtor-analytics-card__hint {
+  color: #30B36B !important;
+}
+
+body .realtor-container .realtor-analytics-card_category-gardens .realtor-analytics-card__bar-line_active {
+  background-color: #30B36B !important;
+}
+
+body .realtor-container .realtor-filters .realtor-filters-header__search {
+  background: #0D0D0D !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  color: #A8A8A8 !important;
+}
+
+body .realtor-container .realtor-filters .realtor-filters-header__search input {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-filters .realtor-filters-header__search .search-icon {
+  color: #9A9A9A !important;
+}
+
+body .realtor-container .realtor-filters-categories__close-timer-text {
+  color: #C4C4C4 !important;
+}
+
+body .realtor-container .realtor-sort-button {
+  background: #101010 !important;
+  border-color: rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  color: #E5E5E5 !important;
+}
+
+body .realtor-container .realtor-sort-button:hover {
+  background: #181818 !important;
+  border-color: rgba(255, 255, 255, 0.20) !important;
+}
+
+body .realtor-container .realtor-sort-button_1,
+body .realtor-container .realtor-sort-button_2 {
+  background: rgba(254, 212, 43, 0.14) !important;
+  border-color: #FED42B !important;
+  color: #FED42B !important;
+}
+
+body .realtor-container .realtor-sort-button_1 .realtor-sort-button__arrow_top,
+body .realtor-container .realtor-sort-button_2 .realtor-sort-button__arrow_bottom {
+  fill: #FED42B !important;
+}
+
+body .realtor-container .realtor-card {
+  background: #0C0C0C !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  color: #A8A8A8 !important;
+  background-clip: padding-box !important;
+}
+
+body .realtor-container .realtor-card:hover {
+  background: #141414 !important;
+  border-color: rgba(254, 212, 43, 0.45) !important;
+}
+
+body .realtor-container .realtor-card__price span {
+  color: #FED42B !important;
+}
+
+body .realtor-container .realtor-card__edit-tag {
+  background: #141414 !important;
+  border: 1px solid rgba(255, 255, 255, 0.14) !important;
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-card-tag {
+  color: #0A0A0A !important;
+}
+
+body .realtor-container .realtor-card-tag_gos {
+  background: #30B36B !important;
+}
+
+body .realtor-container .realtor-card-tag_auc {
+  background: #FED42B !important;
+}
+
+body .realtor-container .realtor-empty {
+  color: #C4C4C4 !important;
+}
+
+body .realtor-container .realtor-sqaure-button {
+  background: #141414 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  color: #E5E5E5 !important;
+}
+
+body .realtor-container .realtor-sqaure-button:hover {
+  background: #F04438 !important;
+  border-color: #F04438 !important;
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-sqaure-button.hover-green:hover {
+  background: #30B36B !important;
+  border-color: #30B36B !important;
+  color: #0A0A0A !important;
+}
+
+body .realtor-container .rl-lg-button {
+  border-radius: 999px !important;
+  background-clip: padding-box !important;
+}
+
+body .realtor-container .rl-lg-button_orange,
+body .realtor-container .rl-lg-button_orange:hover {
+  background: #FED42B !important;
+  border-color: #FED42B !important;
+  color: #0A0A0A !important;
+}
+
+body .realtor-container .rl-lg-button_orange .rl-lg-button__text {
+  color: #0A0A0A !important;
+  font-style: normal !important;
+}
+
+body .realtor-container .rl-lg-button_white {
+  background: #141414 !important;
+  border-color: rgba(255, 255, 255, 0.14) !important;
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .rl-lg-button_white .rl-lg-button__text {
+  color: #FFFFFF !important;
+  font-style: normal !important;
+}
+
+body .realtor-container .rl-lg-button_red {
+  background: #F04438 !important;
+  border-color: #F04438 !important;
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-details-popup,
+body .realtor-container .realtor-create-ad-modal,
+body .realtor-container .realtor-remove-ad,
+body .realtor-container .realtor-improvements-modal,
+body .realtor-container .realtor-unoccupied-property-modal,
+body .realtor-container .realtor-map,
+body .realtor-container .realtor-map__details {
+  background: #0A0A0A !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  color: #F5F5F5 !important;
+  background-clip: padding-box !important;
+}
+
+body .realtor-container .realtor-details-popup__title,
+body .realtor-container .realtor-details-popup__price span,
+body .realtor-container .realtor-new-ad__title,
+body .realtor-container .realtor-create-ad-modal__label,
+body .realtor-container .realtor-create-ad-modal__card__price span,
+body .realtor-container .realtor-create-ad-modal__price__price,
+body .realtor-container .realtor-improvements-modal__title,
+body .realtor-container .realtor-unoccupied-property-modal__price__price,
+body .realtor-container .realtor-map__details-price span {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-details-popup__price,
+body .realtor-container .realtor-details-popup__gos-price,
+body .realtor-container .realtor-create-ad-modal__card__price,
+body .realtor-container .realtor-create-ad-modal__card__desc,
+body .realtor-container .realtor-create-ad-modal__label_readonly,
+body .realtor-container .realtor-create-ad-modal__price__desc,
+body .realtor-container .realtor-remove-ad__desc,
+body .realtor-container .realtor-improvements-modal__title span,
+body .realtor-container .realtor-unoccupied-property-modal__desc,
+body .realtor-container .realtor-unoccupied-property-modal__price__desc,
+body .realtor-container .realtor-map__details-price,
+body .realtor-container .realtor-map__details-title {
+  color: #A8A8A8 !important;
+}
+
+body .realtor-container .realtor-details-popup__category,
+body .realtor-container .realtor-details-popup__adress,
+body .realtor-container .realtor-create-ad-modal__input,
+body .realtor-container .realtor-create-ad-modal__price,
+body .realtor-container .realtor-unoccupied-property-modal__price {
+  background: #121212 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #E5E5E5 !important;
+}
+
+body .realtor-container .realtor-create-ad-modal__input input {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-details-popup__line,
+body .realtor-container .realtor-create-ad-modal__line {
+  background: rgba(255, 255, 255, 0.08) !important;
+}
+
+body .realtor-container .realtor-improvement {
+  background: #121212 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #F5F5F5 !important;
+}
+
+body .realtor-container .realtor-improvement__header {
+  color: #FFFFFF !important;
+}
+
+body .realtor-container .realtor-improvement__status {
+  color: #A8A8A8 !important;
+}
+
+body .realtor-container .realtor-improvement_bought {
+  background: rgba(48, 179, 107, 0.14) !important;
+  border-color: rgba(48, 179, 107, 0.45) !important;
+}
+
+body .realtor-container .realtor-improvement_bought .realtor-improvement__icon,
+body .realtor-container .realtor-improvement_bought .realtor-improvement__status {
+  color: #30B36B !important;
+}
+
+body .realtor-container .realtor-unoccupied-property-modal__header {
+  background: #FED42B !important;
+  color: #0A0A0A !important;
+}
+
+body .realtor-container .realtor-remove-ad__header {
+  background: #F04438 !important;
+}
+
+body .realtor-container .realtor-slider .dot_active {
+  background-color: #FED42B !important;
+}
+
+body .realtor-container .realtor-analytics-card__icon {
+  filter: brightness(0) invert(1) !important;
+  opacity: 0.9 !important;
+}
+
+/* ---------- 12. CLOTHINGSHOP (.shop — OLED-Black Studio + Micro-Text Fix) ---------- */
+body .shop {
+  width: 620px !important;
+  box-sizing: border-box !important;
+  background: #050505 !important;
+  border: 1px solid rgba(255, 255, 255, 0.10) !important;
+  border-radius: 6px !important;
+  background-clip: padding-box !important;
+  overflow-x: hidden !important;
+  box-shadow: 0 2.4vh 6.4vh rgba(0, 0, 0, 0.88) !important;
+}
+
+body .shop .shop-content {
+  padding: 0 40px !important;
+  box-sizing: border-box !important;
+}
+
+body .shop .search {
+  width: 390px !important;
+}
+
+body .shop .shop-content .title1 {
+  color: #FFFFFF !important;
+}
+
+body .shop .shop-top .params button.cart {
+  background: #FED42B !important;
+  border: 1px solid #FED42B !important;
+  border-radius: 999px !important;
+  color: #0A0A0A !important;
+  font-weight: 800 !important;
+  background-clip: padding-box !important;
+}
+
+body .shop .shop-top .params button.cart img {
+  filter: brightness(0) !important;
+}
+
+body .shop .shop-top .params button.back {
+  color: #FED42B !important;
+}
+
+body .shop .rows .row .items {
+  width: auto !important;
+  margin-left: -12px !important;
+}
+
+body .shop .rows .row .items .item {
+  width: 168px !important;
+  background: #0C0C0C !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 4px !important;
+  background-clip: padding-box !important;
+  margin-left: 12px !important;
+  margin-top: 12px !important;
+  padding: 0 10px 10px !important;
+  height: auto !important;
+  min-height: 146px !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body .shop .rows .row .items .item .item-data {
+  width: 100% !important;
+  height: auto !important;
+  box-sizing: border-box !important;
+  padding: 0 2px 4px !important;
+}
+
+body .shop .rows .row .items .item:hover,
+body .shop .rows .row .items .item.selected {
+  background: #17150B !important;
+  border-color: rgba(254, 212, 43, 0.55) !important;
+}
+
+body .shop .price,
+body .shop .rows .row .items .item:hover .price,
+body .shop .rows .row .items .item.selected .price {
+  color: #FED42B !important;
+  font-size: 1.28vh !important;
+  line-height: 1.7vh !important;
+  display: flex !important;
+  align-items: baseline !important;
+  white-space: nowrap !important;
+}
+
+body .shop .price span,
+body .shop .rows .row .items .item:hover .price span,
+body .shop .rows .row .items .item.selected .price span {
+  position: static !important;
+  color: #FED42B !important;
+  font-size: 1.15vh !important;
+  line-height: 1.5vh !important;
+  margin-left: 0.3vh !important;
+}
+
+body .shop .desc,
+body .shop .rows .row .items .item:hover .desc,
+body .shop .rows .row .items .item.selected .desc {
+  color: #B8B8B8 !important;
+  font-size: 1.15vh !important;
+  line-height: 1.5vh !important;
+  white-space: nowrap !important;
+  overflow: hidden !important;
+  text-overflow: ellipsis !important;
+}
+
+/* ---------- 13. MAINMENU (.main-menu — Solid OLED Studio Backdrop & Tabs) ---------- */
+body .main-menu {
+  background: #040404 !important;
+  background-image: none !important;
+}
+
+body .main-menu .main-menu-header {
+  background: #080808 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+}
+
+body .main-menu .main-menu-header__tab {
+  background: #0F0F0F !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 6px !important;
+  color: #A8A8A8 !important;
+  background-clip: padding-box !important;
+  padding: 0 1.4vh !important;
+  height: 4.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .main-menu .main-menu-header .hover-wrapper.hover-wrapper_hoverable {
+  padding: 0 0.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .main-menu .main-menu-header__tab_active {
+  background: rgba(254, 212, 43, 0.14) !important;
+  border-color: rgba(254, 212, 43, 0.45) !important;
+  color: #FFFFFF !important;
+}
+
+body .main-menu .main-menu-selected-tab-line {
+  background: #FED42B !important;
+  box-shadow: 0 -0.3vh 1.6vh rgba(254, 212, 43, 0.45) !important;
+}
+
+/* ---------- 14. BUSINESS, APPARTAMENT & INFOCARD SPACING POLISH ---------- */
+body .business .business-status {
+  margin-top: 0.8vh !important;
+  margin-bottom: 3.6vh !important;
+}
+
+body .business .business-content .business-data + .business-data {
+  margin-top: 1.2vh !important;
+}
+
+body .info-card .info-card__head-data .status {
+  margin-top: 0.9vh !important;
+}
+
+body .info-card .info-card__data-row .text {
+  margin-top: 0.25vh !important;
+  color: #9A9A9A !important;
+}
+
+body .info-card .params .info-card__data-row {
+  margin-top: 1.5vh !important;
+}

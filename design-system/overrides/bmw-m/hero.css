@@ -1,0 +1,958 @@
+/* ==========================================================================
+   BMW M PERFORMANCE — Entry-Group Hero Architecture
+   Layout: iDrive Full-Height Left Cockpit Sidebar (right 62%+ open car stage)
+   Compatible with Coherent Gameface (no gap/grid/order/clamp/margin:auto)
+   ========================================================================== */
+
+/* ---------- 1. AUTHORIZATION & REGISTRATION (Left Cockpit Sidebar) ---------- */
+body .authorization.iface-container {
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  background-color: #070A10 !important;
+  background-image:
+    linear-gradient(90deg, rgba(7, 10, 16, 0.90) 0%, rgba(7, 10, 16, 0.45) 38%, rgba(7, 10, 16, 0.08) 64%, rgba(7, 10, 16, 0.18) 100%),
+    url("assets/cars/m5-cs-auth.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, right center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .authorization .login,
+body .authorization .registration {
+  padding: 0 !important;
+  align-items: flex-start !important;
+  justify-content: flex-start !important;
+  height: 100vh !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .login-auth,
+body .authorization .login-code,
+body .authorization .registration .registration__container {
+  width: 36vw !important;
+  min-width: 52vh !important;
+  max-width: 68vh !important;
+  height: 100vh !important;
+  box-sizing: border-box !important;
+  margin: 0 !important;
+  padding: 5.5vh 4.6vh !important;
+  background: rgba(9, 13, 21, 0.94) !important;
+  border: none !important;
+  border-top: 3px solid #1C69D4 !important;
+  border-right: 1px solid rgba(0, 168, 255, 0.34) !important;
+  border-radius: 0 !important;
+  box-shadow: 2vh 0 5.5vh rgba(4, 6, 12, 0.72) !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+}
+
+body .authorization .login-auth::before,
+body .authorization .login-code::before,
+body .authorization .registration .registration__container::before {
+  content: "BMW M PERFORMANCE | IDRIVE" !important;
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  display: block !important;
+  background: transparent !important;
+  border: none !important;
+  border-left: 3px solid #00A8FF !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 0 0 1.2vh !important;
+  margin: 0 0 2.2vh 0 !important;
+  color: #7DD3FC !important;
+  font-size: 1.18vh !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  letter-spacing: 0.18em !important;
+  line-height: 1.6vh !important;
+}
+
+body .authorization .login-head {
+  margin-bottom: 2.6vh !important;
+  padding-bottom: 1.6vh !important;
+  border-bottom: 1px solid rgba(0, 168, 255, 0.22) !important;
+}
+
+body .authorization .login-head__title,
+body .authorization .login-head__username {
+  text-shadow: none !important;
+}
+
+body .authorization .login-head__title .login-head-icon,
+body .authorization .login-head__username .login-head-icon {
+  background: rgba(28, 105, 212, 0.18) !important;
+  border: 1px solid rgba(0, 168, 255, 0.55) !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+body .authorization .registration .registration__wrapper {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .registration-form,
+body .authorization .registration-bonuses,
+body .authorization .registration-promocode {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body .authorization .registration .registration__title {
+  font-size: 3.0vh !important;
+  line-height: 3.8vh !important;
+  margin-bottom: 1.8vh !important;
+  text-shadow: none !important;
+}
+
+body .authorization .registration .registration__title-icon {
+  background: rgba(28, 105, 212, 0.18) !important;
+  border: 1px solid rgba(0, 168, 255, 0.55) !important;
+  border-radius: 6px !important;
+}
+
+body .authorization .registration .registration-pagination {
+  position: static !important;
+  left: auto !important;
+  bottom: auto !important;
+  margin-top: 2.8vh !important;
+}
+
+body .authorization .authorization-field .authorization-field__box {
+  background: #0B0F17 !important;
+  border: 1px solid #242E3D !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+body .authorization .authorization-field .authorization-field__box:hover {
+  border-color: rgba(0, 168, 255, 0.65) !important;
+}
+
+body .authorization .authorization-field .authorization-field__box:focus-within {
+  background: #101622 !important;
+  border-color: #00A8FF !important;
+  box-shadow: none !important;
+}
+
+body .authorization .authorization-field .authorization-field__box_error {
+  border-color: #EF4444 !important;
+  background: rgba(226, 39, 24, 0.14) !important;
+}
+
+body .authorization .login-form__button {
+  background: #131A26 !important;
+  border: 1px solid #242E3D !important;
+  border-radius: 6px !important;
+  color: #94A3B8 !important;
+  box-shadow: none !important;
+}
+
+body .authorization .login-form__button:hover {
+  background: #182233 !important;
+  border-color: #00A8FF !important;
+  color: #F4F7FC !important;
+}
+
+body .authorization .login-form__button_active,
+body .authorization .registration-form__button_active .registration-form__button-background,
+body .authorization .registration-bonuses__button-background,
+body .authorization .registration-promocode__button-background {
+  background: #1C69D4 !important;
+  border: 1px solid #38BDF8 !important;
+  color: #F4F7FC !important;
+  border-radius: 6px !important;
+  box-shadow: none !important;
+}
+
+body .authorization .login-form__button_active:hover,
+body .authorization .registration-form__button_active:hover .registration-form__button-background,
+body .authorization .registration-bonuses__button:hover .registration-bonuses__button-background,
+body .authorization .registration-promocode__button:hover .registration-promocode__button-background {
+  background: #2575E8 !important;
+  border-color: #F4F7FC !important;
+  box-shadow: none !important;
+}
+
+/* ---------- 2. SELECTSPAWN (Left Cockpit Sidebar 2-Column WASD Grid) ---------- */
+body .select-spawn {
+  background-color: #070A10 !important;
+  background-image:
+    linear-gradient(90deg, rgba(7, 10, 16, 0.94) 0%, rgba(7, 10, 16, 0.84) 48%, rgba(7, 10, 16, 0.12) 64%, rgba(7, 10, 16, 0.18) 100%),
+    url("assets/cars/m3-g80-spawn.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, right center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .select-spawn .select-spawn__inner {
+  width: 52vw !important;
+  min-width: 72vh !important;
+  max-width: 98vh !important;
+  height: 100vh !important;
+  box-sizing: border-box !important;
+  padding: 0 2.8vh !important;
+  background: rgba(9, 13, 21, 0.90) !important;
+  border-right: 1px solid rgba(0, 168, 255, 0.28) !important;
+  border-top: 3px solid #1C69D4 !important;
+}
+
+body .select-spawn .select-spawn__esc {
+  left: 2.8vh !important;
+  top: 3.8vh !important;
+}
+
+body .select-spawn .select-spawn__controls {
+  left: 2.8vh !important;
+  bottom: 3.8vh !important;
+}
+
+body .select-spawn .select-spawn__info {
+  margin-top: 8.2vh !important;
+}
+
+body .select-spawn .select-spawn__title {
+  font-size: 3.6vh !important;
+  line-height: 4.2vh !important;
+  padding: 0 !important;
+  margin: 0.2vh 0 1.4vh 0 !important;
+}
+
+body .select-spawn .select-spawn__items {
+  max-height: 70vh !important;
+  width: 100% !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-right: 0.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__group {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  margin-right: 0 !important;
+  padding-bottom: 0.8vh !important;
+  margin-bottom: 0.9vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item {
+  flex: 0 0 48.6% !important;
+  width: 48.6% !important;
+  min-width: 0 !important;
+  max-width: 48.6% !important;
+  height: auto !important;
+  min-height: 8.4vh !important;
+  margin: 0 2.2% 0.9vh 0 !important;
+  padding: 1.0vh 1.4vh !important;
+  border-radius: 6px !important;
+  border: 1px solid #242E3D !important;
+  border-left: 3px solid #242E3D !important;
+  background: rgba(16, 22, 34, 0.86) !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item:nth-child(2n) {
+  margin-right: 0 !important;
+}
+
+body .select-spawn .select-spawn__item:hover,
+body .select-spawn .select-spawn__item_active {
+  background: rgba(28, 105, 212, 0.22) !important;
+  border: 1px solid #00A8FF !important;
+  border-left: 3px solid #00A8FF !important;
+  box-shadow: none !important;
+}
+
+body .select-spawn .select-spawn__item-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding-right: 1.2vh !important;
+}
+
+body .select-spawn .select-spawn__item-type {
+  font-size: 1.15vh !important;
+  line-height: 1.45vh !important;
+  margin: 0 0 0.25vh 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-label {
+  font-size: 1.75vh !important;
+  line-height: 2.15vh !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-spawn {
+  margin-top: 0.55vh !important;
+  height: auto !important;
+  width: auto !important;
+  flex-shrink: 0 !important;
+}
+
+body .select-spawn .select-spawn__item-icon {
+  flex-shrink: 0 !important;
+}
+
+/* ---------- 3. PAUSEMENU (Left Cockpit Rail + Bottom-Right News Strip) ---------- */
+body .pause-menu {
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  background-color: #070A10 !important;
+  background-image:
+    linear-gradient(90deg, rgba(7, 10, 16, 0.88) 0%, rgba(7, 10, 16, 0.36) 28%, rgba(7, 10, 16, 0.06) 58%, rgba(7, 10, 16, 0.28) 100%),
+    url("assets/cars/m4-csl-pause.jpg") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, right center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .pause-menu::after {
+  display: none !important;
+  content: none !important;
+}
+
+body .pause-menu .pause-menu__body {
+  position: relative !important;
+  height: 83.7vh !important;
+  padding-top: 16vh !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body .pause-menu .pause-menu__main {
+  width: 37vh !important;
+  margin-top: 0 !important;
+}
+
+body .pause-menu .pause-menu-play,
+body .pause-menu .pause-menu-play_start-menu {
+  width: 100% !important;
+  height: 12vh !important;
+  padding: 1.8vh 2.4vh !important;
+  box-sizing: border-box !important;
+  background-image: none !important;
+  background: #1C69D4 !important;
+  border: 1px solid #38BDF8 !important;
+  border-top: 1px solid #38BDF8 !important;
+  border-radius: 6px !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play:hover {
+  background: #2575E8 !important;
+  border-color: #F4F7FC !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play_pause {
+  height: 18vh !important;
+  justify-content: space-between !important;
+}
+
+body .pause-menu .pause-menu-play__play {
+  color: #F4F7FC !important;
+  font-size: 2.55vh !important;
+  text-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play,
+body .pause-menu .pause-menu-play_pause:hover .pause-menu-play__play {
+  color: #F4F7FC !important;
+  font-size: 2.75vh !important;
+}
+
+body .pause-menu .pause-menu-play__play svg path {
+  fill: #F4F7FC !important;
+}
+
+body .pause-menu .pause-menu-button {
+  height: 6.0vh !important;
+  margin-top: 1.0vh !important;
+  border-radius: 6px !important;
+  font-size: 1.85vh !important;
+}
+
+body .pause-menu .pause-menu__news {
+  bottom: 1.8vh !important;
+  right: 0 !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-end !important;
+}
+
+body .pause-menu .pause-menu__news > div {
+  margin-bottom: 0 !important;
+  margin-left: 1.4vh !important;
+}
+
+body .pause-menu .pause-menu-news {
+  width: 27vh !important;
+  height: 15.5vh !important;
+  margin-top: 0 !important;
+  border-radius: 6px !important;
+  background: rgba(11, 16, 26, 0.88) !important;
+}
+
+body .pause-menu .pause-menu-news__footer {
+  flex: 0 0 4.0vh !important;
+  font-size: 1.4vh !important;
+  padding: 0 1.2vh !important;
+}
+
+/* ---------- 4. STALL (Left Cockpit Sidebar + 6x5 Full-Height Grid) ---------- */
+body .stall .stall__container {
+  position: relative !important;
+  flex-direction: row !important;
+  width: 132vh !important;
+  max-width: 94vw !important;
+  height: 86vh !important;
+  max-height: none !important;
+  border-radius: 6px !important;
+  border-top: 3px solid #1C69D4 !important;
+  box-shadow: 0 1.8vh 4.8vh rgba(4, 6, 12, 0.78) !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head {
+  position: relative !important;
+  width: 26vh !important;
+  min-width: 24vh !important;
+  height: 100% !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: space-between !important;
+  padding: 2.6vh 2.0vh 2.2vh 2.0vh !important;
+  border-bottom: none !important;
+  border-right: 1px solid rgba(0, 168, 255, 0.28) !important;
+  box-sizing: border-box !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, center center !important;
+}
+
+body .stall .stall__head-owner {
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  padding-right: 4.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head-owner img {
+  width: 5.2vh !important;
+  margin: 0 0 1.4vh 0 !important;
+}
+
+body .stall .stall__head-owner .name {
+  font-size: 2.2vh !important;
+  line-height: 2.5vh !important;
+}
+
+body .stall .stall__head-owner .text {
+  font-size: 1.35vh !important;
+  margin-top: 0.35vh !important;
+}
+
+body .stall .stall__head-info {
+  width: 100% !important;
+  border-radius: 6px !important;
+  text-align: center !important;
+  box-sizing: border-box !important;
+  border: 1px solid rgba(0, 168, 255, 0.45) !important;
+  font-size: 1.35vh !important;
+  padding: 0.9vh 1.2vh !important;
+}
+
+body .stall .stall__close {
+  position: absolute !important;
+  top: 2.0vh !important;
+  right: 1.8vh !important;
+  transform: none !important;
+  z-index: 20 !important;
+  border-radius: 6px !important;
+}
+
+body .stall .stall__content {
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  min-height: 0 !important;
+  padding: 1.6vh 1.8vh 1.6vh 1.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods {
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+body .stall .stall__goods-container,
+body .stall .stall__goods-container.good {
+  height: 100% !important;
+  width: 100% !important;
+  margin: 0 !important;
+  flex: 1 1 auto !important;
+  min-height: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list {
+  display: flex !important;
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  width: 100% !important;
+  height: 100% !important;
+  max-height: none !important;
+  padding: 0 0.4vh 0 0 !important;
+  margin: 0 !important;
+  box-sizing: border-box !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+}
+
+body .stall .stall__goods-list.stall__goods-list_hidden {
+  display: none !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__row,
+body .stall .stall__goods-list .stall__goods-list__row:first-child,
+body .stall .stall__goods-list .stall__goods-list__row:last-child {
+  flex: 0 0 12.9vh !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  height: 12.9vh !important;
+  min-height: 12.9vh !important;
+  max-height: 12.9vh !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  margin: 0 0 0.85vh 0 !important;
+  padding: 0 !important;
+  border: none !important;
+  border-bottom: none !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__row:last-child {
+  margin-bottom: 0 !important;
+}
+
+body .stall .stall__good {
+  flex-direction: column !important;
+  align-items: stretch !important;
+  width: 100% !important;
+}
+
+body .stall .stall__good .stall__back {
+  align-self: flex-start !important;
+  margin-bottom: 1.6vh !important;
+}
+
+body .stall .stall__good .stall__goods-list__row,
+body .stall .stall__good .stall__goods-list__row:first-child,
+body .stall .stall__good .stall__goods-list__row:last-child {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  height: auto !important;
+  min-height: 0 !important;
+  max-height: none !important;
+  flex-direction: column !important;
+  align-items: stretch !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  border-bottom: none !important;
+  box-sizing: border-box !important;
+  overflow: visible !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col {
+  flex: 0 0 19.0% !important;
+  width: 19.0% !important;
+  min-width: 0 !important;
+  max-width: 19.0% !important;
+  height: 12.9vh !important;
+  margin: 0 1.2% 0 0 !important;
+  padding: 0.95vh 0.8vh 0.85vh !important;
+  flex-direction: column !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  border-radius: 6px !important;
+  background: rgba(14, 20, 31, 0.92) !important;
+  border: 1px solid #242E3D !important;
+  border-top: 2px solid transparent !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:first-child {
+  margin-left: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:last-child {
+  margin-right: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col:hover {
+  border-color: #00A8FF !important;
+  border-top: 2px solid #00A8FF !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .image {
+  height: 7.4vh !important;
+  width: 100% !important;
+  flex-shrink: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .image .good-image,
+body .stall .stall__goods-list .stall__goods-list__col .image .good-image-skin {
+  height: 7.0vh !important;
+  width: 7.0vh !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .price {
+  margin-top: 0.4vh !important;
+  height: 2.75vh !important;
+  max-width: 100% !important;
+  overflow: hidden !important;
+  padding: 0 1.0vh !important;
+  font-size: 1.32vh !important;
+  white-space: nowrap !important;
+  border-radius: 4px !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .price .text {
+  font-size: 1.32vh !important;
+  margin-top: 0 !important;
+}
+
+body .stall .stall__goods-list .stall__goods-list__col .price img {
+  height: 1.08vh !important;
+  margin-left: 0.5vh !important;
+}
+
+body .stall .stall__good-container .stall__button {
+  background: #1C69D4 !important;
+  border: 1px solid #38BDF8 !important;
+  color: #F4F7FC !important;
+  border-radius: 6px !important;
+}
+
+/* ---------- 5. STALLMANAGE (Reversed Action-Left iDrive Cockpit) ---------- */
+body .manage .manage__container {
+  flex-direction: row-reverse !important;
+  width: 118vh !important;
+  max-width: 94vw !important;
+  border-radius: 6px !important;
+  border-top: 3px solid #1C69D4 !important;
+  padding: 3.0vh 3.0vh !important;
+  box-shadow: 0 1.8vh 4.8vh rgba(4, 6, 12, 0.78) !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-col--menu {
+  width: 32vh !important;
+  flex-shrink: 0 !important;
+  border-right: 1px solid rgba(0, 168, 255, 0.24) !important;
+  padding-right: 2.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-items-container {
+  max-height: 62vh !important;
+}
+
+body .manage .manage-items {
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  justify-content: flex-start !important;
+}
+
+body .manage .manage-item,
+body .manage .manage-item:nth-child(2n) {
+  width: 100% !important;
+  max-width: 100% !important;
+  height: 4.4vh !important;
+  min-height: 4.4vh !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  padding: 0 1.4vh !important;
+  margin: 0 0 0.55vh 0 !important;
+  border-radius: 6px !important;
+  border: 1px solid #242E3D !important;
+  border-left: 3px solid transparent !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-item:hover {
+  border-color: #00A8FF !important;
+  border-left: 3px solid #00A8FF !important;
+  transform: none !important;
+}
+
+body .manage .manage-item__image {
+  width: 2.8vh !important;
+  height: 2.8vh !important;
+  margin: 0 1.2vh 0 0 !important;
+  flex-shrink: 0 !important;
+}
+
+body .manage .manage-item__image img {
+  width: 2.4vh !important;
+  height: 2.4vh !important;
+}
+
+body .manage .manage-item__text {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  font-size: 1.4vh !important;
+  line-height: 1.75vh !important;
+  text-align: left !important;
+}
+
+body .manage .manage-col--info {
+  flex: 1 1 auto !important;
+  width: auto !important;
+  padding-left: 2.4vh !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage__banner,
+body .manage .manage-row {
+  border-radius: 6px !important;
+}
+
+/* ---------- 6. STALLCARD (Wide Horizontal Action Strip) ---------- */
+body .st-card .st-card__container {
+  width: 58vh !important;
+  min-height: 20vh !important;
+  border-radius: 6px !important;
+  padding: 4.4vh 2.6vh 2.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .st-card .st-card__item {
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  padding: 2.0vh 2.0vh !important;
+  border-radius: 6px !important;
+  border-left: 3px solid #1C69D4 !important;
+}
+
+body .st-card .st-card__item-image img {
+  height: 5.2vh !important;
+  margin-right: 1.4vh !important;
+}
+
+body .st-card .st-card__item-text {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  font-size: 1.7vh !important;
+  line-height: 2.15vh !important;
+  text-align: left !important;
+}
+
+/* ---------- 7. TRADE (Wide 94vh Horizontal Configurator Split) ---------- */
+body .trade {
+  width: 94vh !important;
+  max-width: 92vw !important;
+  min-height: 48vh !important;
+  padding: 2.8vh 3.2vh !important;
+  border-radius: 6px !important;
+  border-top: 3px solid #1C69D4 !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__card {
+  width: 48.6% !important;
+  height: 32vh !important;
+  border-radius: 6px !important;
+  padding: 2.0vh 2.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__card.you {
+  border-left: 3px solid #00A8FF !important;
+}
+
+body .trade .trade__button-container {
+  width: 100% !important;
+  margin-top: 1.4vh !important;
+}
+
+body .trade .trade__button {
+  width: 100% !important;
+  height: 4.5vh !important;
+  border-radius: 6px !important;
+  background: #1C69D4 !important;
+  border: 1px solid #38BDF8 !important;
+}
+
+/* ---------- 8. TRADEITEMS (iDrive 6px Cockpit Frames) ---------- */
+body .trade-items .trade-items-main__content {
+  border-radius: 6px !important;
+  border-top: 3px solid #1C69D4 !important;
+  background-clip: padding-box !important;
+}
+
+body .trade-items .trade-items-exchange__container {
+  border-radius: 6px !important;
+}
+
+/* ---------- 9. AUCTION (1-Column Horizontal Showroom Ledger) ---------- */
+body .auction .auction--container {
+  border-radius: 6px !important;
+  border-top: 3px solid #1C69D4 !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  width: 132vh !important;
+  max-width: 94vw !important;
+  height: 64vh !important;
+  min-height: 64vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-panel {
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sidebar {
+  flex: 0 0 auto !important;
+}
+
+body .auction .auction-content {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sort .tab-button {
+  border-radius: 4px !important;
+  padding: 0.65vh 1.3vh !important;
+  font-size: 1.25vh !important;
+}
+
+body .auction .auction-lots {
+  flex-direction: column !important;
+  flex-wrap: nowrap !important;
+  align-items: stretch !important;
+  justify-content: flex-start !important;
+  height: 46vh !important;
+  min-height: 46vh !important;
+  max-height: 46vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  margin-top: 1.8vh !important;
+  padding-right: 0.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card,
+body .auction .auction-lots__card:nth-child(2n) {
+  flex: 0 0 auto !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  max-height: none !important;
+  height: auto !important;
+  margin: 0 0 0.9vh 0 !important;
+  padding: 1.15vh 2.0vh !important;
+  border-radius: 6px !important;
+  border: 1px solid #242E3D !important;
+  border-left: 3px solid #1C69D4 !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card--overlay {
+  border-radius: 6px !important;
+}
+
+body .auction .auction-lots__card .card-data--container {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: space-between !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-top {
+  flex: 0 0 50% !important;
+  width: 50% !important;
+  min-height: 6.2vh !important;
+  display: flex !important;
+  align-items: center !important;
+  padding-right: 2.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-top__buttons,
+body .auction .auction-lots__card .card-top__timer {
+  right: 2.2vh !important;
+}
+
+body .auction .auction-lots__card .card-data {
+  flex: 1 1 auto !important;
+  margin-top: 0 !important;
+  border-left: 1px solid #242E3D !important;
+  padding-left: 2.2vh !important;
+  display: flex !important;
+  flex-direction: column !important;
+  justify-content: center !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-data__row {
+  border-top: none !important;
+}
+
+body .auction .auction-lots__card .card-data__row .auction-row {
+  margin-top: 0.45vh !important;
+  margin-bottom: 0 !important;
+}
+
+body .auction .auction-lots__card .card-data__row .auction-row:last-child {
+  margin-bottom: 0.45vh !important;
+}
+
+body .auction .auction-modal,
+body .auction .auction-info,
+body .auction .auction-bet,
+body .auction .auction-create-lot {
+  border-radius: 6px !important;
+  border-top: 3px solid #1C69D4 !important;
+}

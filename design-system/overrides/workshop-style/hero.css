@@ -1,0 +1,413 @@
+/* ==========================================================================
+   HASSLE WORKSHOP — Entry-Group Hero Architecture
+   Layout: Tactical Command Center (terminal auth, 3-col matrix, 2-col deck)
+   Compatible with Coherent Gameface (no gap/grid/order/clamp/margin:auto)
+   ========================================================================== */
+
+/* ---------- 1. AUTHORIZATION & REGISTRATION (Centered Access Terminal) ---------- */
+body .authorization .login-auth::before,
+body .authorization .login-code::before,
+body .authorization .registration .registration__container::before {
+  content: "HASSLE WORKSHOP | ACCESS TERMINAL" !important;
+  display: block !important;
+  color: #00D9E8 !important;
+  font-size: 1.15vh !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.18em !important;
+  line-height: 1.6vh !important;
+  margin-bottom: 1.8vh !important;
+  padding-bottom: 1.0vh !important;
+  border-bottom: 1px solid #212A31 !important;
+}
+
+body .authorization .login-form__button {
+  background: #161F26 !important;
+  border: 1px solid #303B42 !important;
+  color: #9BA7B4 !important;
+}
+
+body .authorization .login-form__button:hover {
+  border-color: rgba(0, 217, 232, 0.55) !important;
+  color: #DCE3EA !important;
+}
+
+body .authorization .login-form__button_active {
+  background: #00D9E8 !important;
+  border: 1px solid #00D9E8 !important;
+  color: #070A0E !important;
+}
+
+body .authorization .login-form__button_active:hover {
+  background: #2BE3F0 !important;
+  border-color: #2BE3F0 !important;
+  color: #070A0E !important;
+}
+
+body .authorization .registration .registration__container {
+  width: 60vh !important;
+  min-width: 54vh !important;
+  max-width: 90vw !important;
+  box-sizing: border-box !important;
+}
+
+/* ---------- 2. SELECTSPAWN (Centered Tactical 2-Column WASD Grid) ---------- */
+body .select-spawn .select-spawn__inner {
+  width: 74vw !important;
+  max-width: 74vw !important;
+  margin-left: 13vw !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__esc {
+  left: 13vw !important;
+  top: 4.5vh !important;
+}
+
+body .select-spawn .select-spawn__controls {
+  left: 13vw !important;
+  bottom: 4.5vh !important;
+}
+
+body .select-spawn .select-spawn__items {
+  max-height: 62vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-right: 0.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__group {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  margin-right: 0 !important;
+  padding-bottom: 1.4vh !important;
+  margin-bottom: 1.4vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item {
+  flex: 0 0 48.6% !important;
+  width: 48.6% !important;
+  min-width: 0 !important;
+  max-width: 48.6% !important;
+  height: auto !important;
+  min-height: 8.6vh !important;
+  margin: 0 2.2% 1.2vh 0 !important;
+  padding: 1.15vh 1.8vh !important;
+  border-radius: 3px !important;
+  border: 1px solid #303B42 !important;
+  border-left: 3px solid #303B42 !important;
+  background: #13191E !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item:nth-child(2n) {
+  margin-right: 0 !important;
+}
+
+body .select-spawn .select-spawn__item:hover,
+body .select-spawn .select-spawn__item_active {
+  background: rgba(0, 217, 232, 0.14) !important;
+  border: 1px solid #00D9E8 !important;
+  border-left: 3px solid #00D9E8 !important;
+  box-shadow: none !important;
+}
+
+body .select-spawn .select-spawn__item-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding-right: 1.2vh !important;
+}
+
+body .select-spawn .select-spawn__item-type {
+  font-size: 1.2vh !important;
+  line-height: 1.5vh !important;
+  margin: 0 0 0.25vh 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-label {
+  font-size: 1.9vh !important;
+  line-height: 2.3vh !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-spawn {
+  margin-top: 0.55vh !important;
+  height: auto !important;
+  width: auto !important;
+  flex-shrink: 0 !important;
+}
+
+body .select-spawn .select-spawn__item-icon {
+  flex-shrink: 0 !important;
+}
+
+/* ---------- 3. PAUSEMENU (Balanced Tactical Command Deck) ---------- */
+body .pause-menu {
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  width: 100vw !important;
+  height: 100vh !important;
+  padding: 3.7vh 5.2vh 4.2vh !important;
+}
+
+body .pause-menu::after {
+  display: none !important;
+  content: none !important;
+}
+
+body .pause-menu .pause-menu-play__img,
+body .pause-menu .pause-menu-play__skin,
+body .pause-menu .pause-menu-play__bg {
+  display: none !important;
+}
+
+body .pause-menu .pause-menu__body {
+  position: relative !important;
+  height: 83.7vh !important;
+  padding-top: 9vh !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body .pause-menu .pause-menu__version {
+  color: #89949F !important;
+}
+
+body .pause-menu .pause-menu__main {
+  width: 44vh !important;
+  margin-top: 0 !important;
+}
+
+body .pause-menu .pause-menu-play,
+body .pause-menu .pause-menu-play_start-menu {
+  width: 100% !important;
+  height: 15.5vh !important;
+  padding: 2.0vh 2.6vh !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(135deg, rgba(0, 217, 232, 0.16) 0%, #0D1216 68%) !important;
+  border: 1px solid #00D9E8 !important;
+  border-left: 4px solid #00D9E8 !important;
+  border-top: 1px solid #00D9E8 !important;
+  border-radius: 3px !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play_pause {
+  height: 20vh !important;
+  justify-content: space-between !important;
+}
+
+body .pause-menu .pause-menu-play__play {
+  font-size: 2.75vh !important;
+  text-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play,
+body .pause-menu .pause-menu-play_pause:hover .pause-menu-play__play {
+  font-size: 2.95vh !important;
+}
+
+body .pause-menu .pause-menu__news {
+  right: 0 !important;
+  top: 9vh !important;
+  bottom: auto !important;
+  width: 42vh !important;
+}
+
+body .pause-menu .pause-menu__news > div {
+  margin-bottom: 1.5vh !important;
+}
+
+body .pause-menu .pause-menu-news {
+  width: 100% !important;
+  height: 21vh !important;
+  margin-top: 0 !important;
+  border-radius: 3px !important;
+}
+
+body .pause-menu .pause-menu-news__footer {
+  flex: 0 0 4.6vh !important;
+  font-size: 1.55vh !important;
+}
+
+/* ---------- 4. STALL (Precision 5-Column Reseller Terminal) ---------- */
+body .stall .stall__container {
+  border-radius: 3px !important;
+  border-top: 3px solid #00D9E8 !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head {
+  height: 9.2vh !important;
+  padding: 0 6.8vh 0 2.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__close {
+  top: 50% !important;
+  right: 2.0vh !important;
+  transform: translateY(-50%) !important;
+  border-radius: 2px !important;
+}
+
+body .stall .stall__head-info {
+  border-radius: 2px !important;
+  border: 1px solid #303B42 !important;
+  border-left: 3px solid #00D9E8 !important;
+  padding: 0.65vh 1.4vh !important;
+}
+
+body .stall .stall__goods,
+body .stall .stall__goods-list__col,
+body .stall .stall__goods-list__row .price {
+  border-radius: 2px !important;
+}
+
+/* ---------- 5. STALLMANAGE & STALLCARD (Sharp Tactical Framing) ---------- */
+body .manage .manage__container,
+body .st-card .st-card__container {
+  border-radius: 3px !important;
+  border-top: 3px solid #00D9E8 !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-card.reverse {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage-item,
+body .st-card .st-card__item {
+  border-radius: 2px !important;
+  border-top: 2px solid #303B42 !important;
+}
+
+body .manage .manage-item:hover,
+body .st-card .st-card__item:hover {
+  border-top: 2px solid #00D9E8 !important;
+}
+
+/* ---------- 6. TRADE (Symmetric Tactical Notary Terminal) ---------- */
+body .trade {
+  width: 76vh !important;
+  border-radius: 3px !important;
+  border-top: 3px solid #00D9E8 !important;
+  box-sizing: border-box !important;
+}
+
+body .trade::before {
+  content: "HASSLE WORKSHOP | NOTARY EXCHANGE" !important;
+  display: block !important;
+  color: #00D9E8 !important;
+  font-size: 1.1vh !important;
+  font-weight: 700 !important;
+  letter-spacing: 0.18em !important;
+  line-height: 1.5vh !important;
+  margin-bottom: 1.2vh !important;
+  padding-bottom: 0.8vh !important;
+  border-bottom: 1px solid #212A31 !important;
+}
+
+body .trade .trade__card,
+body .trade .trade__card-button,
+body .trade .trade__button {
+  border-radius: 2px !important;
+}
+
+body .trade .trade__card {
+  min-height: 30vh !important;
+}
+
+/* ---------- 7. TRADEITEMS (Razor-Sharp Terminal Framing) ---------- */
+body .trade-items .trade-items-main__content {
+  border-top: 2px solid #00D9E8 !important;
+  border-radius: 3px !important;
+}
+
+body .trade-items .inventory-container__box,
+body .trade-items .inventory-container__slot,
+body .trade-items .trade-items-main__action,
+body .trade-items .trade-items-main__stop,
+body .trade-items .trade-items-status {
+  border-radius: 2px !important;
+}
+
+/* ---------- 8. AUCTION (Right-Sidebar Tactical Trading Desk) ---------- */
+body .auction .auction--container {
+  border-radius: 3px !important;
+  border-top: 3px solid #00D9E8 !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  width: 144vh !important;
+  max-width: 94vw !important;
+  height: 65vh !important;
+  min-height: 65vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-panel {
+  flex-direction: row-reverse !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-content {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  margin-right: 2.2vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sidebar {
+  flex: 0 0 auto !important;
+  margin-top: 3.4vh !important;
+  border-radius: 2px !important;
+  border-top: 2px solid #00D9E8 !important;
+}
+
+body .auction .auction-sort .tab-button {
+  padding: 0.55vh 1.15vh !important;
+  font-size: 1.22vh !important;
+}
+
+body .auction .auction-sort .tab-button,
+body .auction .auction-lot-timer,
+body .auction .auction-modal,
+body .auction .auction-info,
+body .auction .auction-bet,
+body .auction .auction-create-lot {
+  border-radius: 2px !important;
+}
+
+body .auction .auction-lots__card {
+  border-radius: 2px !important;
+  border-left: 3px solid #303B42 !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+}
+
+body .auction .auction-lots__card--overlay {
+  border-radius: 2px !important;
+}
+
+body .auction .auction-lots__card:hover {
+  border-left: 3px solid #00D9E8 !important;
+}

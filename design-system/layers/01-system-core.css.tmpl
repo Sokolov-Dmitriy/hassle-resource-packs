@@ -1,0 +1,153 @@
+/* ---------- DESIGN SYSTEM CORE: {{title}} ---------- */
+
+/* 1. Titles: no filled accent banners — clean typography + token character */
+body .dialog-surface.dialog.window .dialog-title__text,
+body .voice-chat-settings .dialog-title__text,
+body .select-spawn .select-spawn__title,
+body .training-onboarding .info-tooltip__header,
+body .training-onboarding-info .info-tooltip__header {
+  background: transparent !important;
+  border: none !important;
+  border-left: {{title_border_left}} !important;
+  border-bottom: {{title_border_bottom}} !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0.15vh 0 {{title_padding_bottom}} {{title_padding_left}} !important;
+  color: {{text_primary}} !important;
+  font-family: {{font_family}} !important;
+  font-weight: 700 !important;
+  letter-spacing: {{title_letter_spacing}} !important;
+  text-shadow: none !important;
+}
+
+/* 2. Unified Server Dialogs (Text / Input / List) */
+body .dialog-surface.dialog.window {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+}
+
+body .dialog-surface.dialog.window .window__subtitle,
+body .dialog-surface.dialog.window .window__description {
+  color: {{text_secondary}} !important;
+}
+
+body .dialog-surface.dialog.window .input-field {
+  background: {{bg_input}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+  color: {{text_primary}} !important;
+}
+
+body .dialog-surface.dialog.window .input-field.focused,
+body .dialog-surface.dialog.window .input-field.hoverable:hover.focused {
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  color: {{text_primary}} !important;
+}
+
+body .dialog-surface.dialog.window .window-table__item_selected,
+body .dialog-surface.dialog.window .window-table__item_selected:hover {
+  background: {{accent_cta}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_yellow .main-button__component {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_yellow:hover .main-button__component {
+  background: {{accent_cta_hover}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent .main-button__component,
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent_default .main-button__component {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent:hover .main-button__component,
+body .dialog-surface.dialog.window .dialog-actions .main-button_transparent_default:hover .main-button__component {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+
+/* 3. HUD Daylight Readability Pills */
+body .hud-radmir-info .info-block__value {
+  background: {{bg_hud_pill}} !important;
+  border: 1px solid {{border_hud_pill}} !important;
+  border-radius: {{radius_hud_pill}} !important;
+  padding: 0.12vh 0.55vh !important;
+  color: {{text_primary}} !important;
+  text-shadow: none !important;
+}
+
+body .hud-radmir-info .info-block__value-prefix {
+  color: {{text_muted}} !important;
+  opacity: 1 !important;
+}
+
+body .hud-radmir-radar .hud-hassle-map-zone-widget__text {
+  background: {{bg_hud_pill}} !important;
+  border: 1px solid {{border_hud_pill}} !important;
+  border-radius: {{radius_hud_zone}} !important;
+  padding: 0.25vh 0.85vh !important;
+  color: {{text_primary}} !important;
+}
+
+{{#if hud_stars_pill}}
+body .hud-radmir-info .stars {
+  background: {{bg_hud_pill}} !important;
+  border: 1px solid {{border_hud_pill}} !important;
+  border-radius: {{radius_card}} !important;
+  padding: 0.35vh 0.8vh !important;
+}
+{{/if}}
+
+{{#if hud_footer_bg}}
+body .hud-radmir-radar .hud-hassle-map__footer {
+  background: {{bg_hud_pill}} !important;
+}
+{{/if}}
+
+/* 4. ControlsButton ESC hover icon: never show on top of ESC text when idle */
+body .controls-button .controls-button-content img.controls-button-icon_esc-hover {
+  filter: none !important;
+  opacity: 0 !important;
+}
+
+body .controls-button.controls-button_is-hovered.controls-button_is-esc .controls-button-content img.controls-button-icon_esc-hover {
+  opacity: 1 !important;
+}

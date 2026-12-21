@@ -1,0 +1,468 @@
+/* ---------- DESIGN SYSTEM WORLD & PLAYER: {{title}} ---------- */
+
+{{#if cars_shop_custom}}
+/* 1. CarsShop: unobstructed 3D viewport, clean card & secondary cancel button */
+body .cars-shop .cars-shop__info,
+body .cars-shop .cars-shop__result-data {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+  box-sizing: border-box !important;
+}
+
+body .cars-shop .cars-shop__close,
+body .cars-shop .cars-shop__controls-close {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+
+body .cars-shop .cars-shop__close:hover,
+body .cars-shop .cars-shop__controls-close:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  color: {{text_primary}} !important;
+}
+
+body .cars-shop .cars-shop__help--button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+
+body .cars-shop .cars-shop__cars-list .item {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+}
+
+body .cars-shop .cars-shop__cars-list .item.active,
+body .cars-shop .cars-shop__cars-list .item:hover {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  color: {{text_primary}} !important;
+}
+
+body .cars-shop .cars-shop__info-buttons .button:first-child,
+body .cars-shop .cars-shop__info-buttons .button.buy,
+body .cars-shop .cars-shop__result-button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .cars-shop .cars-shop__info-buttons .button:first-child:hover,
+body .cars-shop .cars-shop__info-buttons .button.buy:hover,
+body .cars-shop .cars-shop__result-button:hover {
+  background: {{accent_cta_hover}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+}
+
+body .cars-shop .cars-shop__info-buttons .button:last-child,
+body .cars-shop .cars-shop__info-buttons .button.cancel,
+body .cars-shop .cars-shop__result-button.cancel {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_primary}} !important;
+  font-weight: 600 !important;
+  box-shadow: none !important;
+  filter: none !important;
+}
+
+body .cars-shop .cars-shop__info-buttons .button.cancel:hover,
+body .cars-shop .cars-shop__result-button.cancel:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  color: {{text_primary}} !important;
+}
+{{/if}}
+
+/* 2. Fuel Electro accessible state */
+{{#if fuel_custom}}
+body .fuel .fuel-classification__column {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+}
+
+body .fuel .fuel-classification__column:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+}
+
+body .fuel .fuel-classification__column.fuel-classification__column_active {
+  background: {{accent_cta}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+{{/if}}
+
+body .fuel .fuel-classification__column.fuel-classification__column_electro-active {
+  background: {{electro_bg}} !important;
+  border-color: {{electro_border}} !important;
+  color: {{electro_text}} !important;
+}
+
+body .fuel .fuel-classification__column.fuel-classification__column_electro-active .fuel-classification__title {
+  color: {{electro_text}} !important;
+}
+
+/* 3. InfoCard / Business / Appartament status pills (and optional panel frame) */
+{{#if info_card_panel}}
+body .info-card {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: 0 1.4vh 3.6vh rgba(0, 0, 0, 0.62) !important;
+}
+{{/if}}
+
+body .info-card .info-card__head-data .status {
+  background: {{ok_bg}} !important;
+  color: {{ok_text}} !important;
+  box-shadow: none !important;
+}
+
+body .info-card .info-card__head-data .status.closed {
+  background: {{danger_bg}} !important;
+  color: {{danger_text}} !important;
+  box-shadow: none !important;
+}
+
+body .business .business-control .text {
+  color: {{text_primary}} !important;
+}
+
+{{#if tuning_transparent}}
+/* 4. Keep 3D tuning garage camera visible */
+body .tuning-menu,
+body .tuning-styling {
+  background: transparent !important;
+  background-image: none !important;
+}
+{{/if}}
+
+{{#if tuning_custom}}
+body .tuning-menu .controls-button-content {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+}
+
+body .tuning-menu .tuning-menu-categories-item,
+body .tuning-menu .classes-list-item,
+body .tuning-menu .tuning-menu-buy__item {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+}
+
+body .tuning-menu .tuning-menu-categories-item:hover,
+body .tuning-menu .classes-list-item:hover,
+body .tuning-menu .tuning-menu-buy__item:hover,
+body .tuning-menu .active-item {
+  background: {{accent_cta}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+
+body .tuning-menu .tuning-menu-buy__button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+{{/if}}
+
+/* 5. InventoryNew: quiet neutral slots (never override slot background-image) */
+body .inventory .inventory__subtitle,
+body .inventory .inventory-extra__container .inventory__title {
+  color: {{text_primary}} !important;
+  border-bottom: none !important;
+  text-shadow: none !important;
+}
+
+body .inventory .inventory-container__box,
+body .inventory .inventory-container__slot {
+  background-color: {{bg_slot}} !important;
+  border-color: {{border_subtle}} !important;
+  border-radius: {{radius_slot}} !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  box-shadow: none !important;
+}
+
+body .inventory .inventory-container__slot-image-content {
+  border-radius: {{radius_slot}} !important;
+}
+
+body .inventory .inventory-container__slot:hover {
+  background-color: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .inventory .inventory-container__slot_used {
+  background-color: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .inventory .inventory-container__count {
+  background: {{bg_badge_count}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_slot}} !important;
+  color: {{text_badge_count}} !important;
+  box-shadow: none !important;
+}
+
+body .inventory-container__info .inventory-container__info__container {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_card}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+}
+
+/* 6. Authorization: accessible placeholder & language toggle */
+body .authorization .authorization-field .authorization-field__input-placeholder {
+  color: {{text_muted}} !important;
+  opacity: 1 !important;
+}
+
+body .authorization .authorization-field .authorization-field__lang {
+  color: {{text_secondary}} !important;
+  opacity: 1 !important;
+}
+
+{{#if pause_menu_unified}}
+/* 7. PauseMenu: calm cards, buttons & exit modal (preserves hero photos) */
+body .pause-menu .pause-menu-play,
+body .pause-menu .pause-menu-play_start-menu {
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play:hover {
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-button-top-line {
+  background: {{border_divider}} !important;
+  background-image: none !important;
+  height: 1px !important;
+}
+
+body .pause-menu .pause-menu-button {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+  color: {{text_primary}} !important;
+}
+
+body .pause-menu .pause-menu-button:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-button_danger {
+  background: {{bg_surface}} !important;
+  border-color: {{danger_bg}} !important;
+  color: {{danger_text}} !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-button_danger:hover {
+  background: {{danger_bg}} !important;
+  border-color: {{danger_bg}} !important;
+  color: {{danger_text}} !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-news {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_card}} !important;
+  background-clip: padding-box !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-news__bg {
+  background: {{bg_surface}} !important;
+}
+
+body .pause-menu .pause-menu-news__footer {
+  background: {{bg_input}} !important;
+  border-top: 1px solid {{border_divider}} !important;
+  color: {{text_primary}} !important;
+}
+
+body .pause-menu .money-widget {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+  color: {{text_primary}} !important;
+}
+
+body .pause-menu .button-plus__background {
+  border-radius: {{radius_control}} !important;
+}
+
+body .pause-menu .main-button .main-button__component {
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .donate-button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .donate-button:hover {
+  background: {{accent_cta_hover}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+}
+
+body .pause-menu .dialog-surface {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+}
+
+body .pause-menu .dialog-title__text {
+  background: transparent !important;
+  border: none !important;
+  border-left: {{title_border_left}} !important;
+  border-bottom: {{title_border_bottom}} !important;
+  border-radius: 0 !important;
+  padding: 0.15vh 0 {{title_padding_bottom}} {{title_padding_left}} !important;
+  color: {{text_primary}} !important;
+  text-shadow: none !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-exit-modal__description {
+  color: {{text_secondary}} !important;
+}
+
+body .pause-menu .dialog-actions .main-button_yellow .main-button__component {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .dialog-actions .main-button_transparent .main-button__component,
+body .pause-menu .dialog-actions .main-button_transparent_default .main-button__component {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+{{/if}}
+
+/* 8. SelectSpawn: uniform card spacing, no glued :nth-child(2n), no text overlap */
+body .select-spawn .select-spawn__group {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  border-bottom: 1px solid {{border_divider}} !important;
+  padding-bottom: 1.6vh !important;
+  margin-bottom: 1.2vh !important;
+}
+
+body .select-spawn .select-spawn__item {
+  flex: 0 0 auto !important;
+  width: auto !important;
+  min-width: 19vw !important;
+  max-width: 44vw !important;
+  height: auto !important;
+  min-height: 8.6vh !important;
+  margin: 0 1.4vh 1.4vh 0 !important;
+  padding: 1.5vh 2.0vh !important;
+  box-sizing: border-box !important;
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+}
+
+body .select-spawn .select-spawn__item:nth-child(2n) {
+  margin-right: 1.4vh !important;
+}
+
+body .select-spawn .select-spawn__item:hover,
+body .select-spawn .select-spawn__item_active {
+  background: {{bg_surface_hover}} !important;
+  border: 1px solid {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .select-spawn .select-spawn__item-type {
+  color: {{text_muted}} !important;
+  font-size: 1.35vh !important;
+  line-height: 1.8vh !important;
+  margin-bottom: 0.45vh !important;
+  opacity: 1 !important;
+}
+
+body .select-spawn .select-spawn__item-label {
+  color: {{text_primary}} !important;
+  font-size: 2.25vh !important;
+  line-height: 2.75vh !important;
+  margin-top: 0 !important;
+  white-space: nowrap !important;
+}
+
+/* 9. UniversalStore: calm hotkey pills without bright border/shadow clutter */
+body .universal-store .controls-button-content {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+}
+
+body .universal-store .controls-button--text {
+  color: {{text_primary}} !important;
+}

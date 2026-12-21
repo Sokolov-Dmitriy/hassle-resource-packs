@@ -9,3 +9,5 @@ desktop.ini
 *.bak
 *.log
 _captured_urls.txt
+__pycache__/
+*.pyc

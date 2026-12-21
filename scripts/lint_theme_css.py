@@ -25,11 +25,16 @@ PACKS: dict[str, tuple[Path, str]] = {
         REPO_ROOT / "workshop-style" / "assets" / "theme.css",
         "CRLF",
     ),
+    "yellow-black": (
+        REPO_ROOT / "yellow-black" / "assets" / "theme.css",
+        "LF",
+    ),
 }
 
 GAMEFACE_FORBIDDEN: list[tuple[str, re.Pattern[str]]] = [
     ("gap", re.compile(r"(?<![a-z-])(?:row-|column-)?gap\s*:", re.IGNORECASE)),
     ("display:grid", re.compile(r"display\s*:\s*(?:inline-)?grid\b", re.IGNORECASE)),
+    ("display:contents", re.compile(r"display\s*:\s*contents\b", re.IGNORECASE)),
     ("margin:auto", re.compile(r"\bmargin(?:-(?:left|right|top|bottom))?\s*:[^;{}]*\bauto\b", re.IGNORECASE)),
     ("inline-flex", re.compile(r"display\s*:\s*inline-flex\b", re.IGNORECASE)),
     ("inline-block", re.compile(r"display\s*:\s*inline-block\b", re.IGNORECASE)),
@@ -49,6 +54,14 @@ HEARTBREAK_HEX_RE = re.compile(
 HEARTBREAK_RGBA_RE = re.compile(
     r"rgba?\(\s*(?:255\s*,\s*46\s*,\s*136|255\s*,\s*128\s*,\s*191|244\s*,\s*63\s*,\s*94|"
     r"251\s*,\s*113\s*,\s*133|192\s*,\s*132\s*,\s*252)\b",
+    re.IGNORECASE,
+)
+WORKSHOP_CYAN_HEX_RE = re.compile(
+    r"#(?:00D9E8|2BE3F0|6CEEF7|008C99|009FB0|22D3EE)\b",
+    re.IGNORECASE,
+)
+WORKSHOP_CYAN_RGBA_RE = re.compile(
+    r"rgba?\(\s*0\s*,\s*217\s*,\s*232\b",
     re.IGNORECASE,
 )
 
@@ -73,6 +86,31 @@ LINEAR_GRAD_RE = re.compile(r"linear-gradient\s*\(", re.IGNORECASE)
 BG_NONE_RE = re.compile(r"background-image\s*:\s*none\b", re.IGNORECASE)
 ITEM_BG_SEL_RE = re.compile(r"(?:__slot\b|__item\b|-slot\b|-item\b|__icon\b|-icon\b|__image\b|__img\b|product)", re.IGNORECASE)
 ITEM_BG_ALLOW_RE = re.compile(r"(?:modal__card-image|controller|close|checkbox|status)", re.IGNORECASE)
+
+FILLED_TITLE_SEL_RE = re.compile(r"(?:__title|__header|-title\b|-header\b|dialog-title__text)", re.IGNORECASE)
+FILLED_TITLE_SKIP_RE = re.compile(r"(?:line|icon|badge|tag|btn|button|close|border|::before|::after)", re.IGNORECASE)
+BG_PROP_RE = re.compile(r"(?<![a-z-])background(?:-color)?\s*:\s*([^;]+)", re.IGNORECASE)
+DARK_BG_RE = re.compile(r"^(?:#[0-2][0-9a-f]{2,7}|rgba?\(\s*(?:[0-3]?\d|4[0-5])\s*,)", re.IGNORECASE)
+
+AUTO_HEIGHT_LIST_SEL_RE = re.compile(
+    r"(?:\.auction-lots|\.manage__container|\.accessories-data__content|\.item-store-data__content)\s*$",
+    re.IGNORECASE,
+)
+HEIGHT_AUTO_RE = re.compile(r"(?<![a-z-])height\s*:\s*auto\b", re.IGNORECASE)
+
+CORNER_BLEED_CONTAINER_RE = re.compile(
+    r"(?:--container|__container|__content|__modal|\.modal\b|\.trade\b|\.shop\b|\.auctions\b|\.dialog-surface|\.ticket-bg|\.machinist|\.select-container)",
+    re.IGNORECASE,
+)
+CORNER_BLEED_SKIP_RE = re.compile(
+    r"(?:hover|active|focus|button|btn|tab|input|checkbox|badge|tag|bar|::before|::after|icon|img|svg|text|title|label)",
+    re.IGNORECASE,
+)
+RADIUS_PX_GE10_RE = re.compile(r"border-radius\s*:[^;{}]*\b(?:1[0-9]|[2-9][0-9]|[1-9][0-9]{2,})px\b", re.IGNORECASE)
+DIRECTIONAL_BORDER_RE = re.compile(r"(?<![a-z-])border-(?:top|bottom|left|right)\s*:", re.IGNORECASE)
+INSET_SHADOW_RE = re.compile(r"box-shadow\s*:[^;{}]*\binset\b", re.IGNORECASE)
+PADDING_BOX_CLIP_RE = re.compile(r"background-clip\s*:\s*padding-box\b", re.IGNORECASE)
+OVERFLOW_CLIP_RE = re.compile(r"(?<![a-z-])overflow(?:-[xy])?\s*:\s*(?:hidden|clip)\b", re.IGNORECASE)
 
 
 @dataclass
@@ -245,6 +283,13 @@ def lint_pack(name: str, path: Path, expected_eol: str) -> list[Issue]:
             hm = HEARTBREAK_HEX_RE.search(line_text) or HEARTBREAK_RGBA_RE.search(line_text)
             if hm:
                 issues.append(Issue("WARN", "foreign-palette", ln, sec, f"Heartbreak color {hm.group(0)}: {line_text.strip()}"))
+        elif name == "yellow-black":
+            cm = WORKSHOP_CYAN_HEX_RE.search(line_text) or WORKSHOP_CYAN_RGBA_RE.search(line_text)
+            if cm:
+                issues.append(Issue("WARN", "foreign-palette", ln, sec, f"Workshop cyan color {cm.group(0)}: {line_text.strip()}"))
+            hm = HEARTBREAK_HEX_RE.search(line_text) or HEARTBREAK_RGBA_RE.search(line_text)
+            if hm:
+                issues.append(Issue("WARN", "foreign-palette", ln, sec, f"Heartbreak color {hm.group(0)}: {line_text.strip()}"))
 
     blocks = parse_leaf_blocks(clean_css, sections)
     for blk in blocks:
@@ -259,6 +304,24 @@ def lint_pack(name: str, path: Path, expected_eol: str) -> list[Issue]:
             if img_sels:
                 issues.append(Issue("WARN", "invert-on-img", blk.start_line, blk.section, f"brightness(0) invert(1) on {', '.join(img_sels)}"))
 
+        # Broad non-zero opacity on .controls-button ... img leaks .controls-button-icon_esc-hover over ESC text
+        ctrl_img_sels = [
+            s for s in selectors
+            if "controls-button" in s and re.search(r"\bimg\b", s) and "icon_esc-hover" not in s
+        ]
+        if ctrl_img_sels:
+            op_m = re.search(r"\bopacity\s*:\s*([0-9]*\.?[0-9]+)", blk.body, re.I)
+            if op_m and float(op_m.group(1)) > 0:
+                issues.append(
+                    Issue(
+                        "WARN",
+                        "controls-img-opacity",
+                        blk.start_line,
+                        blk.section,
+                        f"opacity: {op_m.group(1)} on {', '.join(ctrl_img_sels[:2])} leaks .controls-button-icon_esc-hover over ESC",
+                    )
+                )
+
         if BORDER_LEFT_RE.search(blk.body) and LINEAR_GRAD_RE.search(blk.body):
             title_sels = [s for s in selectors if TITLE_SEL_RE.search(s)]
             if title_sels:
@@ -268,6 +331,51 @@ def lint_pack(name: str, path: Path, expected_eol: str) -> list[Issue]:
             bad_item_sels = [s for s in selectors if ITEM_BG_SEL_RE.search(s) and not ITEM_BG_ALLOW_RE.search(s)]
             if bad_item_sels:
                 issues.append(Issue("WARN", "inline-bg-override", blk.start_line, blk.section, f"background-image: none on {', '.join(bad_item_sels)}"))
+
+        title_sels = [s for s in selectors if FILLED_TITLE_SEL_RE.search(s) and not FILLED_TITLE_SKIP_RE.search(s)]
+        if title_sels:
+            for bg_m in BG_PROP_RE.finditer(blk.body):
+                bg_val = bg_m.group(1).replace("!important", "").strip()
+                low_bg = bg_val.lower()
+                if "transparent" in low_bg or low_bg in ("none", "inherit") or DARK_BG_RE.match(low_bg):
+                    continue
+                issues.append(
+                    Issue(
+                        "WARN",
+                        "filled-title-banner",
+                        blk.start_line,
+                        blk.section,
+                        f"filled background on title ({', '.join(title_sels[:2])}): {bg_val[:60]}",
+                    )
+                )
+                break
+
+        if HEIGHT_AUTO_RE.search(blk.body):
+            auto_sels = [s for s in selectors if AUTO_HEIGHT_LIST_SEL_RE.search(s)]
+            if auto_sels:
+                issues.append(
+                    Issue(
+                        "WARN",
+                        "auto-height-list",
+                        blk.start_line,
+                        blk.section,
+                        f"height: auto on variable-content container ({', '.join(auto_sels[:2])}) may jump on fewer items",
+                    )
+                )
+
+        if RADIUS_PX_GE10_RE.search(blk.body) and (DIRECTIONAL_BORDER_RE.search(blk.body) or INSET_SHADOW_RE.search(blk.body)):
+            if not PADDING_BOX_CLIP_RE.search(blk.body) and not OVERFLOW_CLIP_RE.search(blk.body):
+                cb_sels = [s for s in selectors if CORNER_BLEED_CONTAINER_RE.search(s) and not CORNER_BLEED_SKIP_RE.search(s)]
+                if cb_sels:
+                    issues.append(
+                        Issue(
+                            "WARN",
+                            "corner-bleed-risk",
+                            blk.start_line,
+                            blk.section,
+                            f"r>=10px with directional border or inset shadow lacks background-clip:padding-box/overflow:hidden on {', '.join(cb_sels[:2])}",
+                        )
+                    )
 
     return issues
 

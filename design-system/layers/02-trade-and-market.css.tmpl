@@ -1,0 +1,657 @@
+/* ---------- DESIGN SYSTEM TRADE & MARKET: {{title}} ---------- */
+
+/* 1. Auction: 2-column grid, calm surfaces, accessible labels & timer colon */
+body .auction .auction-title {
+  background: transparent !important;
+  border: none !important;
+  border-left: {{title_border_left}} !important;
+  border-radius: 0 !important;
+  padding: 0.2vh 0 0.2vh {{title_padding_left}} !important;
+  color: {{text_primary}} !important;
+  opacity: 1 !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body .auction .auction-title .text {
+  color: {{text_secondary}} !important;
+  opacity: 1 !important;
+}
+
+body .auction .auction--container {
+  display: flex !important;
+  flex-direction: column !important;
+  min-height: 60vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-panel {
+  flex: 1 1 0 !important;
+  min-height: 0 !important;
+}
+
+body .auction .auction-content {
+  display: flex !important;
+  flex-direction: column !important;
+}
+
+body .auction .auction-lots {
+  display: flex !important;
+  flex-wrap: wrap !important;
+  justify-content: flex-start !important;
+  align-items: flex-start !important;
+  align-content: flex-start !important;
+  height: 44.5vh !important;
+  min-height: 44.5vh !important;
+  max-height: 44.5vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card {
+  flex: 0 0 48.2% !important;
+  width: 48.2% !important;
+  max-width: 48.2% !important;
+  min-width: 0 !important;
+  margin-left: 0 !important;
+  margin-bottom: 1.48vh !important;
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card:nth-child(2n) {
+  margin-left: 2.0% !important;
+}
+
+body .auction .auction-modal,
+body .auction .auction-info,
+body .auction .auction-bet,
+body .auction .auction-create-lot,
+body .auction .auction-sidebar {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card .card-data__row,
+body .auction .auction-info .auction-info__data,
+body .auction .auction-create-lot__content {
+  border-color: {{border_divider}} !important;
+}
+
+body .auction .auction-create-lot__row .auction-col:first-child,
+body .auction .auction-info__row .auction-col:first-child,
+body .auction .auction-lots__card .card-data__row .auction-row .auction-col:first-child,
+body .auction .auction-bet .auction-row .auction-col:first-child {
+  color: {{text_muted}} !important;
+  opacity: 1 !important;
+}
+
+body .auction .auction-create-lot__row .auction-col:last-child,
+body .auction .auction-info__row .auction-col:last-child,
+body .auction .auction-lots__card .card-data__row .auction-row .auction-col:last-child,
+body .auction .auction-bet .auction-row .auction-col:last-child {
+  color: {{text_primary}} !important;
+  opacity: 1 !important;
+}
+
+body .auction .auction-lot-timer {
+  background: {{bg_input}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_value}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .auction .auction-lot-timer__colon {
+  color: {{text_secondary}} !important;
+  opacity: 1 !important;
+}
+
+body .auction .auction-submit,
+body .auction .auction-create-lot .auction-button,
+body .auction.auction_with-hover .auction-create-lot .auction-button:hover,
+body .auction .auction-lots__card .card-top__buttons .button:last-child {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .auction .auction-submit:hover,
+body .auction .auction-create-lot .auction-button:hover,
+body .auction .auction-lots__card .card-top__buttons .button:last-child:hover {
+  background: {{accent_cta_hover}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+  box-shadow: none !important;
+}
+
+/* 2. Trade: unified geometry, calm cards, clear surcharge pill & compact warning */
+body .trade {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+  font-family: {{font_family}} !important;
+  color: {{text_primary}} !important;
+  width: 74vh !important;
+  min-height: 54vh !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__title {
+  background: transparent !important;
+  border: none !important;
+  border-left: {{title_border_left}} !important;
+  border-radius: 0 !important;
+  padding-left: {{title_padding_left}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+  text-shadow: none !important;
+}
+
+body .trade .trade__card {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  background-clip: padding-box !important;
+  box-shadow: none !important;
+  width: 48.5% !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__card.you {
+  background: {{bg_card_you}} !important;
+  border-color: {{border_card_you}} !important;
+}
+
+body .trade .trade__card.trade__card_player {
+  background: {{bg_surface}} !important;
+  border-color: {{border_subtle}} !important;
+}
+
+body .trade .trade__card.you .trade__card-image,
+body .trade .trade__card.trade__card_player .trade__card-image {
+  height: 11.5vh !important;
+}
+
+body .trade .trade__card.you .trade__card-values .trade__card-text {
+  background: {{bg_surface_hover}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  padding: 0.55vh 0.85vh !important;
+  margin: 0 0.45vh !important;
+  flex: 1 1 0 !important;
+  box-sizing: border-box !important;
+  color: {{text_primary}} !important;
+}
+
+body .trade .trade__card.you .trade__card-values .trade__card-text:first-child {
+  margin-left: 0 !important;
+}
+
+body .trade .trade__card.you .trade__card-values .trade__card-text:last-child {
+  margin-right: 0 !important;
+}
+
+body .trade .trade__card.you .trade__card-values .trade__card-text:hover {
+  border-color: {{accent_line}} !important;
+  background: {{bg_surface_hover}} !important;
+}
+
+body .trade .trade__card-name,
+body .trade .trade__card-value .title,
+body .trade .trade__card.you .trade__card-text {
+  color: {{text_primary}} !important;
+}
+
+body .trade .trade__card-value .text {
+  color: {{text_muted}} !important;
+}
+
+body .trade .trade__card-value .value {
+  color: {{accent_value}} !important;
+}
+
+body .trade .trade__card-value .value svg {
+  fill: {{accent_value}} !important;
+}
+
+body .trade .trade__card-button {
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+}
+
+body .trade .trade__card-button.no-ready {
+  background: {{bg_surface_hover}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  color: {{text_muted}} !important;
+}
+
+body .trade .trade__card-button.no-ready:after {
+  background: {{border_subtle}} !important;
+}
+
+body .trade .trade__card-button.ready {
+  background: {{ok_bg}} !important;
+  border: 1px solid {{ok_bg}} !important;
+  color: {{ok_text}} !important;
+}
+
+body .trade .trade__card-button.wait {
+  background: {{accent_soft_bg}} !important;
+  border: 1px solid {{accent_line}} !important;
+  color: {{accent_value}} !important;
+}
+
+body .trade .trade__card.you .trade__card-button,
+body .trade .trade__card.trade__card_player .trade__card-button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .trade .trade__card.you .trade__card-button:after {
+  background: {{accent_cta_hover}} !important;
+}
+
+body .trade .trade__attention {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-left: 3px solid {{warn_line}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_secondary}} !important;
+  padding: 0.9vh 1.2vh !important;
+  font-size: 1.18vh !important;
+  line-height: 1.6vh !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  height: 4.3vh !important;
+  min-width: 24vh !important;
+  font-size: 1.42vh !important;
+  box-shadow: none !important;
+}
+
+body .trade .trade__button .text {
+  font-size: 1.42vh !important;
+}
+
+body .trade .trade__button:hover {
+  background: {{accent_cta_hover}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+}
+
+body .iface-centered > .modal .modal__card {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+}
+
+body .iface-centered > .modal .modal__card:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  transform: none !important;
+  box-shadow: none !important;
+}
+
+body .iface-centered > .modal .modal__card.selected {
+  background: {{accent_soft_bg}} !important;
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .iface-centered > .modal .modal__card.selected .modal__card-data .text {
+  color: {{text_primary}} !important;
+}
+
+/* 3. TradeItems: centered 3-panel layout, unfocused input fix, quiet neutral slots */
+body .trade-items {
+  font-family: {{font_family}} !important;
+  color: {{text_primary}} !important;
+  justify-content: center !important;
+  padding-bottom: 0 !important;
+}
+
+body .trade-items .trade-items-main {
+  align-items: stretch !important;
+}
+
+body .trade-items .trade-items-main__content {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  padding: 1.8vh 2.0vh !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body .trade-items .trade-items-exchange__container {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  padding: 1.2vh !important;
+  box-shadow: none !important;
+  box-sizing: border-box !important;
+}
+
+body .trade-items .trade-items-main__inventory .trade-items-main__box-container {
+  height: 24.5vw !important;
+  min-height: 24.5vw !important;
+  max-height: 24.5vw !important;
+}
+
+body .trade-items .trade-items__title {
+  background: transparent !important;
+  border: none !important;
+  border-left: {{title_border_left}} !important;
+  border-bottom: 1px solid {{border_divider}} !important;
+  border-radius: 0 !important;
+  padding-left: {{title_padding_left}} !important;
+  color: {{text_primary}} !important;
+  box-shadow: none !important;
+}
+
+body .trade-items .trade-items__subtitle,
+body .trade-items .trade-items-action__weight__value-label,
+body .trade-items .trade-items-action__item__count {
+  color: {{text_muted}} !important;
+}
+
+body .trade-items .trade-items-exchange__subtitle,
+body .trade-items .trade-items-action__item__name,
+body .trade-items .trade-items-action__item__count-value {
+  color: {{text_primary}} !important;
+}
+
+body .trade-items .trade-items-input {
+  background: {{bg_input}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-bottom: 2px solid {{accent_line}} !important;
+  border-radius: {{radius_control}} !important;
+  padding: 0.4vh 1.0vh !important;
+  box-shadow: none !important;
+}
+
+body .trade-items .trade-items-input_unfocused {
+  border-bottom-color: {{border_subtle}} !important;
+}
+
+body .trade-items .trade-items-exchange__input_target {
+  background: {{bg_input}} !important;
+  border: 1px solid {{border_divider}} !important;
+  border-bottom: 1px solid {{border_divider}} !important;
+}
+
+body .trade-items .trade-items-input input {
+  color: {{text_primary}} !important;
+}
+
+body .trade-items .trade-items-input_unfocused input {
+  color: transparent !important;
+}
+
+body .trade-items .trade-items-action__modal {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  padding: 2.2vh 2.4vh !important;
+  box-shadow: {{panel_shadow}} !important;
+  box-sizing: border-box !important;
+}
+
+body .trade-items .trade-items-checkbox {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+}
+
+body .trade-items .trade-items-checkbox:hover,
+body .trade-items .trade-items-checkbox_active {
+  background: {{accent_cta}} !important;
+  border-color: {{accent_cta_border}} !important;
+}
+
+body .trade-items .trade-items-status {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_muted}} !important;
+}
+
+body .trade-items .trade-items-status_active {
+  background: {{ok_bg}} !important;
+  border-color: {{ok_bg}} !important;
+  color: {{ok_text}} !important;
+}
+
+body .trade-items .trade-items-main__action,
+body .trade-items .trade-items-main__stop {
+  background: {{bg_surface_hover}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{text_secondary}} !important;
+  height: 3.1vw !important;
+  box-sizing: border-box !important;
+  box-shadow: none !important;
+}
+
+body .trade-items .trade-items-main__action_active {
+  background: {{accent_cta}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+}
+
+body .trade-items .trade-items-main__action_green,
+body .trade-items .trade-items-main__stop_green {
+  background: {{ok_bg}} !important;
+  border-color: {{ok_bg}} !important;
+  color: {{ok_text}} !important;
+}
+
+body .trade-items .trade-items-action__title,
+body .trade-items .trade-items-action__content {
+  border-color: {{border_divider}} !important;
+}
+
+body .trade-items .trade-items-action__item__icon {
+  background: {{bg_slot}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_slot}} !important;
+}
+
+body .trade-items .inventory-container__box {
+  background: {{bg_slot}} !important;
+  background-image: none !important;
+  border-color: {{border_subtle}} !important;
+  border-radius: {{radius_slot}} !important;
+  box-shadow: none !important;
+}
+
+body .trade-items .inventory-container__slot {
+  background-color: {{bg_slot}} !important;
+  border-color: {{border_subtle}} !important;
+  border-radius: {{radius_slot}} !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  box-shadow: none !important;
+}
+
+body .trade-items .inventory-container__slot-image-content {
+  border-radius: {{radius_slot}} !important;
+}
+
+body .trade-items .inventory-container__slot:hover {
+  border-color: {{accent_line}} !important;
+}
+
+/* 4. Stall / StallManage / StallCard: clean cards & fix .name/.amount overlap */
+body .stall .stall__good-data .good-image,
+body .stall .stall__good-data .good-image-skin {
+  background-color: {{bg_input}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+}
+
+body .stall .stall__good-data .data .name {
+  color: {{text_primary}} !important;
+  font-size: 2.5vh !important;
+  line-height: 3.0vh !important;
+  margin-bottom: 0.45vh !important;
+  font-weight: 700 !important;
+}
+
+body .stall .stall__good-data .data .amount,
+body .stall .stall__good-data .data .seller {
+  color: {{text_muted}} !important;
+  font-size: 1.48vh !important;
+  line-height: 2.05vh !important;
+  margin-top: 0.2vh !important;
+}
+
+body .stall .stall__good-data .data .price {
+  color: {{accent_value}} !important;
+  font-weight: 700 !important;
+}
+
+body .stall .stall__good-data .data .timer,
+body .stall .stall__good-data .data .faction-visible {
+  background: {{bg_input}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_control}} !important;
+  box-shadow: none !important;
+}
+
+body .manage .manage-row.stat .manage-row__col:nth-child(3) .manage-row__text {
+  justify-content: flex-end !important;
+  align-items: baseline !important;
+  padding-right: 0 !important;
+}
+
+body .manage .manage-row.stat .manage-row__col:nth-child(3) span {
+  position: static !important;
+  top: auto !important;
+  right: auto !important;
+  font-size: 1.45vh !important;
+  line-height: 1.94vh !important;
+  margin-left: 0.35vh !important;
+}
+
+body .manage .manage-row.stat .stat-level {
+  font-size: 1.15vh !important;
+  align-items: center !important;
+}
+
+body .manage .manage-row.stat .manage-row__text svg {
+  height: 1.15vh !important;
+  width: 1.15vh !important;
+  margin-bottom: 0 !important;
+  margin-left: 0.45vh !important;
+}
+
+body .manage .manage__modal-item .price svg {
+  height: 1.15vh !important;
+  width: 1.05vh !important;
+}
+
+body .manage .manage__modal {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage__modal-item {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-shadow: none !important;
+}
+
+body .manage .manage__modal-item.aviable,
+body .manage .manage__modal-item.selected,
+body .manage .manage__modal-item:hover {
+  background: {{accent_soft_bg}} !important;
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .manage .manage__modal button {
+  background: {{accent_cta}} !important;
+  border: 1px solid {{accent_cta_border}} !important;
+  border-radius: {{radius_control}} !important;
+  color: {{accent_cta_text}} !important;
+  font-weight: 700 !important;
+  box-shadow: none !important;
+}
+
+body .manage .manage__modal button:hover {
+  background: {{accent_cta_hover}} !important;
+  border-color: {{accent_cta_border}} !important;
+  color: {{accent_cta_text}} !important;
+}
+
+body .st-card .st-card__container {
+  background: {{bg_panel}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-top: {{top_accent_bar}} !important;
+  border-radius: {{radius_panel}} !important;
+  background-clip: padding-box !important;
+  box-shadow: {{panel_shadow}} !important;
+  box-sizing: border-box !important;
+  width: 48vh !important;
+  height: auto !important;
+  min-height: 27vh !important;
+  padding: 4.4vh 2.6vh 2.8vh 2.6vh !important;
+}
+
+body .st-card .st-card__item {
+  background: {{bg_surface}} !important;
+  border: 1px solid {{border_subtle}} !important;
+  border-radius: {{radius_card}} !important;
+  box-sizing: border-box !important;
+  width: 48% !important;
+  padding: 2.2vh 1.8vh !important;
+  box-shadow: none !important;
+}
+
+body .st-card .st-card__item:hover {
+  background: {{bg_surface_hover}} !important;
+  border-color: {{accent_line}} !important;
+  box-shadow: none !important;
+}
+
+body .st-card .st-card__item-text {
+  color: {{text_primary}} !important;
+  font-weight: 700 !important;
+}

@@ -1,0 +1,753 @@
+/* ==========================================================================
+   HEARTBREAK EDITION — Entry-Group Hero Architecture
+   Layout: Editorial Asymmetric Stage (right anime character 100% uncovered)
+   Compatible with Coherent Gameface (no gap/grid/order/clamp/margin:auto)
+   ========================================================================== */
+
+/* ---------- 1. AUTHORIZATION & REGISTRATION (Lower-Left Editorial Stage) ---------- */
+body .authorization.iface-container {
+  padding: 0 6vw !important;
+  box-sizing: border-box !important;
+  background-color: #09050C !important;
+  background-image:
+    linear-gradient(90deg, rgba(10, 5, 14, 0.94) 0%, rgba(15, 8, 21, 0.84) 40%, rgba(10, 5, 14, 0.14) 64%, rgba(10, 5, 14, 0.22) 100%),
+    url("assets/anime-pink/bg.png") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, right center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .authorization .login,
+body .authorization .registration {
+  align-items: flex-start !important;
+  justify-content: flex-end !important;
+  padding: 0 0 10vh 0 !important;
+  height: 100vh !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .login-auth,
+body .authorization .login-code,
+body .authorization .registration .registration__container {
+  width: 46vh !important;
+  max-width: 44vw !important;
+  height: auto !important;
+  background: transparent !important;
+  border: none !important;
+  border-left: 2px solid #C71A6B !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0.6vh 0 0.6vh 3.0vh !important;
+  margin: 0 !important;
+  justify-content: flex-end !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .login-auth::before,
+body .authorization .login-code::before,
+body .authorization .registration .registration__container::before {
+  content: "HEARTBREAK | EDITION" !important;
+  position: static !important;
+  top: auto !important;
+  left: auto !important;
+  display: block !important;
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 0 1.0vh 0 !important;
+  color: #FF8DC7 !important;
+  font-size: 1.2vh !important;
+  font-weight: 700 !important;
+  font-style: normal !important;
+  letter-spacing: 0.22em !important;
+  line-height: 1.6vh !important;
+}
+
+body .authorization .login-head {
+  border-bottom: 1px solid rgba(255, 141, 199, 0.22) !important;
+  margin-bottom: 2.2vh !important;
+  padding-bottom: 1.4vh !important;
+  box-shadow: none !important;
+}
+
+body .authorization .login-head__title,
+body .authorization .login-head__username {
+  text-shadow: none !important;
+}
+
+body .authorization .login-head__title .login-head-icon,
+body .authorization .login-head__username .login-head-icon {
+  background: rgba(199, 26, 107, 0.18) !important;
+  border: 1px solid rgba(255, 141, 199, 0.45) !important;
+  border-radius: 8px !important;
+  box-shadow: none !important;
+}
+
+body .authorization .registration .registration__wrapper {
+  background: transparent !important;
+  border: none !important;
+  border-radius: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .authorization .registration-form,
+body .authorization .registration-bonuses,
+body .authorization .registration-promocode {
+  width: 100% !important;
+  min-width: 0 !important;
+}
+
+body .authorization .registration-form__confirm,
+body .authorization .registration-form__term {
+  flex: 1 1 0 !important;
+  width: auto !important;
+  min-width: 0 !important;
+}
+
+body .authorization .registration .registration__title {
+  font-size: 3.1vh !important;
+  line-height: 3.9vh !important;
+  margin-bottom: 1.6vh !important;
+  text-shadow: none !important;
+}
+
+body .authorization .registration .registration__title-icon {
+  background: rgba(199, 26, 107, 0.18) !important;
+  border: 1px solid rgba(255, 141, 199, 0.45) !important;
+  border-radius: 8px !important;
+}
+
+body .authorization .registration .registration-pagination {
+  position: static !important;
+  left: auto !important;
+  bottom: auto !important;
+  margin-top: 2.4vh !important;
+}
+
+body .authorization .authorization-field .authorization-field__box {
+  background: rgba(19, 10, 26, 0.80) !important;
+  border: none !important;
+  border-bottom: 1.5px solid rgba(255, 141, 199, 0.42) !important;
+  border-radius: 8px 8px 0 0 !important;
+  box-shadow: none !important;
+}
+
+body .authorization .authorization-field .authorization-field__box:hover {
+  border-bottom-color: #FF8DC7 !important;
+}
+
+body .authorization .authorization-field .authorization-field__box:focus-within {
+  background: rgba(26, 14, 36, 0.92) !important;
+  border-bottom: 2px solid #FF5EA8 !important;
+  box-shadow: none !important;
+}
+
+body .authorization .authorization-field .authorization-field__box_error {
+  border-bottom: 2px solid #FB7185 !important;
+  background: rgba(244, 63, 94, 0.14) !important;
+}
+
+body .authorization .login-form__button {
+  border-radius: 999px !important;
+  background: rgba(31, 16, 44, 0.88) !important;
+  border: 1px solid rgba(255, 141, 199, 0.35) !important;
+  color: #D8B4CE !important;
+  box-shadow: none !important;
+}
+
+body .authorization .login-form__button:hover {
+  background: rgba(45, 22, 64, 0.92) !important;
+  border-color: #FF8DC7 !important;
+  color: #FFF0F7 !important;
+}
+
+body .authorization .login-form__button_active,
+body .authorization .registration-form__button_active .registration-form__button-background,
+body .authorization .registration-bonuses__button-background,
+body .authorization .registration-promocode__button-background {
+  background: #C71A6B !important;
+  border: 1px solid #FF8DC7 !important;
+  border-radius: 999px !important;
+  color: #FFF0F7 !important;
+  box-shadow: none !important;
+}
+
+body .authorization .login-form__button_active:hover,
+body .authorization .registration-form__button_active:hover .registration-form__button-background,
+body .authorization .registration-bonuses__button:hover .registration-bonuses__button-background,
+body .authorization .registration-promocode__button:hover .registration-promocode__button-background {
+  background: #DB2777 !important;
+  border-color: #FFF0F7 !important;
+  box-shadow: none !important;
+}
+
+body .authorization .registration-promocode__button.registration-promocode__button_disabled .registration-promocode__button-background {
+  background: rgba(31, 16, 44, 0.88) !important;
+  border: 1px solid rgba(255, 141, 199, 0.35) !important;
+  border-radius: 999px !important;
+  box-shadow: none !important;
+}
+
+/* ---------- 2. SELECTSPAWN (Left 54vw Editorial 2-Column WASD Grid) ---------- */
+body .select-spawn {
+  background-color: #09050C !important;
+  background-image:
+    linear-gradient(90deg, rgba(10, 5, 14, 0.92) 0%, rgba(15, 8, 21, 0.80) 48%, rgba(10, 5, 14, 0.12) 66%, rgba(10, 5, 14, 0.18) 100%),
+    url("assets/anime-pink/bg.png") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, right center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .select-spawn .select-spawn__inner {
+  width: 54vw !important;
+  max-width: 54vw !important;
+  padding: 0 0 0 4.2vw !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__esc {
+  left: 4.2vw !important;
+}
+
+body .select-spawn .select-spawn__controls {
+  left: 4.2vw !important;
+}
+
+body .select-spawn .select-spawn__items {
+  max-height: 65vh !important;
+  overflow-y: auto !important;
+  overflow-x: hidden !important;
+  padding-right: 0.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__group {
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: wrap !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  margin-right: 0 !important;
+  padding-bottom: 0.9vh !important;
+  margin-bottom: 0.9vh !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item {
+  flex: 0 0 48.6% !important;
+  width: 48.6% !important;
+  min-width: 0 !important;
+  max-width: 48.6% !important;
+  height: auto !important;
+  min-height: 8.4vh !important;
+  margin: 0 2.2% 1.0vh 0 !important;
+  padding: 1.0vh 1.5vh !important;
+  border-radius: 12px !important;
+  background: rgba(19, 10, 26, 0.88) !important;
+  border: 1px solid rgba(255, 141, 199, 0.28) !important;
+  box-sizing: border-box !important;
+}
+
+body .select-spawn .select-spawn__item:nth-child(2n) {
+  margin-right: 0 !important;
+}
+
+body .select-spawn .select-spawn__item:hover,
+body .select-spawn .select-spawn__item_active {
+  background: rgba(199, 26, 107, 0.24) !important;
+  border-color: #FF5EA8 !important;
+  box-shadow: none !important;
+}
+
+body .select-spawn .select-spawn__item-info {
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  justify-content: center !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+  padding-right: 1.2vh !important;
+}
+
+body .select-spawn .select-spawn__item-type {
+  font-size: 1.15vh !important;
+  line-height: 1.45vh !important;
+  margin: 0 0 0.25vh 0 !important;
+  width: auto !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-label {
+  font-size: 1.75vh !important;
+  line-height: 2.15vh !important;
+  margin: 0 !important;
+  max-width: 100% !important;
+}
+
+body .select-spawn .select-spawn__item-spawn {
+  margin-top: 0.55vh !important;
+  height: auto !important;
+  width: auto !important;
+  flex-shrink: 0 !important;
+}
+
+body .select-spawn .select-spawn__item-icon {
+  flex-shrink: 0 !important;
+}
+
+/* ---------- 3. PAUSEMENU (Left Editorial Column + Bottom-Left News Row) ---------- */
+body .pause-menu {
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+  background-color: #09050C !important;
+  background-image:
+    linear-gradient(90deg, rgba(10, 5, 14, 0.90) 0%, rgba(15, 8, 21, 0.68) 45%, rgba(10, 5, 14, 0.10) 64%, rgba(10, 5, 14, 0.22) 100%),
+    url("assets/anime-pink/bg.png") !important;
+  background-size: 100% 100%, cover !important;
+  background-position: 0 0, right center !important;
+  background-repeat: no-repeat !important;
+}
+
+body .pause-menu::after {
+  display: none !important;
+  content: none !important;
+}
+
+body .pause-menu .pause-menu__body {
+  position: relative !important;
+  height: 83.7vh !important;
+  padding-top: 4.5vh !important;
+  box-sizing: border-box !important;
+  overflow: hidden !important;
+}
+
+body .pause-menu .pause-menu__main {
+  width: 42vh !important;
+  margin-top: 0 !important;
+}
+
+body .pause-menu .pause-menu-play,
+body .pause-menu .pause-menu-play_start-menu {
+  width: 100% !important;
+  height: 13vh !important;
+  padding: 1.8vh 2.6vh !important;
+  box-sizing: border-box !important;
+  background-image: none !important;
+  background: #C71A6B !important;
+  border: 1px solid #FF8DC7 !important;
+  border-top: 1px solid #FF8DC7 !important;
+  border-radius: 14px !important;
+  justify-content: center !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play:hover {
+  background: #DB2777 !important;
+  border-color: #FFF0F7 !important;
+  box-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play_pause {
+  height: 18vh !important;
+  justify-content: space-between !important;
+}
+
+body .pause-menu .pause-menu-play__play {
+  color: #FFF0F7 !important;
+  font-size: 2.6vh !important;
+  text-shadow: none !important;
+}
+
+body .pause-menu .pause-menu-play:hover .pause-menu-play__play,
+body .pause-menu .pause-menu-play_pause:hover .pause-menu-play__play {
+  color: #FFF0F7 !important;
+  font-size: 2.8vh !important;
+}
+
+body .pause-menu .pause-menu-play__play svg path {
+  fill: #FFF0F7 !important;
+}
+
+body .pause-menu .pause-menu-button {
+  height: 6.0vh !important;
+  margin-top: 1.0vh !important;
+  border-radius: 12px !important;
+  font-size: 1.85vh !important;
+  background: rgba(20, 10, 28, 0.86) !important;
+}
+
+body .pause-menu .pause-menu__news {
+  left: 0 !important;
+  right: auto !important;
+  bottom: 5.5vh !important;
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: flex-end !important;
+}
+
+body .pause-menu .pause-menu__news > div {
+  margin-bottom: 0 !important;
+  margin-right: 1.4vh !important;
+}
+
+body .pause-menu .pause-menu-news {
+  width: 24vh !important;
+  height: 15.5vh !important;
+  margin-top: 0 !important;
+  border-radius: 12px !important;
+  background: rgba(19, 10, 26, 0.88) !important;
+  border: 1px solid rgba(255, 141, 199, 0.28) !important;
+  border-top: 2px solid #C71A6B !important;
+}
+
+body .pause-menu .pause-menu-news__footer {
+  flex: 0 0 4.0vh !important;
+  font-size: 1.4vh !important;
+  padding: 0 1.2vh !important;
+}
+
+/* ---------- 4. STALL (Open 5-Column Boutique Lookbook) ---------- */
+body .stall .stall__container {
+  width: 104vh !important;
+  max-width: 92vw !important;
+  height: 78vh !important;
+  border-radius: 18px !important;
+  border: 1px solid rgba(255, 141, 199, 0.28) !important;
+  border-top: 2px solid #C71A6B !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__head {
+  background-image: linear-gradient(90deg, rgba(16, 9, 22, 0.96) 0%, rgba(28, 14, 38, 0.92) 100%) !important;
+  padding: 0 7.0vh 0 3.4vh !important;
+  height: 9.8vh !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__close {
+  top: 50% !important;
+  right: 2.2vh !important;
+  transform: translateY(-50%) !important;
+  border-radius: 999px !important;
+}
+
+body .stall .stall__head-info {
+  background: rgba(199, 26, 107, 0.18) !important;
+  border: 1px solid rgba(255, 141, 199, 0.45) !important;
+  border-radius: 999px !important;
+  padding: 0.65vh 1.6vh !important;
+}
+
+body .stall .stall__goods {
+  background: transparent !important;
+  border: none !important;
+  padding: 0 !important;
+}
+
+body .stall .stall__goods-list__row {
+  flex-wrap: wrap !important;
+  border-bottom: none !important;
+  padding-bottom: 0 !important;
+  margin-top: 0 !important;
+}
+
+body .stall .stall__goods-list__col {
+  flex: 0 0 18.6% !important;
+  max-width: 18.6% !important;
+  margin: 0 1.2vh 1.2vh 0 !important;
+  padding: 2.0vh 1.2vh 1.6vh !important;
+  border-radius: 16px !important;
+  background: rgba(24, 13, 33, 0.92) !important;
+  border: 1px solid rgba(255, 141, 199, 0.24) !important;
+  box-sizing: border-box !important;
+}
+
+body .stall .stall__goods-list__col:hover {
+  border-color: #FF5EA8 !important;
+  background: rgba(38, 18, 52, 0.94) !important;
+}
+
+body .stall .stall__goods-list__row .price {
+  border-radius: 999px !important;
+  background: rgba(199, 26, 107, 0.24) !important;
+  border: 1px solid rgba(255, 141, 199, 0.48) !important;
+}
+
+body .stall .stall__good-container .stall__button {
+  border-radius: 999px !important;
+  background: #C71A6B !important;
+  border: 1px solid #FF8DC7 !important;
+  color: #FFF0F7 !important;
+}
+
+/* ---------- 5. STALLMANAGE (Soft Rounded Boutique Dashboard) ---------- */
+body .manage .manage__container {
+  border-radius: 18px !important;
+  border: 1px solid rgba(255, 141, 199, 0.28) !important;
+  border-top: 2px solid #C71A6B !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .manage .manage__banner,
+body .manage .manage-row,
+body .manage .manage-item {
+  border-radius: 14px !important;
+}
+
+body .manage .manage__modal {
+  border-radius: 18px !important;
+}
+
+body .manage .manage__modal-item {
+  border-radius: 14px !important;
+}
+
+body .manage .manage__modal button {
+  border-radius: 999px !important;
+}
+
+/* ---------- 6. STALLCARD (Vertical Stacked Editorial Dialog) ---------- */
+body .st-card .st-card__container {
+  width: 42vh !important;
+  min-height: 22vh !important;
+  flex-direction: column !important;
+  padding: 4.8vh 2.8vh 1.8vh 2.8vh !important;
+  border-radius: 18px !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .st-card .st-card__item {
+  width: 100% !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  text-align: left !important;
+  padding: 1.8vh 2.2vh !important;
+  margin: 0 0 1.4vh 0 !important;
+  border-radius: 14px !important;
+  box-sizing: border-box !important;
+}
+
+body .st-card .st-card__item-image img {
+  height: 5.0vh !important;
+  margin-right: 1.6vh !important;
+}
+
+body .st-card .st-card__item-text {
+  font-size: 1.8vh !important;
+  line-height: 2.2vh !important;
+  text-align: left !important;
+}
+
+/* ---------- 7. TRADE (Vertical Stacked 2-Tier Editorial Deal Sheet) ---------- */
+body .trade {
+  width: 60vh !important;
+  max-width: 92vw !important;
+  min-height: 62vh !important;
+  padding: 2.6vh 2.8vh !important;
+  border-radius: 18px !important;
+  border-top: 2px solid #C71A6B !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__cards {
+  flex-direction: column !important;
+  margin-top: 1.6vh !important;
+}
+
+body .trade .trade__card {
+  width: 100% !important;
+  min-height: 17.5vh !important;
+  padding: 1.6vh 2.2vh !important;
+  margin-bottom: 1.2vh !important;
+  border-radius: 16px !important;
+  flex-wrap: nowrap !important;
+  box-sizing: border-box !important;
+}
+
+body .trade .trade__card:last-child {
+  margin-bottom: 0 !important;
+}
+
+body .trade .trade__card.you {
+  border-left: 3px solid #C71A6B !important;
+  background-clip: padding-box !important;
+}
+
+body .trade .trade__card.you .trade__card-image,
+body .trade .trade__card.trade__card_player .trade__card-image {
+  height: 6.4vh !important;
+  width: 13vh !important;
+  margin-bottom: 0.6vh !important;
+}
+
+body .trade .trade__card-image.player1 img {
+  width: 12vh !important;
+}
+
+body .trade .trade__card-values {
+  margin-top: 0.6vh !important;
+}
+
+body .trade .trade__card-value {
+  margin-top: 0.5vh !important;
+}
+
+body .trade .trade__card-button {
+  border-radius: 999px !important;
+  margin-top: 0.9vh !important;
+  height: 3.5vh !important;
+  line-height: 3.4vh !important;
+  padding: 0 2.2vh !important;
+}
+
+body .trade .trade__attention {
+  border-radius: 12px !important;
+  margin-top: 1.2vh !important;
+  padding: 0.8vh 1.2vh !important;
+}
+
+body .trade .trade__button {
+  border-radius: 999px !important;
+  width: 100% !important;
+  height: 4.4vh !important;
+}
+
+body .trade .trade__button-container {
+  width: 100% !important;
+  margin-top: 1.2vh !important;
+}
+
+body .iface-centered > .modal {
+  border-radius: 18px !important;
+  background-clip: padding-box !important;
+}
+
+body .iface-centered > .modal .modal__card {
+  border-radius: 12px !important;
+}
+
+body .iface-centered > .modal .modal__button {
+  border-radius: 999px !important;
+}
+
+/* ---------- 8. TRADEITEMS (Soft Boutique Panels & Pill Buttons) ---------- */
+body .trade-items .trade-items-main__content,
+body .trade-items .trade-items-action__modal {
+  border-radius: 18px !important;
+  background-clip: padding-box !important;
+}
+
+body .trade-items .trade-items-exchange__container {
+  border-radius: 14px !important;
+}
+
+body .trade-items .inventory-container__box,
+body .trade-items .inventory-container__slot {
+  border-radius: 10px !important;
+}
+
+body .trade-items .trade-items-main__action,
+body .trade-items .trade-items-main__stop,
+body .trade-items .trade-items-status {
+  border-radius: 999px !important;
+}
+
+/* ---------- 9. AUCTION (Horizontal Top-Bar Nav + Soft 2-Col Boutique Cards) ---------- */
+body .auction .auction--container {
+  border-radius: 18px !important;
+  border: 1px solid rgba(255, 94, 168, 0.38) !important;
+  box-shadow: 0 1.4vh 3.6vh rgba(5, 2, 10, 0.80) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  height: 68vh !important;
+  min-height: 68vh !important;
+  padding: 2.6vh 2.8vh 2.0vh !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-panel {
+  flex-direction: column !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sidebar {
+  display: flex !important;
+  flex-direction: row !important;
+  align-items: center !important;
+  justify-content: flex-start !important;
+  width: auto !important;
+  min-width: 0 !important;
+  height: auto !important;
+  min-height: 0 !important;
+  padding: 0.9vh 1.8vh !important;
+  margin: 0 0 1.8vh 0 !important;
+  border-radius: 999px !important;
+  align-self: flex-start !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sidebar__item {
+  margin-top: 0 !important;
+  margin-left: 2.2vh !important;
+}
+
+body .auction .auction-sidebar__item:first-child {
+  margin-left: 0 !important;
+}
+
+body .auction .auction-content {
+  margin-left: 0 !important;
+  width: 100% !important;
+  min-width: 0 !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-sort .tab-button {
+  border-radius: 999px !important;
+  padding: 0.65vh 1.5vh !important;
+}
+
+body .auction .auction-lots__card {
+  flex: 0 0 48.6% !important;
+  width: 48.6% !important;
+  max-width: 48.6% !important;
+  border-radius: 16px !important;
+  padding: 1.8vh 2.0vh !important;
+  background: rgba(24, 13, 33, 0.92) !important;
+  border: 1px solid rgba(255, 141, 199, 0.24) !important;
+  overflow: hidden !important;
+  background-clip: padding-box !important;
+  box-sizing: border-box !important;
+}
+
+body .auction .auction-lots__card--overlay {
+  border-radius: 16px !important;
+}
+
+body .auction .auction-lot-timer {
+  border-radius: 999px !important;
+  padding: 0 1.1vh !important;
+}
+
+body .auction .auction-modal,
+body .auction .auction-info,
+body .auction .auction-bet,
+body .auction .auction-create-lot {
+  border-radius: 18px !important;
+}
+
+body .auction .auction-submit,
+body .auction .auction-create-lot .auction-button,
+body .auction.auction_with-hover .auction-create-lot .auction-button:hover {
+  border-radius: 999px !important;
+}
