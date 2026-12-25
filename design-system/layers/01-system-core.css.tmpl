@@ -136,11 +136,14 @@ body .hud-radmir-info .stars {
 }
 {{/if}}
 
-{{#if hud_footer_bg}}
+/* Minimap footer: keep dark fade strictly in the bottom strip (stock sets top:0; bottom:0; z-index:9) */
 body .hud-radmir-radar .hud-hassle-map__footer {
-  background: {{bg_hud_pill}} !important;
+  top: auto !important;
+  height: 28% !important;
+  padding-top: 0 !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(0deg, {{bg_hud_pill}} 0%, rgba(0, 0, 0, 0) 100%) !important;
 }
-{{/if}}
 
 /* 4. ControlsButton ESC hover icon: never show on top of ESC text when idle */
 body .controls-button .controls-button-content img.controls-button-icon_esc-hover {

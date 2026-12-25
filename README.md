@@ -14,10 +14,10 @@ git push -u origin heartbreak/v0.4.0
 
 ## Список паков
 
-- `workshop-style/` (`sokolovds.workshop-style`, `0.2.2`) — **Workshop UI Pack** (новый HUD, 8 тактических спидометров, колесо оружия)
-- `heartbreak/` (`sokolovds.heartbreak`, `0.4.3`) — **HEARTBREAK UI Pack** (новый HUD, 8 уникальных артов на спидометры, колесо оружия)
-- `bmw-m/` (`sokolovds.bmw-m`, `0.1.2`) — **BMW M Performance UI Pack**
-- `yellow-black/` (`sokolovds.yellow-black`, `0.1.0`) — **Yellow Black UI Pack** (насыщенный чёрный фон, золотой акцент `#FED42B`, собственные 4K-фоны, хронограф-спидометры, HUD и перекомпонованные окна)
+- `workshop-style/` (`sokolovds.workshop-style`, `0.2.3`) — **Workshop UI Pack** (новый HUD, 8 тактических спидометров, колесо оружия)
+- `heartbreak/` (`sokolovds.heartbreak`, `0.4.4`) — **HEARTBREAK UI Pack** (новый HUD, 8 уникальных артов на спидометры, колесо оружия)
+- `bmw-m/` (`sokolovds.bmw-m`, `0.1.3`) — **BMW M Performance UI Pack**
+- `yellow-black/` (`sokolovds.yellow-black`, `0.1.1`) — **Yellow Black UI Pack** (насыщенный чёрный фон, золотой акцент `#FED42B`, собственные 4K-фоны, хронограф-спидометры, HUD и перекомпонованные окна)
 - `design-system/` — слоёный генератор тем (`python design-system/build_themes.py --all --check`)
 - `scripts/lint_theme_css.py` — линтер `theme.css` для проверки совместимости с Coherent Gameface, кодировки, палитры и визуальных антипаттернов.
 

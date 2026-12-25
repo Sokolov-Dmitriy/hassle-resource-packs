@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import re
 import sys
 import tempfile
 import unittest
@@ -302,6 +303,24 @@ class TestDesignSystem(unittest.TestCase):
             self.assertNotIn("gameface-display:contents", codes_good)
             self.assertNotIn("auto-height-list", codes_good)
             self.assertNotIn("corner-bleed-risk", codes_good)
+
+    def test_minimap_footer_never_covers_full_map(self) -> None:
+        rule_re = re.compile(r"([^{}]+)\{([^{}]*)\}")
+        footer_sel_re = re.compile(r"\.hud-hassle-map__footer(?![a-zA-Z0-9_-])")
+        for name in ("workshop-style", "heartbreak", "bmw-m", "yellow-black"):
+            tok = build_themes.load_tokens(name)
+            self.assertNotIn("hud_footer_bg", tok["flags"], f"{name} must not keep obsolete hud_footer_bg flag")
+            raw, _out_path = build_themes.build_pack_css(name)
+            css = re.sub(r"/\*.*?\*/", "", raw.decode("utf-8"), flags=re.DOTALL)
+            footer_rules = [
+                body
+                for sel, body in rule_re.findall(css)
+                if footer_sel_re.search(sel)
+            ]
+            self.assertGreaterEqual(len(footer_rules), 1, f"{name} must style .hud-hassle-map__footer")
+            for body in footer_rules:
+                self.assertIn("top: auto !important;", body, f"{name} footer must not stretch from top: 0")
+                self.assertIn("linear-gradient(", body, f"{name} footer must use a gradient fade, not solid fill")
 
 
 if __name__ == "__main__":

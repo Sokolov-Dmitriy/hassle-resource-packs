@@ -11439,6 +11439,7 @@ body .fuel .fuel__container {
 }
 
 body .hud-hassle-map {
+  background: #0B1018 !important;
   overflow: hidden !important;
   background-clip: padding-box !important;
 }

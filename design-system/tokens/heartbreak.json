@@ -51,7 +51,6 @@
   "flags": {
     "info_card_panel": false,
     "hud_stars_pill": false,
-    "hud_footer_bg": false,
     "tuning_transparent": false,
     "cars_shop_custom": true,
     "pause_menu_unified": true,
