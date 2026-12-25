@@ -11443,6 +11443,7 @@ body .fuel .fuel__container {
 }
 
 body .hud-hassle-map {
+  background: #0B1018 !important;
   overflow: hidden !important;
   background-clip: padding-box !important;
 }
@@ -11674,8 +11675,13 @@ body .hud-radmir-info .stars {
   padding: 0.35vh 0.8vh !important;
 }
 
+/* Minimap footer: keep dark fade strictly in the bottom strip (stock sets top:0; bottom:0; z-index:9) */
 body .hud-radmir-radar .hud-hassle-map__footer {
-  background: rgba(11, 16, 24, 0.84) !important;
+  top: auto !important;
+  height: 28% !important;
+  padding-top: 0 !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(0deg, rgba(11, 16, 24, 0.84) 0%, rgba(0, 0, 0, 0) 100%) !important;
 }
 
 /* 4. ControlsButton ESC hover icon: never show on top of ESC text when idle */
