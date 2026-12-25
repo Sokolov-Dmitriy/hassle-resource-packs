@@ -5956,10 +5956,6 @@ body .hud-hassle-map .map-overlay svg path {
   stroke: #FFCC00 !important;
 }
 
-body .hud-radmir-radar .hud-hassle-map__footer {
-  background: linear-gradient(0deg, rgba(8, 8, 8, 0.94), rgba(8, 8, 8, 0) 38%) !important;
-}
-
 body .hud-radmir-radar .hud-hassle-map__footer-route-distance {
   color: #F5F5F5 !important;
   text-shadow: 0 1px 2px #080808 !important;
@@ -10801,8 +10797,13 @@ body .hud-radmir-info .stars {
   padding: 0.35vh 0.8vh !important;
 }
 
+/* Minimap footer: keep dark fade strictly in the bottom strip (stock sets top:0; bottom:0; z-index:9) */
 body .hud-radmir-radar .hud-hassle-map__footer {
-  background: rgba(3, 3, 3, 0.92) !important;
+  top: auto !important;
+  height: 28% !important;
+  padding-top: 0 !important;
+  box-sizing: border-box !important;
+  background: linear-gradient(0deg, rgba(3, 3, 3, 0.92) 0%, rgba(0, 0, 0, 0) 100%) !important;
 }
 
 /* 4. ControlsButton ESC hover icon: never show on top of ESC text when idle */
